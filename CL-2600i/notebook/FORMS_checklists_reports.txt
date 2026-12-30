@@ -1,0 +1,2302 @@
+# CL-2600i checklists, PPM reports and service forms
+
+
+## Half-year Maintenance Report (PPM 6-month)
+
+[Page 1]
+IVD Global Technical Support Dept.
+                                                                                         OTY-12001（2.0）
+CL-2600i&CL-2800i
+Half-year Maintenance Report
+Hospital Name:
+  
+Model:
+  
+Serial Number:
+  
+Software 
+Version:
+  
+Service Order 
+Number:
+  
+Maintenanced 
+by
+  
+Maintenance
+ Date:
+  
+Accepted by:
+  
+Accepted Date:
+  
+P/N: ZCLIA-24013-CL-2600i&CL-2800i(V1.0)
+
+[Page 2]
+IVD Global Technical Support Dept.
+                                                                                         OTY-12001（2.0）
+1.
+Check and confirm the following items
+No.
+Item
+Requirement
+（please upgrade maintenance time in Operating 
+software 【System
+】-
+【Maint
+】-
+【Proactive
+】）
+Maintenance 
+conclusion
+Exception 
+Handling 
+(if involved)
+1
+Check Software 
+Version
+Check and upgrade to the newest version 
+software
+□Pass 
+□Fail
+2
+Clean dust screens
+No dust on dust filters
+□Pass 
+□Fail
+3
+Check Sample 
+Syringe
+No leakage or crystal on the syringe
+□Pass 
+□Fail
+4
+Check Probe Interior 
+and Exterior Wash 
+Syringe
+No leakage or crystal on the syringe
+□Pass 
+□Fail
+5
+Check Dispersion 
+Syringe
+No leakage or crystal on the syringe
+□Pass 
+□Fail
+5
+Check Substrate 
+Syringe
+No leakage or crystal on the syringe
+□Pass 
+□Fail
+6
+Clean Mixing 
+Vortexer
+No dirt on the appearance
+□Pass 
+□Fail
+7
+Clean 
+sampling/waste 
+probe exterior and 
+wash well
+No dirt on the appearance
+□Pass 
+□Fail
+P/N: ZCLIA-24013-CL-2600i&CL-2800i(V1.0)
+
+[Page 3]
+IVD Global Technical Support Dept.
+8
+Check Probe Vertical 
+Anti-collision 
+Function
+Probe vertical move smoothly, collision 
+LED indicator works normally
+□Pass 
+□Fail
+9
+Check Probe Water 
+Outlet
+No leakage on sampling probe tip, no dirt 
+on probe exterior, no liquid flinging on 
+panel
+□Pass 
+□Fail
+10
+Probe Linearity Test
+【Probe Linearity Test 】Pass
+□Pass 
+□Fail
+11
+Dispersion 
+Aspirate/Dispense 
+Probe Maintenance
+Dispensing probe D1/D2/D3/D4 no 
+blockage or crystal and installed in the 
+correct order ;  Aspirating probe 
+A1/A2/A3/A4 need to replace and clean
+□Pass 
+□Fail
+12
+Replacing 
+Dispersion
+Aspirating Peri-
+Pump Tube
+Step18 【Daily clean 】 Pass
+□Pass 
+□Fail
+13
+Dispersion Carousel 
+Overflow Check
+No leakage or crystal on the dispersion disk
+□Pass 
+□Fail
+14
+Gripper Maintenance
+Replace new gripper finger spring. No dust, 
+dirt or rust on appearance of gripper finger
+□Pass 
+□Fail
+15
+Replace the plastic 
+spring plate
+Replace new plastic spring plate on Pick-up 
+mechanism
+□Pass 
+□Fail
+16
+Replacing ion fan 
+electrode needle
+Replace new p electrode needle for ion fan
+□Pass 
+□Fail
+P/N: ZCLIA-24013-CL-2600i&CL-2800i(V1.0)
+
+[Page 4]
+IVD Global Technical Support Dept.
+17
+Component Life 
+Statistics
+Zero for the new parts count
+□Pass 
+□Fail
+18
+Daily clean
+【Daily clean 】 Pass
+□Pass 
+□Fail
+19
+System Check
+【System Check 】Pass
+□Pass 
+□Fail
+2.
+Confirm if customer mastered the following maintenance items
+No.
+Item
+Mastered
+1
+Check connection of waste pipelines
+ Yes   
+ No
+2
+Check status of consumables
+ Yes   
+ No
+3
+Clean sampling/waste probe exterior and wash well
+ Yes   
+ No
+4
+Check sample probe
+ Yes   
+ No
+P/N: ZCLIA-24013-CL-2600i&CL-2800i(V1.0)
+
+[Page 5]
+IVD Global Technical Support Dept.
+                                                                                         OTY-12001（2.0）
+3.
+Confirmation of machine status after maintenance
+3.1.
+System Status
+CHECK 
+Item
+Count
+Tank Status
+Working Pressure
+Requirement
+Normal
+Normal
+Normal
+Result
+Conclusion
+
+ Pass    Fail
+
+ Pass    Fail
+
+ Pass    Fail
+CHECK 
+Item
+Environment Inform.
+Power
+Control Unit
+Requirement
+Normal
+Normal
+Normal
+Result
+Conclusion
+
+ Pass    Fail
+
+ Pass    Fail
+
+ Pass    Fail
+3.2.
+Temperature Status
+CHECK 
+Item
+Incubation 
+Module 
+Temperature
+(
+)
+℃
+Dispersion 
+Carousel
+Temperature 
+(
+)
+℃
+Substrate 
+Preheating
+Temperature
+(
+)
+℃
+Reagent 
+Compartment
+Temperature
+(
+)
+℃
+Requirement
+37±0.3
+37±0.3
+37±0.3
+2.0~8.0
+Result
+Conclusion
+
+ Pass  
+Fail
+
+ Pass    
+Fail
+
+ Pass    
+Fail
+
+ Pass    
+Fail
+3.3.
+System Basic Performance
+Test item
+Requirement
+Result
+Conclusion
+P/N: ZCLIA-24013-CL-2600i&CL-2800i(V1.0)
+
+[Page 6]
+IVD Global Technical Support Dept.
+Dark Current Count 
+Diagnosis
+CPS≤350
+
+Pass   Fail
+DCF Diagnosis
+Relative Extreme 
+Difference≤1.5%
+
+Pass   Fail
+Background Test
+SD≤100
+
+Pass   Fail
+Sample Probe 
+System 
+Repeatability
+CV ＜1.50%
+
+Pass   Fail
+Wash Buffer 
+Detection
+Contamination
+-500~500
+
+Pass   Fail
+P/N: ZCLIA-24013-CL-2600i&CL-2800i(V1.0)
+
+[Page 7]
+IVD Global Technical Support Dept.
+4.
+Voice of Customer
+Suggestions ：
+  
+  
+  
+Finally, thank you for your suggestions. Your suggestions are our driving force for 
+progress, and we will humbly listen to them and make timely improvements. Thank you!
+Maintenance by ：
+__________________                Accepted by: _________________ 
+P/N: ZCLIA-24013-CL-2600i&CL-2800i(V1.0)
+
+## Annual Maintenance Report (PPM 12-month)
+
+[Page 1]
+IVD Global Technical Support Dept.
+                                                                                         OTY-12001（2.0）
+CL-2600i&CL-2800i
+Annual Maintenance Report
+Hospital Name:
+  
+Model:
+  
+Serial Number:
+  
+Software 
+Version:
+  
+Service Order 
+Number:
+  
+Maintenanced 
+by
+  
+Maintenance
+ Date:
+  
+Accepted by:
+  
+Accepted Date:
+  
+P/N: ZCLIA-24014-CL-2600i&CL-2800i(V1.0)
+
+[Page 2]
+IVD Global Technical Support Dept.
+                                                                                         OTY-12001（2.0）
+1.
+Check and confirm the following items
+No.
+Item
+Requirement
+（please upgrade maintenance time in Operating 
+software 【System
+】-
+【Maint
+】-
+【Proactive
+】）
+Maintenance 
+conclusion
+Exception 
+Handling 
+(if involved)
+1
+Check Software 
+Version
+Check and upgrade to the newest version 
+software
+□Pass 
+□Fail
+2
+Clean dust screens
+No dust on dust filters
+□Pass 
+□Fail
+3
+Check Sample 
+Syringe
+No leakage or crystal on the syringe
+□Pass 
+□Fail
+4
+Check Probe Interior 
+and Exterior Wash 
+Syringe
+No leakage or crystal on the syringe
+□Pass 
+□Fail
+5
+Check Dispersion 
+Syringe
+No leakage or crystal on the syringe
+□Pass 
+□Fail
+5
+Check Substrate 
+Syringe
+No leakage or crystal on the syringe
+□Pass 
+□Fail
+6
+Clean Mixing 
+Vortexer
+No dirt on the appearance
+□Pass 
+□Fail
+7
+Clean 
+sampling/waste 
+probe exterior and 
+wash well
+No dirt on the appearance
+□Pass 
+□Fail
+P/N: ZCLIA-24014-CL-2600i&CL-2800i(V1.0)
+
+[Page 3]
+IVD Global Technical Support Dept.
+8
+Check Probe Vertical 
+Anti-collision 
+Function
+Probe vertical move smoothly, collision 
+LED indicator works normally
+□Pass 
+□Fail
+9
+Check Probe Water 
+Outlet
+No leakage on sampling probe tip, no dirt 
+on probe exterior, no liquid flinging on 
+panel
+□Pass 
+□Fail
+10
+Probe Linearity Test
+【Probe Linearity Test 】Pass
+□Pass 
+□Fail
+11
+Dispersion 
+Aspirate/Dispense 
+Probe Maintenance
+Dispensing probe D1/D2/D3/D4 no 
+blockage or crystal and installed in the 
+correct order ;  Aspirating probe 
+A1/A2/A3/A4 need to replace and clean
+□Pass 
+□Fail
+12
+Replacing 
+Dispersion
+Aspirating Peri-
+Pump Tube
+Step21 【Daily clean 】 Pass
+□Pass 
+□Fail
+13
+Dispersion Carousel 
+Overflow Check
+No leakage or crystal on the dispersion disk
+□Pass 
+□Fail
+14
+Gripper Maintenance
+Replace new gripper finger spring. No dust, 
+dirt or rust on appearance of gripper finger
+□Pass 
+□Fail
+15
+Replace the plastic 
+spring plate
+Replace new plastic spring plate on Pick-up 
+mechanism
+□Pass 
+□Fail
+16
+Replacing ion fan 
+electrode needle
+Replace new p electrode needle for ion fan
+□Pass 
+□Fail
+P/N: ZCLIA-24014-CL-2600i&CL-2800i(V1.0)
+
+[Page 4]
+IVD Global Technical Support Dept.
+17
+Component Life 
+Statistics
+Zero for the new parts count
+□Pass 
+□Fail
+18
+Clean Cooling Fans 
+and Radiators
+No visible dust, dirt on the cooling fans and 
+radiators
+□Pass 
+□Fail
+19
+Clean SDM scanner 
+lens
+No visible contamination on the lens of the 
+scanner
+□Pass 
+□Fail
+20
+Clean hopper/pickup 
+unit/switching track
+No visible contamination on the hopper, 
+Pick-up mechanism and switching track
+□Pass 
+□Fail
+21
+Daily clean
+【Daily clean 】 Pass
+□Pass 
+□Fail
+22
+System Check
+【System Check 】Pass
+□Pass 
+□Fail
+2.
+Confirm if customer mastered the following maintenance items
+No.
+Item
+Mastered
+1
+Check connection of waste pipelines
+ Yes   
+ No
+2
+Check status of consumables
+ Yes   
+ No
+3
+Clean sampling/waste probe exterior and wash well
+ Yes   
+ No
+4
+Check sample probe
+ Yes   
+ No
+P/N: ZCLIA-24014-CL-2600i&CL-2800i(V1.0)
+
+[Page 5]
+IVD Global Technical Support Dept.
+                                                                                         OTY-12001（2.0）
+3.
+Confirmation of machine status after maintenance
+3.1.
+System Status
+CHECK 
+Item
+Count
+Tank Status
+Working Pressure
+Requirement
+Normal
+Normal
+Normal
+Result
+Conclusion
+
+ Pass    Fail
+
+ Pass    Fail
+
+ Pass    Fail
+CHECK 
+Item
+Environment Inform.
+Power
+Control Unit
+Requirement
+Normal
+Normal
+Normal
+Result
+Conclusion
+
+ Pass    Fail
+
+ Pass    Fail
+
+ Pass    Fail
+3.2.
+Temperature Status
+CHECK 
+Item
+Incubation 
+Module 
+Temperature
+(
+)
+℃
+Dispersion 
+Carousel
+Temperature 
+(
+)
+℃
+Substrate 
+Preheating
+Temperature
+(
+)
+℃
+Reagent 
+Compartment
+Temperature
+(
+)
+℃
+Requirement
+37±0.3
+37±0.3
+37±0.3
+2.0~8.0
+Result
+Conclusion
+
+ Pass  
+Fail
+
+ Pass    
+Fail
+
+ Pass    
+Fail
+
+ Pass    
+Fail
+3.3.
+System Basic Performance
+Test item
+Requirement
+Result
+Conclusion
+P/N: ZCLIA-24014-CL-2600i&CL-2800i(V1.0)
+
+[Page 6]
+IVD Global Technical Support Dept.
+Dark Current Count 
+Diagnosis
+CPS≤350
+
+Pass   Fail
+DCF Diagnosis
+Relative Extreme 
+Difference≤1.5%
+
+Pass   Fail
+Background Test
+SD≤100
+
+Pass   Fail
+Sample Probe 
+System 
+Repeatability
+CV ＜1.50%
+
+Pass   Fail
+Wash Buffer 
+Detection
+Contamination
+-500~500
+
+Pass   Fail
+P/N: ZCLIA-24014-CL-2600i&CL-2800i(V1.0)
+
+[Page 7]
+IVD Global Technical Support Dept.
+4.
+Voice of Customer
+Suggestions ：
+  
+  
+  
+Finally, thank you for your suggestions. Your suggestions are our driving force for 
+progress, and we will humbly listen to them and make timely improvements. Thank you!
+Maintenance by ：
+__________________                Accepted by: _________________ 
+P/N: ZCLIA-24014-CL-2600i&CL-2800i(V1.0)
+
+## Installation CheckList V1.2
+
+[Page 1]
+IVD Global Technical Support Dept. 
+No: ZCLIA-24022-CL-2600i&CL-2800i(V1.0)     Version：1.0                                           1 
+CL-2600i&CL-2800i Installation CheckList 
+Country/City 
+ 
+Hospital Name 
+ 
+SN 
+ 
+Software Version 
+ 
+Installation Engineer 
+ 
+Email/Tel 
+ 
+Applications Specialist 
+ 
+Email/Tel 
+ 
+No. 
+Content 
+Check/fill in the on-site information 
+Remarks/ 
+suggestions 
+1 
+Transportation 
+route 
+Record the narrowest door width        mm；
+Only required pushing； 
+Manual lifting/crane 
+lifting/wall removal is also required. 
+ 
+2 
+Quantity of 
+goods 
+With arm monitor: Analyzer*1, Accessory kit*1, Waste tank 2*1, Arm*1, Touch Monitor*1 
+Without arm monitor: Analyzer*1, Accessory kit*1, Waste tank 2*1 
+Upgrading to M680/M980: M680&M 980 Cascade Accessory kit*1 
+ 
+ 
+3 
+Machine 
+unboxing 
+Use a screwdriver to warp up the fastening buckle of the wooden box 
+Use a ratchet wrench to remove 4 fixing angle irons of the analyzer (please put down anchors firstly) 
+ 
+4 
+Remove 
+fixing parts 
+SDM 2 fixing parts, 
+Gripper 2 fixing parts, 
+Reagent carousel 1 fixing part,  
+Incubation module optical measurement hole 1 black adhesive tape 
+ 
+5 
+Install 
+accessories 
+Install peristaltic pump tubes，
+Connect Ion Fan wire，
+Install hopper spring plate，
+Install 
+hopper partition plate，
+Install sample probe, 
+Install wash buffer holder, 
+Connect external 
+2 waste tubes, 
+Connect external cables (PC (online network cable needs to be connected to the 
+integrated network card), monitor, mouse&keyboard, hand-held scanner, power cords) 
+ 
+6 
+Install 
+software 
+Setting IP address of the network card：192.168.23.3； // If Ping 192.168.23.250 is not connected, 
+please check integrated network card properties→Configure→Advanced→Property: Speed & Duplex→
+Value: 1.0Gbps full duplex or Auto Negotiation 
+Install operating software,  
+Install control software with DMN 
+Please import the 《Mindray CL-2600i Operation Video》 as need 
+When CL-2600i with arm monitor, due to the PC being placed inside the machine, it is necessary to 
+confirm the settings and function of the network wake-up button: 
+1) Please confirm the settings of the network card, power supply, and BIOS for Wake-on-LAN //please 
+refer 《CL-2600i&CL-2800i Computer Configuration and Settings》; 
+2) Please confirm the network wake-up button function: Open operating software→Shutdown with 
+operating software→Wait for 3~5 minutes after shutdown→Press the network wake-up button→The 
+network wake-up button light will on and the PC will open.  
+ 
+7 
+Alignment 
+Before alignment，please backup the system parameters 
+Manual alignment：Dispersion Unit, Optics and Discard Unit→Auto Discarding Mechanism Clearance 
+Adjustment and Vertical Position of the Light Shield Alignment, Cuvette Loader Unit→Cuvette Arraying 
+Disk Entrance Alignment  
+Probe Unit All Horizontal and Vertical Positions：  
+Auto alignment or 
+Manual alignment 
+Gripper Unit All Horizontal and Vertical Positions：
+Auto alignment or 
+Manual alignment 
+After alignment，please backup the system parameters, again 
+Please record the time of installation alignment        minutes  
+ 
+8 
+Barcode 
+stability 
+SDM Unit→Bar Code Scanning and Sample Detection Stability Test 
+Rgt Carousel→Reagent Bar Code Scanning Stability
+
+[Page 2]
+IVD Global Technical Support Dept. 
+No: ZCLIA-24022-CL-2600i&CL-2800i(V1.0)     Version：1.0                                           2 
+9 
+Installation 
+prime 
+Prepare materials: 2 bottles diluted acid solution (≥⅓ volume), 2 bottles deionized water (≥⅔volume), 
+2 bottles substrate (≥200T, can directly use 300T/500T specification substrates), 1 tank wash buffer. 
+Please follow “Auto Prime and Drainage→Engineer Installation Prime” All in One prime procedure 
+step by step, and record the time of Engineer Installation Prime        minutes 
+ 
+10 
+configuration 
+and parameter 
+import 
+Loading Consumable Reagents; 
+Setup→System→Configuration, confirm the time of Daily Clean, 
+Effect Check, Substrate Dispense Compensation, Cuvette Discarding Time; 
+Please check“Disable 
+aspirating coupler test” and “Disable dispensing coupler detection” are no selected; 
+Import reagent 
+items and load installation reagents 
+ 
+11 
+Basic 
+performance 
+confirmation 
+Daily Clean 
+Dark Current Count Diagnosis (Diagnostics→Diagnostics→Photometer Diagnosis) //If fail, besides 
+normal check, please make sure the vertical position of the light shield is 1 mm. 
+DCF Diagnosis (Diagnostics→Diagnostics→Photometer Diagnosis) 
+System Check (Background Test, Wash Buffer Detection, Sample Probe System Repeatability) 
+Clinical Repeatability Test 
+ 
+12 
+Installation 
+time 
+Please record the time from Machine unboxing to finishing Clinical repeatability testing,  
+it took          hours 
+ 
+13 
+Installation 
+report 
+CL-2600i&CL-2800i Pre-Installation Guide and Site Survey Report 
+CL-2600i&CL-2800i Installation Acceptance Report 
+CL-2600i&CL-2800i Handover Form for Engineers and Applications Specialists 
+Please record the time of filling these installation reports, it took          hours 
+ 
+14 
+Concentrated 
+wash buffer- 
+collect water 
+machine 
+information 
+for R&D 
+Concentrated wash buffer- deionized water machine requirements: 
+Quality requirements: conductivity≤10μS/cm(25℃) or resistivity≥0.1MΩ/cm(25℃) 
+Inlet requirements: water temperature 10-30℃, water pressure 0.07-0.4MPa, water pressure≥6L/H 
+1）conductivity                         ； 2）maintenance content and frequency            ；
+3）water temperature                     ；  4）water pressure                             ； 
+5）water pressure                       ； 6) please feedback more on-site pictures. 
+ 
+15 
+Collect 
+installation 
+data and log 
+for R&D and 
+GTS 
+1) System parameters before alignment and after alignment 
+2) Auto Maintenance Log (Daily Clean, Effect Check) 
+D:\Mindray\CL2600i\WorkStation\SAD_1_WorkDirectory\MaintenRecordLog 
+3) Diagnostics Log (Photometer Diagnosis, System Check) 
+D:\Mindray\CL2600i\WorkStation\EngineerSoft\SAD_1_WorkDirectory\Diagnostics 
+4)SPT Log (SPT→Photon Counting) 
+D/Mindray/CL-2600i/WorkStation/EngineerSoft/EngineerSoftLOG/(DATE)/FlowSrvPerf1 
+5) HDR Log (Barcode stability test, etc) 
+D:\Mindray\CL2600i\WorkStation\EngineerSoft\SAD_1_WorkDirectory\DHR 
+6) DataLog (Result INF file, liquid level detection and sampling pressure signals of samples) 
+D/Mindray/CL-2600i/ WorkStation/ DRC/ DataLog/ DATE 
+7) Clinical Repeatability Test Result (Sample→Current/History→ViewSamples→Export Results) 
+8) On-site photos: 1~3 photos for CL-2600i, take as many photos as possible for deionized water machine 
+9）Finish the《CL-2600i&CL-2800i Installation CheckList》  
+Please collect the above installation data and log for R&D and GTS dongzedong@mindray.com, For 
+example: Thailand_CL-2600i_BL2-41000006_ installation data and log.Zip 
+ 
+Note：When installating the first machine in an important country, please return the above installation data and log. When rising up an 
+issue, please refer《CL-2600i&CL-2800i Fault Information Feedback Form》.
+
+## Pre-Installation Guide and Site Survey Report
+
+[Page 1]
+IVD Global Technical Support Dept. 
+CL-2600i Series Pre-Installation Guide and Site Survey Report
+Customer Information
+Institution
+　
+Country/City
+　
+Lab Director/ Tel.
+　
+Main Contact / Tel.
+　
+Configuration and Transport
+CL-2600i Main unit(crated)：1450 mm（L）× 1060mm（D）× 1460mm（H）， 450 kg (±10%)
+CL-2600i Main unit(uncrated)：1145mm（L）× 873 mm（D）× 1230mm（H）， 350 kg (±10%)
+The door 
+widths mm
+The Elevator 
+widths mm
+Minimum width requirements 
+for doors and elevators
+880mm
+Transportation 
+path corner 
+widths mm
+Minimum width of 
+transportation path corner
+1050mm
+Whether the machine can enter the lab. normally
+Y   
+N
+The 
+Space 
+of Lab
+1. Standard version machine without monitor arm: analyzer, computer, and monitor power require 3 three 
+pin sockets
+2. Optional version machine with monitor arm: analyzer power requires 2 three pin sockets
+No: ZCLIA-24006-CL-2600i&CL-2800i(V1.0)                                                                          Version: V1.0
+1 / 3
+
+[Page 2]
+IVD Global Technical Support Dept. 
+Environmental Requirements
+Online UPS≥3000VA
+Y  
+N 
+220V Machine Power : 220V±10%
+110V Machine Power: 110~127V 
+Y  
+N 
+The ground voltage（<5V）
+Y  
+N
+Number of three pin sockets
+(Without monitor arm: 3, with monitor 
+arm: 2)
+Y  
+N
+Room temperature（15℃～30℃）
+Y  
+N
+Room humidity（35%RH～85%RH）
+Y  
+N 
+Is the altitude of lab between -400 to 3000 meters?
+Y  
+N
+Is the lab using sewer to drain waste liquid?
+Y  
+N
+Drain Requirements：Waste tube (L<5M)，Sewer waste inlet（H<10CM,  W＞5CM）
+Y  
+N
+Computer Requirement
+The minimum requirements of the PC is:
+- OS: Windows 10 (64bit) or above;
+- CPU: Frequency 2.8 GHz or above;
+- Hard disk: 500GB SATA or above;
+- memory: 8 GB or above;
+- Network card: gigabit network adapters, 2 pcs at least;
+- USB: 4 or more.
+- Serial port: 1 or more (If LIS connection need).
+- Others: Built-in speaker, windows media player
+- Mouse & keyboard: When using display arm, it needs to use wireless 
+Screen display properties: 
+- Size: 21.5 inches or above, 16:9
+- Resolution: 1920*1080 or above
+Optional version machine with monitor arm requirements:
+- PC Main board: BIOS supports network remote boot; // Optional version machine with 
+monitor arm, the built-in PC needs to use this function to set the start switch button;
+- PC Size: Smaller than 160mm (W) * 350mm (H)* 400mm (D) *; // Optional version 
+machine with monitor arm, the analyzer PC needs to be placed inside the machine chamber;
+- PC DisplayPort: HDMI
+Y  
+N
+LIS Information
+Is the lab using LIS to manage all data?
+Y  
+N
+LIS manufacturer
+LIS communication
+Unidirectional  
+Bidirectional
+Sample Information
+Sample Type During 
+Daily Test
+Outpatient 
+Emergency 
+Hospitalization 
+Physical Examination 
+Other 
+Sample workload 
+distribution
+Example: The subjects are mainly 
+outpatient samples, which are tested twice a 
+day at AM 9:40 and PM 1:30, respectively.
+Average number of 
+samples tested per day
+No: ZCLIA-24006-CL-2600i&CL-2800i(V1.0)                                                                          Version: V1.0
+2 / 3
+
+[Page 3]
+IVD Global Technical Support Dept. 
+Sample Barcode Code
+Code 128  
+Code 39  
+Code 93  
+ITF  
+Codabar  
+UPC/EAN 
+Barcode photos (to ensure the quality of the installation, be sure to take pictures of the barcode used by the 
+customer)
+Example:
+Whether satisfy installation conditions
+Y  
+N
+Non-conformity
+Field Service Engineer
+Date
+No: ZCLIA-24006-CL-2600i&CL-2800i(V1.0)                                                                          Version: V1.0
+3 / 3
+
+## Installation Acceptance Report
+
+[Page 1]
+1
+CL-2600i&CL-2800i Installation Acceptance Report
+Hospital Name: ____________________________________________________
+Contact Person: __________________                                Tel: ____________________
+SN: __________________          Installation Date: ____________________
+Installer: __________________                         Branch: ____________________
+(1) Acceptance of Appearance, Quantity, Etc.
+1. Internal and external packaging (intact, without damage, bumps, soaking, 
+damp, deformation, etc.)
+ 
+Pass     
+Fail
+2. Appearance of equipment and accessories (without damage, rust, bumps, etc.) 
+ 
+Pass     
+Fail
+3. The model, specification, configuration and quantity of the main unit and 
+accessories match the packing list. 
+ 
+Pass     
+Fail
+4. The delivery attached documentation (Software USB flash disk, Operation 
+Manual, Customer Maintenance Card, Product Certification, etc.) is complete
+ 
+Pass     
+Fail
+If the appearance is damaged, please indicate the amount and degree of damage. If the number of accessories is 
+abnormal, please indicate the name and quantity of the materials unqualified:
+(Record abnormal cases)
+____________________________________________________________________
+________________________________________________________________________
+________________________________________________________________________________________________
+(2) Acceptance of Basic Performance
+1. Working environment
+Ambient 
+temperature
+ (
+)
+℃
+Humidit
+y
+Voltage
+(V)
+Neutral 
+ground voltage
+(V)
+Altitud
+e
+(m)
+Waste discharge 
+status
+15-30
+35%-
+85%
+220V 
+Machine: 
+220-240
+110V 
+Machine:
+110-127V
+<5
+-400m-
+3000m
+No bends, at 
+moderate height
+  Pass
+  Fail
+  Pass
+  Fail
+  Pass
+  Fail
+  Pass
+  Fail
+  Pass
+  Fail
+  Pass
+  Fail
+Note: If the altitude is higher than 3000m,  no external air pump to optional, please rise up to R&D.
+No: ZCLIA-24008-CL-2600i&CL-2800i(V1.0)                                               Version：V1.0
+
+[Page 2]
+2
+2. Detection of system status
+Path: Operating Software→【System】-【Status】
+System Status
+Check  
+Item
+Count
+Tank Status
+Working Pressure
+Requirement
+Normal
+Normal
+Normal
+Result
+Conclusion
+ Pass    Fail
+ Pass    Fail
+ Pass    Fail
+Check  
+Item
+Environment 
+Inform.
+Power
+Control Unit
+Requirement
+Normal
+Normal
+Normal
+Result
+Conclusion
+ Pass    Fail
+ Pass    Fail
+ Pass    Fail
+Temperature Status
+Check  
+Item
+Incubation 
+Module 
+Temperatu
+re
+(℃)
+Dispersion 
+Carousel
+Temperature 
+(℃)
+Substrate 
+Preheating
+Temperature
+(℃)
+Reagent 
+Compartment
+Temperature
+(℃)
+Requirement
+37±0.3
+37±0.3
+37±0.3
+2.0~8.0
+Result
+Conclusion
+ Pass    
+Fail
+ Pass    Fail
+ Pass    Fail
+ Pass    Fail
+If there are unqualified items, please check the hardware connection and tubing connection of the 
+instrument and make some adjustments.
+ 
+No: ZCLIA-24008-CL-2600i&CL-2800i(V1.0)                                               Version：V1.0
+
+[Page 3]
+3
+3. Detection of motion positioning performance
+Note: If need to align, please record the parameter; if no need, please fill “/”.
+Module
+Alignment confirmation 
+content
+Detection 
+conclusio
+n
+Parameter 
+adjustment record
+Original 
+Adjusted 
+Dispersion Unit
+(MagenentUnit)
+Cuvette Position Offset - Stop 
+Position
+ Pass      
+Fail
+Aspirate Cuvette Bottom 
+Position
+ Pass      
+Fail
+Dispense Position
+ Pass      
+Fail
+Optic and Discard 
+Unit
+(WasteDisposalUni
+t)
+Open Position
+ Pass      
+Fail
+Close Position
+ Pass      
+Fail
+Working Position
+ Pass      
+Fail
+Cuvette Loader 
+Unit
+(CVLoaderUnit)
+Cuvette Arraying Disk Cuvette 
+Feeding Position Offset - Stop 
+Position
+ Pass      
+Fail
+Gripper Unit
+(GripperUnit)
+Vertical Gripping Position on 
+Cuvette Arraying Disk
+ Pass      
+Fail
+Vertical Gripping Position in 
+Dispense Position
+ Pass      
+Fail
+Mixing Position Vertical 
+Gripping Position
+ Pass      
+Fail
+Vertical Cuvette Placing 
+Position at Waste Position
+ Pass      
+Fail
+Vertical Cuvette Gripping 
+Position at Incubation Module
+ Pass      
+Fail
+Vertical Cuvette Gripping 
+Position at Dispersion Position
+ Pass      
+Fail
+X Axis Dispersion Cuvette Hole
+ Pass      
+Fail
+No: ZCLIA-24008-CL-2600i&CL-2800i(V1.0)                                               Version：V1.0
+
+[Page 4]
+4
+Module
+Alignment confirmation 
+content
+Detection 
+conclusio
+Parameter 
+adjustment record
+X Axis Sample Dispensing 
+Position 1
+ Pass      
+Fail
+X Axis Sample Dispensing 
+Position 2
+ Pass      
+Fail
+X Axis Mixing Position
+ Pass      
+Fail
+X Axis Incubation Module Auto 
+Alignment Hole 1
+ Pass      
+Fail
+X Axis Incubation Module Auto 
+Alignment Hole 2
+ Pass      
+Fail
+X Axis Incubation Module Auto 
+Alignment Hole 3
+ Pass      
+Fail
+X Axis Incubation Module 
+Manual Alignment Hole 1
+ Pass      
+Fail
+X Axis Incubation Module 
+Manual Alignment Hole 2
+ Pass      
+Fail
+X Axis Incubation Module 
+Manual Alignment Hole 3
+ Pass      
+Fail
+X Axis Waste Position
+ Pass      
+Fail
+X Axis Discarding Position
+ Pass      
+Fail
+X-axis Cuvette Arraying Disk
+ Pass      
+Fail
+Y Axis Dispersion Cuvette Hole
+ Pass      
+Fail
+Y Axis Sample Dispensing 
+Position 1
+ Pass      
+Fail
+Y Axis Sample Dispensing 
+Position 2
+ Pass      
+Fail
+Y Axis Mixing Position
+ Pass      
+Fail
+Y Axis Incubation Module Auto 
+Alignment Hole 1
+ Pass      
+Fail
+Y Axis Incubation Module Auto 
+Alignment Hole 2
+ Pass      
+Fail
+Y Axis Incubation Module Auto 
+Alignment Hole 3
+ Pass      
+Fail
+Y Axis Incubation Module 
+Manual Alignment Hole 1
+ Pass      
+Fail
+No: ZCLIA-24008-CL-2600i&CL-2800i(V1.0)                                               Version：V1.0
+
+[Page 5]
+5
+Module
+Alignment confirmation 
+content
+Detection 
+conclusio
+Parameter 
+adjustment record
+Y Axis Incubation Module 
+Manual Alignment Hole 2
+ Pass      
+Fail
+Y Axis Incubation Module 
+Manual Alignment Hole 3
+ Pass      
+Fail
+Y Axis Waste Position
+ Pass      
+Fail
+Y Axis Discarding Position
+ Pass      
+Fail
+Y-axis Cuvette Arraying Disk
+ Pass      
+Fail
+Finger's Home Position
+ Pass      
+Fail
+Probe Unit
+(SRIUnit)
+Sample Dispensing Carousel 
+Hole 1 Horizontal Position
+ Pass      
+Fail
+Sample Dispensing Carousel 
+Hole 2 Horizontal Position
+ Pass      
+Fail
+Horizontal Wash Position
+ Pass      
+Fail
+Rd Aspirating Position 
+Horizontal
+ Pass      
+Fail
+Rc Aspirating Position 
+Horizontal
+ Pass      
+Fail
+Rb Aspirating Position 
+Horizontal
+ Pass      
+Fail
+Ra Aspirating Position 
+Horizontal
+ Pass      
+Fail
+Probe Cleanser D1 Horizontal 
+Position
+ Pass      
+Fail
+DI Water W1 Horizontal 
+Position
+ Pass      
+Fail
+Normal Aspirate Position 
+Horizontal
+ Pass      
+Fail
+Sample Dispensing Carousel 
+Hole 1 Dispense Vertical 
+Extreme Position
+ Pass      
+Fail
+Sample Dispensing Carousel 
+Hole 2 Dispense Vertical 
+Extreme Position
+ Pass      
+Fail
+Reagent Wash Vertical Position
+ Pass      
+Fail
+Reagent Carousel Vertical 
+Extreme Position (Rd)
+ Pass      
+Fail
+No: ZCLIA-24008-CL-2600i&CL-2800i(V1.0)                                               Version：V1.0
+
+[Page 6]
+6
+Module
+Alignment confirmation 
+content
+Detection 
+conclusio
+Parameter 
+adjustment record
+Reagent Carousel Vertical 
+Extreme Position (Rc)
+ Pass      
+Fail
+Reagent Carousel Vertical 
+Extreme Position (Rb)
+ Pass      
+Fail
+Reagent Carousel Vertical 
+Extreme Position (Ra)
+ Pass      
+Fail
+Probe Cleanser D1 Vertical 
+Extreme Position
+ Pass      
+Fail
+DI Water W1 Vertical Extreme 
+Position
+ Pass      
+Fail
+4. Detection of basic performance
+Test item
+Requirement
+Result
+Conclusion
+Dark Current 
+Count Diagnosis
+CPS≤350
+Pass   Fail
+DCF Diagnosis
+Relative Extreme 
+Difference≤1.5
+%
+Pass   Fail
+Background Test
+SD≤100
+Pass   Fail
+Sample Probe 
+System 
+Repeatability
+CV＜1.50%
+Pass   Fail
+Wash Buffer 
+Detection
+Contamination
+-500~500
+Pass   Fail
+If there are unqualified items, please check whether the substrate and its tubes are 
+contaminated, and whether the sampling verticality and horizontal position are appropriate.
+5. Barcode stability test
+Test item
+Conclusion
+SDM Bar Code Scanning and Sample Detection 
+Stability Test
+Pass   Fail
+Reagent Bar Code Scanning Stability
+Pass   Fail
+If there are unqualified items, please check if the barcode meets the requirements and if the 
+No: ZCLIA-24008-CL-2600i&CL-2800i(V1.0)                                               Version：V1.0
+
+[Page 7]
+7
+scanning position is appropriate.
+No: ZCLIA-24008-CL-2600i&CL-2800i(V1.0)                                               Version：V1.0
+
+[Page 8]
+8
+(3) Acceptance of Clinical Performance
+1. Repeatability test
+Take the high-value quality control of each project and repeat the testing for the following 15 times, 
+with a standard of 5%.
+If there are unqualified items, please check dispersion module: dispense station vertical position,  
+aspirate station vertical position and peristaltic pump aspirate volume.
+No: ZCLIA-24008-CL-2600i&CL-2800i(V1.0)                                               Version：V1.0
+     Ite
+m
+Result
+LH
+Anti-Tg
+Anti-TPO
+Anti-HCV
+Anti-TP
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+MEAN
+SD
+CV
+Criteria 
+CV ≤
+≤5%
+≤5%
+≤5%
+≤5%
+≤5%
+PASS/
+Fail
+
+[Page 9]
+9
+Overall conclusion of installation acceptance:          
+Pass         
+Fail
+Description of exception and troubleshooting suggestions:
+____________________________________________________________________
+________________________________________________________________________
+________________________________________________________________________________________________
+Remarks:
+1.The test process of this acceptance report must be carried out by a technician designated or authorized by Mindray.
+2. The test procedure of this acceptance report must be carried out in strict accordance with the CL-2600i/CL-2800i installation 
+guide.
+3. This acceptance report only describes the working status and performance of the instrument under test at the time of detection.
+4. Mindray has the final interpretation of this installation acceptance report.
+No: ZCLIA-24008-CL-2600i&CL-2800i(V1.0)                                               Version：V1.0
+
+## Handover Form for Engineers and Applications Specialists
+
+[Page 1]
+1. Machine Information
+Hospital Name
+ Service Engineer
+Lab leader
+Contact
+Machine Model
+Machine SN
+Software Version
+Installation Date
+Applications Specialist
+Chemistry
+2. System Basic Performance
+System Check
+Completion time
+Substrate lot
+No.
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+SD
+#DIV/0!
+#DIV/0!
+#DIV/0!
+AVE
+#DIV/0!
+#DIV/0!
+#DIV/0!
+CV
+#DIV/0!
+#DIV/0!
+#DIV/0!
+Conclusion
+#DIV/0!
+3. Clinical Performance Validation
+Repeatability(RLU)
+Chemistry
+LH
+Anti-Tg
+Anti-TPO
+Reagent Batch No.
+QC Lot No.
+Wash Buffer Lot No.
+Cuvette Lot No.
+Test Date/Time
+1
+2
+3
+4
+5
+System Check Log Path：D:\Mindray\CL-2600i\WorkStation\EngineerSoft\SAD_1_Workd
+Sample Probe 
+System 
+Repeatability
+Background
+ Test
+Wash Buffer 
+Detection
+
+[Page 2]
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+SD
+#DIV/0!
+#DIV/0!
+#DIV/0!
+AVE
+#DIV/0!
+#DIV/0!
+#DIV/0!
+CV
+#DIV/0!
+#DIV/0!
+#DIV/0!
+Conclusion
+#DIV/0!
+4. Remaining consumables support standby days
+CL-2600i&CL-2800i
+Consumables
+Days Available
+Wash Buffer(%)
+80
+153.8 
+100%=10L
+Cuvette(PCS)
+800
+620.8 
+Cuvette inventory: C
+Substrate 1(T)
+47
+448.0 
+Channel 1 is primed
+Substrate 2(T)
+145
+If all performance ite
+65
+13.5 
+Note: The volume c
+65
+12.1 
+Note: The volume c
+Auto Maintenance Setting When Service Departure(Must be selected)
+Default Setting
+Current Setting
+Daily clean
+7:00
+7:00
+7
+7
+Daily dosage calculation
+CL-2600i&CL-2800i
+Wash Buffer(ml)
+21
+3
+3
+Daily clean(Each time)
+49
+0.86
+0
+Daily Consumption
+52
+1.3 
+0.4 
+5. LIS connection
+是         □
+否      □
+The service engineer to fill in the remaining consumables on the automatic maintena
+For applications specialist, onsite training should be conducted within the days that
+Current Remaining 
+Quantity
+Probe cleanser（%）
+DI water（%）
+Effect check（day）
+Cuvette（PCS）
+Substrate（T）
+Effect check(Each 
+time)
+
+[Page 3]
+Connected, and in normal use, please tick Yes.
+Not connected. Please tick No. Note the reason and estimated connection time.
+6. Other Remained Problem
+Problem
+Remarks: fill in the reason for disconnection and the estimated 
+connection time.
+Note: After completing this form, engineers should send data 
+information to the applications specialist. If it does not respond, 
+engineers should call for confirmation. The handover order is uploaded 
+together with the installation report to the FSM/CRM work order.
+No：ZCLIA-24010-CL-2600i&CL-2800i(V1.0)
+Version：V1.0
+
+[Page 4]
+#DIV/0!
+Anti-HCV
+Anti-TP
+kdirectory\Diagnostics
+Substrate Background: SD≤100，3000＜AVE＜6000 
+Wash Buffer Detection ：-500<Contamination<500
+ 
+Sample Probe System Repeatability segmented index (CV): 
+A. If it is more than 1.5%, it is not accepted.  
+B. Less than 1.5% is acceptable. 
+C. The requirements of key customers are less than 1.2%. 
+D. 850000<AVE<1350000
+Wash Buffer 
+Contamination
+1.The chemistry can choose the actual 
+testing conducted by the client
+2.The index of repeatability is CV<5%.
+
+[Page 5]
+#DIV/0!
+#DIV/0!
+#DIV/0!
+#DIV/0!
+#DIV/0!
+#DIV/0!
+Check according to the scale line on the hopper.
+d 40 times.Prime channel 2 for 40 times. A total of 310T is consumed.
+ems pass the test, substrate 98T is used in total.
+orresponding to 100% is about 25 mL.
+orresponding to 100% is about 65 ml
+Probe cleanser(ml)
+DI Water(ml)
+0
+0
+1.2
+3.5
+1.2
+3.5
+ance setup screen and screen when the analyzer leaves, and attach a photo if necessary. 
+t the remaining consumables can be supported. Otherwise, the user should be notified to add
+
+[Page 6]
+consumables, recalculate the days that the analyzer can be supported, and avoid automa
+
+[Page 7]
+atic maintenance (daily cleaning + effect detection) and abnormal performance of the analy
+
+[Page 8]
+yzer.
+
+## Fault Information Feedback Form
+
+[Page 1]
+IVD Global Technical 
+Support Dept. 
+CL-2600i&CL-2800i Fault Information Feedback Form (V1.0)
+Instrument 
+S.N.
+Customer 
+Name
+Installed 
+Date
+Failure 
+Date
+Software 
+Version
+Contact
+Failure Description 
+(Note: if it has more than one failure, please fill each failure in separate feedback form. Every form only 
+contains one failure for analysis.)
+Failure 
+Information
+1.
+Please describe step by step how the problem happened.
+2.
+When the failure occurred (the data and time)
+3.
+Please describe the failure phenomenon. It would be best if you could provide pictures. 
+4.
+Error code, warning message from the operation software
+Failure 
+frequency
+ Always               
+ Frequent: _______times per day
+ Occasional：_______times per month
+ Irreproducible         
+ Others＿＿＿
+NO: ZCLIA-24016-CL-2600i&CL-2800i(V1.0)               1 / 5                                    Version: 1.0 .
+
+[Page 2]
+IVD Global Technical 
+Support Dept. 
+What 
+corrective 
+action the 
+field 
+engineer 
+performed
+What 
+was 
+the 
+result
+Information 
+to be 
+feedback
+Please feedback the following information:
+1、Manual Export
+1）The LOG file corresponding to the failure date file location is：
+DM Client Logs：D:\DMClientData\Log
+DM Server Logs：D:\DMServerData\DMS\Log
+DM User Configuration：D:\DMServerData\DMS\UserConfig
+DM Binary：D:\DMServerData\DMS\dat
+Instrument log：
+D:\Mindray\CL2600i\WorkStation\SAD_1_WorkDirectory\InstrumentLOG；
+D:\Mindray\CL2600i\WorkStation\SAD_1_WorkDirectory\ExceptionLog；
+WorkStation log：
+D:\Mindray\CL2600i\WorkStation\WorkstationLOG
+D:\Mindray\CL2600i\WorkStation\ExceptionLog
+Host log：//Service User Tool does not support to export “Host log”, please manual 
+Export
+D:\Mindray\CL2600i\WorkStation\SAD_1_WorkDirectory\
+tracelogclient_win32\
+log\192.168.23.250
+DRC log：//Service User Tool does not support to export “Host log”, please manual 
+Export
+D:\Mindray\CL2600i\WorkStation\DRC\DataLog
+2）Upgrade log: For upgrade failure, please return upgrade log
+D:\Mindray\CL2600i\WorkStation\dmn
+3）For incidents involving abnormal shutdowns, database errors, and abnormal clinical 
+NO: ZCLIA-24016-CL-2600i&CL-2800i(V1.0)               2 / 5                                    Version: 1.0 .
+
+[Page 3]
+IVD Global Technical 
+Support Dept. 
+results, database files need to be returned. The location of the database file is：
+D:\Mindray\CL2600i\WorkStation\SAD_1_WorkDirectory\SAD_DATA.db 
+(It 
+needs to restart computer then copy file)
+4）For software issues, please provide some screenshots.
+5）Return logs for the day of the malfunction, the day before, and the day after (total of 3 days)
+2、Export using Service User tools
+NO: ZCLIA-24016-CL-2600i&CL-2800i(V1.0)               3 / 5                                    Version: 1.0 .
+
+[Page 4]
+IVD Global Technical 
+Support Dept. 
+NO: ZCLIA-24016-CL-2600i&CL-2800i(V1.0)               4 / 5                                    Version: 1.0 .
+
+[Page 5]
+IVD Global Technical 
+Support Dept. 
+R&D Reply
+NO: ZCLIA-24016-CL-2600i&CL-2800i(V1.0)               5 / 5                                    Version: 1.0 .
+Please 
+select 
+all
+
+## Installation Report RCLIA-24001
+
+[Page 1]
+Chemiluminescence Immunology Analyzer Installation Report
+RCLIA-24001-All products(V1.0)
+Customer Name
+Installation Order 
+Analyzer Model
+Analyzer SN
+Engineer Name
+Installation Date
+Basic Acceptance
+No.
+Chemistry
+Content prompt
+Conclusion
+Remarks
+1
+2
+3
+The middle-layer unit displays OK, without exception in red
+All subunits of the slave are OK without exception in red
+4
+Sample Probe unit
+Reagent probe unit
+Gripper Unit
+Dispersion Unit
+Reaction Carousel/Incubation Unit
+Reagent carousel unit
+Waste Aspirating Unit
+Cuvette Loader Unit
+Sample Delivery Unit
+5
+SPT
+DCF Stability Test ( R.E.D< 1.5%) :_________;
+Dark Count  ( Maximum< 1.5%) :_________;
+Substrate background test (SD< 100) :_________;
+Sample Probe System Repeatability (CV<1.5%)_______;
+6
+Reagent Bar Code Scanning Stability Test
+Sample Bar Code Stability Test
+Clinical Performance Acceptance(Repeatability Test)
+No.
+LH
+Anti-HCV
+Anti-TP
+Anti-TPO
+Anti-TG
+Remarks
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+MEAN
+SD
+CV
+onclusio
+Maintenance Training Acceptance
+No.
+Work Content
+Conclusion
+1
+Instruct the customer to check the probe
+2
+Guide the customer to perform the probe special wash
+3
+Guide the customer to clean the aspirate probes
+4
+Instruct the customer to clean the waste tubes
+5
+Instruct the customer to perform Daily Clean
+6
+Instruct the customer to perform Effect Check
+Acceptance of 
+Appearance, 
+Quantity, Etc
+1) Internal and external packaging (no damage, bumps, soaking, 
+damp, deformation, etc.)
+2) Appearance of equipment and accessories (without damage, 
+rust, bumps, etc.)
+3) The model, specification, configuration and quantity of the 
+main unit and accessories comply with the packing list.
+4) The accompanying documents (operation instructions, 
+maintenance card, product certificate, etc.) are complete.
+□ Pass □ Fail □ Not involved
+If the appearance is damaged, please 
+indicate the amount and degree of damage. 
+If the number of accessories is abnormal, 
+please indicate the name and quantity of 
+the materials unqualified:
+Working 
+Environment
+1) Ambient temperature (15~30℃):_________;
+2) Humidity(35~85%):________;
+3) Voltage(V):________;
+4)  Ground voltage(<5V):______;
+5) Altitude(m):_______;
+□ Pass □ Fail □ Not involved
+System Status 
+Check
+□ Pass □ Fail □ Not involved
+If there are unqualified items, please check 
+the hardware connection and tubing 
+connection of the instrument and make 
+some adjustments
+□ Pass □ Fail □ Not involved
+1) The temperature option is not marked in red.
+2) Power options are not marked in red
+3) No exception is marked in red for fluidic options.
+□ Pass □ Fail □ Not involved
+Motion Positioning 
+Performance Test
+□ Pass □ Fail □ Not involved
+If there is any unqualified item, please use 
+the alignment tool to calibrate it and keep 
+the parameter records.
+(Unqualified item - original parameter - 
+Adjusted parameter)
+_____;_______;_______;
+_____;_______;_______;
+_____;_______;_______
+□ Pass □ Fail □ Not involved
+□ Pass □ Fail □ Not involved
+□ Pass □ Fail □ Not involved
+□ Pass □ Fail □ Not involved
+□ Pass □ Fail □ Not involved
+□ Pass □ Fail □ Not involved
+□ Pass □ Fail □ Not involved
+□ Pass □ Fail □ Not involved
+□ Pass □ Fail □ Not involved
+If there are unqualified items, please check 
+whether the substrate and its tubes are 
+contaminated, and whether the sampling 
+verticality and horizontal position are 
+appropriate.
+□ Pass □ Fail □ Not involved
+□ Pass □ Fail □ Not involved
+□ Pass □ Fail □ Not involved
+Reagent Probe System Repeatability (CV<1.5%)______；
+□ Pass □ Fail □ Not involved
+Bar Code 
+Performance Test
+□ Pass □ Fail □ Not involved
+If no passed, please check if the barcode 
+meets the requirements and if the scanning 
+position is appropriate.
+□ Pass □ Fail □ Not involved
+1)Take a 2 mL fresh serum and repeatedly 
+test the following items 15 times. If the 
+hospital does not carry out the following 
+items, please select one of the most 
+concerned items in the hospital for testing. 
+The Coefficient of Variance (CV) is 5%;
+2)If there are unqualified items, please 
+check dispersion module: dispense station 
+vertical position,  aspirate station vertical 
+position and peristaltic pump aspirate 
+volume.
+□ Pass □ Fail
+□ Pass □ Fail 
+□ Pass □ Fail 
+□ Pass □ Fail 
+□ Pass □ Fail 
+□ Pass □ Fail □ Not involved
+□ Pass □ Fail □ Not involved
+□ Pass □ Fail □ Not involved
+□ Pass □ Fail □ Not involved
+□ Pass □ Fail □ Not involved
+□ Pass □ Fail □ Not involved
+Overall conclusion of 
+installation acceptance
+□ Pass □ Fail
+Exception Description and 
+Suggestions
+
+[Page 2]
+Signature of the engineer:
+Signature of the customer:
+Date:
+Date:
+
+## Repair Report RCLIA-24002
+
+[Page 1]
+Chemiluminescence Immunology analyzer Repair  Report
+RCLIA-24002-All products(V1.0)
+Customer Name
+Analyzer Model
+Analyzer SN
+Service Order No.
+Engineer Name
+Date
+No.
+Items
+Prompt
+Result
+Conclusion
+Remarks
+1
+No.
+Items
+Times
+Actual Value
+Times
+Actual Value
+Result
+Conclusion
+2
+DCF diagnosis
+1#
+11#
+2#
+12#
+3#
+13#
+4#
+14#
+5#
+15#
+6#
+16#
+7#
+17#
+8#
+18#
+9#
+19#
+10#
+20#
+No.
+Items
+Times
+Actual Value
+Times
+Actual Value
+Result
+Conclusion
+Remarks
+3
+1#
+11#
+2#
+12#
+3#
+13#
+4#
+14#
+5#
+15#
+6#
+16#
+7#
+17#
+8#
+18#
+9#
+19#
+10#
+20#
+No.
+Items
+QC No.
+Chemistry
+Target
+SD
+In-Control
+Conclusion
+Remarks
+4
+QC test
+1
+2
+3
+4
+5
+6
+No.
+Items
+Prompt
+Conclusion
+Remarks
+5
+Analyzer Status
+Make sure all the analyzer status are normal on the analyzer status screen.
+6
+Recommended by the engineer:
+Customer comment:
+Signature of the engineer:
+Signature of the customer:
+Date:
+Date:
+Dark Count 
+Diagnosis
+Perform dark current count diagnosis and record the 
+maximum value of dark current count. This interface 
+determines whether this item is pass.
+Maximum value:
+___________
+□Pass
+□Fail
+Average value:
+___________
+□Pass
+□Fail
+Perform the DCF diagnosis 
+procedure, record the test results 
+and the mean, and check if the 
+result is pass.
+Substrate 
+Background
+SD:
+__________;     
+                   
+Average value:
+___________
+□Pass
+□Fail
+Perform the substrate 
+background test procedure 
+(twenty times for CL6000i&8000i 
+series and ten times for other 
+models, "/" for 11#~20#), record 
+the test results, SD and average 
+value, and check if this item is 
+Pass.
+Actual 
+Value
+□Yes □No
+□Pass
+□Fail
+Select the chemistry on user end, 
+perform at least one QC test, and 
+record the chemistry, target, SD 
+and actual value. Fill the blank line 
+with "/," and the test results 
+should be In-control.
+□Yes □No
+□Yes □No
+□Yes □No
+□Yes □No
+□Yes □No
+□Pass
+□Fail
+Customer 
+Communication
+After the maintenance, communicate with the customer to confirm that the analyzer is 
+normal and can be delivered to the customer for normal use.
+□Pass
+□Fail

@@ -1,0 +1,6540 @@
+# CL-2600i & CL-2800i Training slides (Service V2.0, Installation V1.0, Maintenance V1.0, New Function V1.0)
+
+
+## Service Training V2.0
+
+[Page 1]
+© 2018 Mindray Confidential
+CL-2600i Service Training
+ OTY-12002 (4.0)
+	
+		
+  !  "#  $ %
+
+[Page 2]
+© 2018 Mindray Confidential
+2
+Principle
+& ' (&)*$+,,%((	*
+Throughput
+500t/h
+480t/h
+240t/h
+240t/h
+120/180t/h
+180t/h
+Model
+CL-8000i
+CL-6000i
+CL-2600i
+CL-2000i
+CL-1000i/CL-1200i
+CL-900i
+Fastest result 
+time
+17min
+Reagent 
+positions
+36
+36
+25
+36
+25
+15
+Sample 
+positions
+300
+300
+70
+300
+60
+50
+Consumables 
+Unattended
+>4hour
+>4hour
+>4hour
+>4hour
+>4hour
+>4hour
+	
+
+
+
+
+
+
+	
+
+[Page 3]
+© 2018 Mindray Confidential
+3
+
+
+
+
+
+
+ !
+"
+#$"%&
+'(
+)
+*
+	
+
+
+
+
++*
+
+, -!
+.	
+
+	
+
+
+(&
+
+
+[Page 4]
+© 2018 Mindray Confidential
+4
+
+
+ - !
+"
+ / MaximumThroughput 0
+123
+
+
+	
+
+14
+
+
+	
+
+53
+67
+89,
+
++
+7:
+87;
+7<:
+8!7;
+1145mm
+873mm
+
+
+	
+
+[Page 5]
+© 2018 Mindray Confidential
+5
+
+
+	7:=7<:
+
+[Page 6]
+© 2018 Mindray Confidential
+6
+
+>?#
+•
+./*(		(	(..			((	.	0(
+•
+1		*/(		(	
+00/		2.1(
+			(
+3	0	
+0+	0
+2.	4(	4442.14
+0	.5(6.52.1(
+	
+	
+
+	
+*
+	
+
+[Page 7]
+© 2018 Mindray Confidential
+7
+
+@Awaterfall vacuum washing + Enhanced Washing
+ eliminate carry-over -!
++9*
+
+
+
+B*
+
+
+
+*
+	
+
+[Page 8]
+© 2018 Mindray Confidential
+8
+
+'C
+
+	
+
+		*.	*2	*/	
+7		/8	1		
+9(	
+:;9
+&
+<==>
+QC 
+H
+QC 
+L
+*
+	
+
+[Page 9]
+© 2018 Mindray Confidential
+9
+
+6
+•
+
+
+
+'
+
+	
+!D
+EDD-
+•
+
+76
+• 
+		
+
+
+	
+
+,
+
+.	
+
+[Page 10]
+© 2018 Mindray Confidential
+10
+F)
+'
+,G!EH
+
+'
+
+89
+
+
+ I
+•
+	1	6	.
+1(
+•
+3...(
+/		
+J
+'
+
+K '
+•
+./	2
+6	.(
+•
+?/0
+(	0
+•
+3.(	
+&
+#
+•
+@)(*(.(0
+L
+('M#
+•
+
+.
+•
+3.	(	
+	.1*((
+J
+'
+%K
+,
+*'M%
+'
+.	
+
+[Page 11]
+© 2018 Mindray Confidential
+11
+
+
+:*(@116	.A0	
+*(.
+9	.1*+.
+	0*(
+B3	0C	.0*(
+!1	.0"
+	(/0*(
+D((*(
+#(	(*(
+9. Incubation & Photometry & Reaction System
+: E	(C	.0*(
+::@	+.
+:F.(*(
+:9C	.6	*(
+:		0(
+
+[Page 12]
+Part
+1
+System Overview and Configuration
+System Overview 
+System Configuration
+
+[Page 13]
+© 2018 Mindray Confidential
+13
+!-!F,,(
+*
+7
+
+#	.	.+	
+$,	.	.(G%
+7: ' ?!  +H!  
+7<: ' ?:   +H!  
+7I: J $::B7#D9%
+ 
+;C
+	.*
+7
+
+
+
+
+*8M
+
+
+
+
+
+*7
+
+#@	+	
+$,	.	%
+
+[Page 14]
+© 2018 Mindray Confidential
+14
+!-
+N
+
+
+"
+# 
+;C
+
+
+'.#(
+
+"
+#@(K
+6(66.(((
+6(6
+.((
+
+J
+#	.6.	.1.
+
+,
+#:   L4(*:L
+
+J,
+# :9BL4(*:L
+
+,
+#: (	(;	G4		.D	G(		
+$D (	((%
+
+J
+#B	0((4/0	.	M#N
+
+'
+7
+ I 9DN4: O(( P : 	((4:
+		((	.!		(( Q
+
+J
+CO#:80(((1880
+
+6
+#@.((	((4#((42.6	
+	(.((
+
+F
+#!((	
+	42.6	
+
+'
+#(	.	(	
+
+Wash buffer load: 1 wash buffer(10L) load and a 5L wash buffer tank , can 
+be replaced during test.
+
+Solid waste recycling: 1 solid waste container(605 waste cuvettes) load 
+and a waste cuvette buffer box , can be replaced during test.
+)*
+!  $	.%:B  P  Q R: !  P  Q R:!  P C QS B G0$T: >%
+!  $	.%::B P  Q R:P@ P  Q R:9  P C QS 9 BG0$T: >%
++((*: BG0$T: >%
+
+(
+!  :!B 
+,6. 1(	U:  S :: :D1(	U:B
+/(G(
+
+  M9    P : !G,	MD G,	%
+C
+/	(A0.4,(	10	.6G	./
+6	G	.C+/	/0
+Arm Monitor
+CL-2600i
+PC
+Monitor
+Without
+1
+1
+1
+With
+2
+/
+/
+
+[Page 15]
+© 2018 Mindray Confidential
+15
+!-@
+N
+
+
+
+
+
+
+V8#
+		*)(	*6	*(0.(
+.	..
+VQ
+(#
+		*)	(		(	6(.	.
+		.	..	(	.06	0	.(	(
+VJ#
+		*)	(((		(	6(.(	..	(
+(	(((
+V
+89
+		*)(0
+
+[Page 16]
+© 2018 Mindray Confidential
+16
+1.3  System Configuration-Sample racks indicator
+9
+
+
+
+!&0*	KP		
+V Indicator 
+M#
+	(.46(		G		.	
+V8'9#
+	((046(		G		.
+		..(		G		G/	
+V8'9#
+		((.4
+9'9
+
+	
+
+VQ
+(#
+		(((		(	6(	*+C@+&/
+	
+
+[Page 17]
+© 2018 Mindray Confidential
+17
+!-@
+N
+
+'
+
+
+
+
+'
+0
+	(0
+0G
+&8	(2(
+(
+05
+.	4(.
+
+[Page 18]
+© 2018 Mindray Confidential
+18
+1.3 
+N
+
+''
+
+
+8
+
+
+
+
+
+
+'
+(	:;
+(	
+
+
+. R 
+'
+0G
+8	42(*	.06
+05
+.	4(.
+?/
+/(	0((		.4((2G*	.
+((	
+3	0	(
+
+
+. R 
+
+'-.(GWJ
+W(/6		.
+6	/.6./0	0.(G1
+0G
+
+	0.(G1	(./	.0	04(.
+(	0.(G1
+05
+X(.
+?/
+E0	0.(G14((		0
+((
+E	(?5
+
+
+. R 
+'
+0G
+42(*	.06
+05
+.	4(.
+?/
+/
+E	(	
+
+
+. R 
+'
+0G
+42(*	.06
+05
+X(.
+?/
+/	066	(	4.(((((
+(/6	
+(	:
+(	
+3	0
+	(
+E	(	
+E	(?5
+Waste cuvette buffer box
+
+[Page 19]
+
+1
+*((
+
+
+
+@1	(
+
+(.
+
+[Page 20]
+© 2018 Mindray Confidential
+20
+2.1 System composition 
+!  
+	.1*+.
+	0*(
+3	0C	.0*(
+1	.0"
+
+	(/0*(
+Incubation & Photometry &
+ Reaction System
+@	.
+F.(*(
+Storage channel 
+
+	(/	(
+	0;(	0	
+Probe Module
+Probe Cleaning Module
+Probe Drive Module
+2.1.
+	;,	
+3	0
+3	0	(
+90°6.(	(
+1	.
+
+(	(*(
+(	
+(	Y.
+	module
+,((*
+Vortex  mixing module
+E	(C	.0*(
+(	06	(	.(	.00.
+1.(	.0.
+E	(		.buffer box .
+C	.6	*(
+
+	.E	(?5
+((*(
+@1Z60.
+Dispersion module
+
+[Page 21]
+© 2018 Mindray Confidential
+21
+2.2 Overall structure
+Arm moni tor 
+i nstal l ati on 
+col umn
+Di spersi on
+Probe
+Sampl e del i very 
+modul e 
+Substrate
+DI water and 
+DC
+Reagent 
+carousel
+Cuvette auto 
+l oader
+Aspi rati ng waste  
+and shadi ng l i ght 
+modul e
+Photometer 
+Assembl y
+Sampl e/Di l uti on 
+Pl ate
+Gri pper
+Incubat
+i on 
+modul e
+Auto cuvette 
+di scardi ng 
+modul e
+90°6.(	(
+
+[Page 22]
+© 2018 Mindray Confidential
+22
+2.2 Overall structure
+5L buffer tank
+E	(	
+Boards Module
+90°6.(
+	(
+Circuit interface 
+module
+Power module
+Fluidic Modular
+ Assembly
+Fluidic inlet/outlet
+ module
+?,
+(		
+8
+Wash buffer
+E	(58
+Dispersion 
+Peristaltic Pump
+Vacuum waste pump*2
+wash solution inlet pump*1
+
+[Page 23]
+© 2018 Mindray Confidential
+23
+2.3 Test procedure
+S
+A
+Incubation
+Dispersion
+6min
+S
+A
+First incubation
+6min
+Second incubation
+Dispersion
+One-step 
+method
+Two-step 
+method 
+one-
+dispersion
+R
+Optical measurement
+Optical 
+measurement
+First-step R
+Second-step R
+S
+A
+First incubation
+Dispersion
+6min
+Second incubation
+Dispersion
+Optical 
+measurement
+First-step R
+Second-step R
+Two-step 
+method 
+two-
+dispersion
+S
+Incubation
+Sample 
+preprocessing 
+fluid
+Sample 
+preprocess
+Sÿ
+A
+Incubation
+Ă Ă
+6min
+R
+Optical 
+measurement
+Sample 
+Pre-dilution
+S
+Sample 
+preprocessing 
+fluid
+Sÿ
+A
+Incubation
+Ă Ă
+6min
+R
+Optical measurement
+
+[Page 24]
+Part
+3
+System Introduction 
+Sample Delivery Module
+
+(.
+
+[Page 25]
+© 2018 Mindray Confidential
+25
+
+The sample delivery module is located on the left of the analyzer. There are 7 storage channels in total. Each channel 
+provides the functions of placing, temporarily storing, and retrieving sample racks. Transfer mechanism transports sample 
+racks between storage channels  and scanning/sampling channel.
+3.1 System Introduction 
+	1*
++.
+	0	
+		
+
+	(/
++	(
+	0;(	0
+	
+
+[Page 26]
+© 2018 Mindray Confidential
+26
+3.1 System Introduction 
+The CL-2600i can be interconnected with BS-600M or BS-1000M. Please remove CL-2600i sample delivery 
+module limit stud when interconnecting. Then transfer mechanism of CL-2600i can transport sample racks 
+between biochemistry and immunoassay.
+Limit stud
+
+[Page 27]
+© 2018 Mindray Confidential
+27
+@-!
+
+
++[
+P +!+[ Q
+\((
+P ,C@!:+\@ Q
+\.((
+P ,C@!9+\? Q
+[((
+P ,C@!B+[@ Q
+[.((
+P [,C@ Q
+((
+P ,C@@ Q
+	0(
+((
+P ,C@ Q
++
+P +!9+ Q
++\
+P +!:+\ Q
++1
+((6
+
+.((
+P ,C@!+@ Q
+		G
+((6(
+P 
+3E:MD Q
+
+		((
+P ,C@!+\+ Q
+3	G.((
+P ,C@!D+ Q
+V
+#:]4]49]4]4B]4!]4D](
+(6( P 
+3E:MD%
+V"	7SO#\4\.((4\
+((4		(( ^
+V"	7QO#[4[((4[
+.((K
+
+V"	7TO#4(( _ 
+	0((( ^
+V"	7#3	G.((
+V%#
+.((
+V67
+
+,#1((6
+
+!  (	.1*.(4(((	.((6(	.(.	(/6(
+
+[Page 28]
+© 2018 Mindray Confidential
+28
+@-"
+
+
++		)	
+`
+,		(	)	K
+a
+:]MD]		G.	((	G0K
+=
+((	.((6((/G
+b
+	(	(/G
+c
+
+	(/	(
+d
+
+	(0		(		G((	0
+	(
+e
+:]MD]		G.	((G0K
+1
+2
+3
+4
+5
+6
+7
+	0	(
+$,	03	G(%
+	0	(
+$3103	G(%
+U
+
+	(/+	(
+$
+	((3	G(%
+	0;(	0	
+$	03	G(	.
+(%
+	0;(	0	
+$	0
+(%
++
+(.
+
+"
+ ' &8	0(	f		3(	K
+
+
+ ' 6	A(46A(
+
+
+ ' 	/	0	(	4			.(	(
+
+V
+?/(	(4	((	(.46(	g0(
+
+[Page 29]
+© 2018 Mindray Confidential
+29
+@-"
+
+
+[Page 30]
+Part
+4
+Probe Module
+Sampling System
+Probe Cleaning Module
+Probe Drive Module 
+and Sample/Dilution 
+Plate
+Liquid level detection
+
+[Page 31]
+© 2018 Mindray Confidential
+31
+4.1  Probe Module
+
+"#
+
+0((		.	0
+	(	;.((0
+
+3	0(	0((	0
+
+
+/	.(		.(.
+	*16(	(
+
+/(	0(*0
+
+E	(50.
+
+#
+
+	:   L4	(.*:L
+
+3	0 :9BL4	(.*:L
+	
+
+E	(5
+0.
+2.1
+?	.
+,
+
+[Page 32]
+© 2018 Mindray Confidential
+32
+4.2 Probe Cleaning Module
+Wash well structure
+
+Probe exterior wash: Classic shower wash
+
+The wash well has a metal structure whose position is 
+automatically calibrated.
+,(			*
+		.	(
+Interior and exterior wash sensor
+
+Both the interior and exterior wash probes have clog 
+pressure sensors, which can monitor the wash effect in 
+real time.
+6	(
+0((((
+&86	(
+0((((
+
+[Page 33]
+© 2018 Mindray Confidential
+33
+4.3 Probe Drive Module and Sample/Dilution Plate
+C)	
+.((
+C)	
+((
+	
+((
+..((
+C)	
+
+	
+
+,(
+			*
+		.	
+(
+C((
+	0;0
+,(:
+	0;0
+,(
+Probe Drive Module
+	;,	
+
+[Page 34]
+© 2018 Mindray Confidential
+34
+Pin
+Signal Description
+Status
+7
+GND
+/
+2
+Anti-collision 
+signal
+4V/0V
+1
+Level detection 
+signal
+0V/4V
+9
+12V 
+power supply
+12V±0.6V
+Since the sample is the first component of the reaction solution to 
+be added, the cuvette should be empty during the addition 
+process, so that the level detection is not performed during 
+dispense process. 
+The positions for level detection include SDM aspirate position, 
+wash solution position, dilution position and wash well. 
+Confirm the level detection of the reagent probe during aspiration
+Vertical collision detection
+4.4 Liquid level detection
+	6
+		.
+,/	
+	(
+((G
+
+
+
+
+B
+
+>W?
+6
+(6
+>	C,?
++
+$ B%
+hi4cij
+
+hc`4aiej
+(./	(	
+(. O/1*BL	(	
+(. B/	(	(	
++
+$%
+hi4cij
+
+hc`4aiej
+(./	(	
+(. /1*BL	(	
+(. B/	(	(	
+	
+hi4aiej
+.(		
+,	(
+?
+hi4aiej
+
+
+[Page 35]
+Part
+5
+Reagent bottle 
+Reagent Handling System
+Reagent Refrigeration 
+Module
+Reagent carousel 
+module
+
+[Page 36]
+© 2018 Mindray Confidential
+36
+E-!J8
+
+
+
+1		0	.(	(6	0		0
+	(		./(	.		.			8(/
+.*
+
+,(	0/	0
+
+
+	0		0	.(	0		80.4	.		/(	
+(*	*.(.(./80
+1		0 +	0	
+	0
++80
+(
+(	0
+	0(
+310
+	0(
+
+[Page 37]
+© 2018 Mindray Confidential
+37
+5.1 Reagent Bottle
+Support 100 tests/pack and 50 tests/pack
+Support up to 4 components, which are divided into Ra, Rb, Rc, and Rd reagents according to their functions.
+Ra is a magnetic particle reagent (or simply a magnetic bead reagent);
+Rb is an enzyme labeling reagent;
+Rc and Rd are wash buffer and sample handling solution (or auxiliary reagent for short), respectively.
+The positions of Ra and Rb are relatively fixed, and those of Rc and Rd may be adjusted according to their volume.
+Allowable loading range for each component:
+First cavity(Ra): 25-50 L, increased by 1 L; 
+Second cavity(Rd): 20-135 μL, increased by 1 μL; 
+Thrid cavity(Rb): 25-50 L, increased by 1 L;
+Fourth cavity(Rc): 25-50 L, increased by 1 L; 
+First cavity 
+for magnetic 
+particles
+(Ra)
+Fourth cavity 
+for buffer 
+(Rc)
+Third cavity 
+for enzyme 
+label reagent 
+(Rb)
+Second cavity for 
+sample processing 
+fluid 
+(Rd)
+From the head to the tail of the reagent bottle and 
+from the inner ring to the outer ring of the reagent carousel
+
+[Page 38]
+© 2018 Mindray Confidential
+38
+5.2 Reagent carousel module
+
+
+	0/:  (6.4(		((	.*O 
+.0(...	O k6.(	(	1..6.((
+
+B	0((
+
+	G01
+	
+	(1
+((
+	(1	0
+.(
+P 3,C@ Q
+C(
+P 3,C@@ Q
+
+	((
+P 
+&+,&3 Q
+	0	0	(1
+		0	(1
+3	0(	
++(	0
+3	0
+/0	.
+3	0	*.
+	0	0	(1
+		0	(1
+.(
+C(
+
+	((
+0(..1	((*
+0/	/	.
+O k6.(
+	(
+
+[Page 39]
+© 2018 Mindray Confidential
+39
+E-@JJ	
+7
+
+3	0/0		((:4Blm40	1	n
+F	 '  S ../0	0/		.C.0/	
+, '  S /8.( MBB4	0/0			*/
+	0,	(	6	0/0	.
+..
+/0	0/	
+..
+	.	
+C.
+0/	
+C.
+	.	
+,7
+V
+#
+
+.((/C.	.		.C
+.0/		.5/:  
+	0/0	.4(	0
+/0	.(/6	(
+		
+
+[Page 40]
+Part
+6
+Cuvette Auto Loading & Transferring System 
+Cuvette Auto Loader
+Gripper
+Gripper Test procedure
+
+[Page 41]
+© 2018 Mindray Confidential
+41
+6.1 Cuvette Auto Loader
+,G
+,G	
+/	
+0	
+0((
+	..
+((
+C*
+((
+
+
+#
+&
+ I
+:  1(		..
+&
+
+#
+/(	G/1
+7O#
+,11(G	/
+4	G1	(.
+G
+9#
+,G16(A.
+
+
+
+
+#
++1/G
+#
++	G1	(	1G
+6
+#
++	G(/(0	6
+G(((	(
+
+	 '
+1.	.(/1(G
+
+C
++8
+,G
+1(60
+	G
+
+[Page 42]
+© 2018 Mindray Confidential
+42
+6.1 Cuvette Auto Loader
+1
+(60
+	G
+0((
+F((
+1.0
+((
+C	(
+C
+((
+.((
++
+,(9#l10	6	*(6	.(	.	.1		*0.(G
+
+
+#01(	((05
+
+#/(*((4(		D1((60	G	.:(1		*0.(G
+,
+#/	1(1		*0.(G
+&'#31(	1
+1		*0.(G
+
+[Page 43]
+© 2018 Mindray Confidential
+43
+-X
+((
+@,(
+3	2.
++80,(
+	0;0
+,(
+E	((	0
+,(
+(	.0
+,(
+,
+,(
+1		*0
+.(G,(
+	
+,(
++		1
+,(
+
+!  	(*0	.(.(0.(		(A(0/#   
+
+C614!  0	(0\	8(.(	4([	8(.(		.0	8(
+0(46	(	/A0	((**
+\	8(
+[	8(
+	8(
+F0
+	((*
+
+\
+[
+
+
+[Page 44]
+© 2018 Mindray Confidential
+44
+6.2 Gripper
+\
+\((
+\.((
+\F,
+\*(
+
+[
+((
+[
+X-axis
+Y-axis
+Y-axis
+[F,
+[.((
+
+Gripper X-axis and Y	8(
+Z-axis
+/
+0(	
+		((
+
+[Page 45]
+© 2018 Mindray Confidential
+45
+6.2 Gripper
+
+	8(	.A0	((*
+Z-axis
+
+((
+..
+((
+
+F,
+	(
+((
+
+(
+(0
+	0
+(0
+A0
+A0
+&*
+(
+	;@
+(
+F%X'
+ +
+
+
+XG.
+XG.
+@
+?G.
+XG.
+	
+?G.
+?G.
+&*
++	GoXG.p	.o?G.p	1(
+	0.4(	(
+
+[Page 46]
+© 2018 Mindray Confidential
+46
+6.3 Gripper Test Procedure 
+
+(	06	(	.(	.00.	.	1(	6G0((4(
+*	11	0		(	
+
+E0C4	(	06	(	.(	.00.	*6/
+1(..00(	(..
+
+rocedure includes 	(	06	(	.(	.00.rocedure 
+and auto cuvette discarding module rocedure. 
+
+X
+rocedure
+`
+	8(CK
+a
+(	06	(	.(	.00.06( ^
+=
+[	8( _ \	8(
+b
+(	06	(	.(	.00.	.0..00
+(K
+5.
+Auto cuvette discarding module K
+d
+01.(	.0(40	8(40
+A0K
+e
+0		((G/(	1
+66	G	6	*K
+<
+0(	0;.0,(4auto cuvette discarding module  
+go to 6	(	(	0(4	(	06	(	.(	.00
+.06G0(
+q
+&.
+Overlapping 
+area 
+Note: Please learn 	(	06	(	.(	.00. and auto cuvette discarding module first, and then come back to learn the procedure
+
+[Page 47]
+© 2018 Mindray Confidential
+47
+6.3 Gripper Test Procedure 
+
+(	06	(	.(	.00.	.	1(	6G0((4(*	11	0		
+(	
+
+E06G0 S /(	(G/(6	(	06	(	.(	.00.406	.
+	1.1	K
+
+E06G0 S .	06G0		4	1.040608		.1	
+	.6	
+Safe area
+E06G040	*
+6	.1	0
+:%((@(
+%880(
+9%	0;.0,(
+%	.6	8(
+Note: Please learn 	(	06	(	.(	.00. and auto cuvette discarding module first, and then come back to learn the procedure
+
+[Page 48]
+Part
+7
+Principle and 
+Working flow 
+Dispersion System
+Structure of dispersion 
+assembly
+
+[Page 49]
+© 2018 Mindray Confidential
+49
+7.1 Principle and Working flow 
+1st phase 
+dispensing
+1st phase 
+aspirating
+2st phase 
+dispensing
+2st phase 
+aspirating
+3st phase 
+dispensing
+3st phase 
+aspirating
+4st phase 
+dispensing
+4st phase 
+aspirating
+Substrate 
+dispensing
+Wait
+Magnetic 
+separation
+Magnetic 
+separation
+Magnetic 
+separation
+wait
+In & out 
+magnetic 
+separation 
+disk
+……
+……
+……
+……
+
+((52.
+1
+
+EW
+((52.
+EW
+((
+52.
+EW
+
+((52.
+EW
+(((	
+W
+Antibody 
+coated 
+magnetic 
+beads
+Antigen 
+in serum
+ALP-
+labeled 
+antibody
+Unconjugate 
+in liquid
+Mark: 
+ALP: Alkaline phosphatase - in reagent kit        AMPPD: Spiral adamantane - in substrate
+Expected
+Luminescence
+Unconjugate 
+in liquid
+Unexpected
+Luminescence
+Kept by
+Removed by
+
+[Page 50]
+© 2018 Mindray Confidential
+50
+7.2 Structure of dispersion assembly
+((	(
+	*
+(	0
++
+((	(
+3	*((
+((	(
+3	*.((
+(	0
+C(
+((0
+C(
+(		0
+.
+(	
+,
+((.(G
+((
+,
+((0
++
+@1Z6
+0.
+((
+	
+((
+	(1
+		.	*
+×
+√
+	1:/.((
+.((0/	00J
+
+'	
+-
+rrr
+@1	
+(		((*
+((	((*
+
+[Page 51]
+© 2018 Mindray Confidential
+51
+7.2 Structure of dispersion assembly
+((
+80
+((
+80
+D1
+D2
+D3
+D4
+S
+4((
+80((
+block
+4((
+80((
+80
+((
+80((
+ _ 9 stu
+vwxyz
+ _ 980
+((
+Hole bigger
+Hole smaller
+The dispersion carousel is heated by an air bath thermostat, and 
+the cuvette holder is heated by heating the aluminum pot to 
+achieve convective heat transfer through the air and the cuvette. 
+The surrounding insulation cotton, heat insulation board and 
+insulation ring form a complete heat-closed cavity. The heater 
+cannot be replaced conveniently. You care recommended to 
+replace the whole dispersion carousel and bottom board as 
+a whole.
+
+	
+((
+
+	
+(6
+C	
+((+80
+((	
+&	(((	.1.6
+((1
++.1((	.
+	0.164
+16	0
+,.((2.
+(./180
+
+[Page 52]
+Part
+8
+Substrate bottle 
+Substrate system
+Substrate injection module
+
+[Page 53]
+© 2018 Mindray Confidential
+53
+8.1 Substrate bottle 
+
+((	(	..*/
+?		((			/	!(/(0
+?/(0((			*)4	.(		.1	.*.*	..	.(	
+31(	/	0((			*)/	.0((	4(	@6(
+		(	((	
+
+	B  ((;	G	.9  ((;	G
+
+[Page 54]
+© 2018 Mindray Confidential
+54
+8.2 Substrate injection module
+(	
+G:
+(	
+G
+:(	
+6	*(6
+1	1
+:B(	
+66	*
+	(	01	1
+(	
+	(	0
+?
+:!(	
+66	*
+.((01	1
+(	*0
+(	*0
+C(
+(	
+,	0
+(	.((0
+?
+' ' 64	(60
+Bubble Detector#?./((		(	0	..((0
+' ' (	(	./0.((.
+1
+Substrate 
+Preheating
+(	
+G:
+(	
+G
+
+[Page 55]
+Part
+9
+Incubation module
+Incubation & Photometry & Reaction System
+Photometer Assembly
+Vortex  mixing module
+
+[Page 56]
+© 2018 Mindray Confidential
+56
+9.1 Incubation module
+The incubation module has 109 positions P 102 incubation positions, 1 optical 
+measurement position and 6 maintenance positions Q and 1 special passion.
+
+'
+
+
+ ' :M:  S (((		*(./.6	.//0
+
+7
+
+ ' : !M::: S 1(	.0
+./	D.	*(4	.A.(/6	hjh*(jhA0	jh1
+(	.0
+j
+
+F
+
+ ' ::K
+
+F
+
+ ' : 9(. S :  _ : B	.
+
+
+
+ ' 
+(	//	.(./0((			(((
+((
+			
+((
+(
+	
+.
+,
+	(	
+0
+,
+((*
+
+[Page 57]
+© 2018 Mindray Confidential
+57
+9.2 Photometer Assembly
+ 
+	
+.
+,
+	(	
+0
+,
+((*
+The photometer assembly consists of photon counting module and reference module.
+The photon counting module detects the light intensity of the liquid to be measured.
+The reference module provides steady light output for calibration of the photon counting 
+module. Evaluate the counting stability and repeatability during photometer diagnosis.
+
+[Page 58]
+© 2018 Mindray Confidential
+58
+9.3 Vortex  mixing module
+Independent reaction liquid mixing system
+
+Shake the cuvette as a whole to make eccentric motion for vortex mixing
+
+The cuvette is gripped to the cuvette holder of the mixing position, and rotated by the primary 2.4:1 
+synchronous belt drive crankshaft through a stepping motor.
+Guide block
+Drive motor
+Drive pulley
+Cuvette holder
+
+[Page 59]
+Part
+10
+Aspirating waste  and 
+shading light module
+Waste Handling System
+Auto cuvette discarding 
+module
+Waste Container and 
+buffer box module
+
+[Page 60]
+© 2018 Mindray Confidential
+60
+10.1 Aspirating waste  and shading light module
+E	(C	.0*(.(9.((	06	(	.(	.00.4
+1.(	.0.	.E	(		.58.K
+*	
+6*.1..(/	(
+(
+ I
+U?
+*
+
+E	(.	(	(6	(6	(1
+1?
+F
+
+	.01G(	1.0
+=%
+
+1	G/.(	X	 ^ +10/6	.(6G0
+(K+10	G6	.(..00(
+b%
+E.6G(	6G0(46	(.6	(	6	(
+6	(14	.	((*6	((/(1
+c%
+E.6G(	..00(406	G6(1
+		((	.	G6	(16	(	(	0
+,(
+	.01
+E	(.
+C)	
+(( block
+C)	
+((
+	((
+block
+	((
+310(0
+Backward
+Forward
+@		(
+(
+E	((	0
+,(
+E	(	(	0	.
+(	.0.
+&
+)
+
+
+B
+
+7
+
+?G.
+?G.
+EG0(
+XG.
+?G.
+.00(
+
+[Page 61]
+© 2018 Mindray Confidential
+61
+10.2 Auto cuvette discarding module
+E	(C	.0*(.(9.((	06	(	.
+(	.00.41.(	.0.	.E	(
+		.58.K
+*	6*.1..(/
+	(
+Auto cuvette discarding module :
+1) Waste Aspirating Position: Load waste cuvette
+1? ,6
+
+(	.waste cuvette
+3) The movement track of the module is a straight line. The module closed 
+status is a waste aspirating position. The module open status is a 
+cuvette discarding position. 
+4) When the module is in closed status, gripper will take the waste cuvette 
+to waste aspirating position, and waste needle will aspirate the waste in 
+the waste cuvette;
+5) When the module is in open status, waste cuvette will auto discard to  
+waste container, and gripper maybe will take the abnormal cuvette to 
+cuvette discarding position discarding directly.
+1
+.(	.0.
+Closed 
+status
+E	((	0
+,(
+1(	.0
+,(
+C((
+	.1
+	
+CG
+Open 
+status
+
+[Page 62]
+© 2018 Mindray Confidential
+62
+10.3 Waste Container and buffer box module 
+
+E	(C	.0*(.(9.((	06	(
+	.(	.00.41.(	.0.
+	.E	(		.58.K
+*	6*
+.1..(/	(
+
+Waste Container and buffer box module:
+
+*
+3*06	(14! B
+
+*
+
+/(	6	(
+	
+
+Waste buffer box: When replacing the 6	(	4
+		**06	(1/(
+	*/$:;M;9%4	(*$@
+1*:(%
+
+Waste buffer box cushion: When the waste 1 
+falls off, prevent it bouncing outside.
+
+Waste buffer box magnet ' Lock the waste buffer box
+E	(58(
+E	(58	0
+E	(	
+Waste buffer box
+E	(	((
+
+[Page 63]
+Part
+11
+Arm monitor
+Optional module
+
+[Page 64]
+© 2018 Mindray Confidential
+64
+11.1 Arm monitor
+
+(		
+?,
+(		8
+,6/
+
+.?,
+3
+(		8
+,6/
+3
+,6/
+
+	.?,
+
+[Page 65]
+© 2018 Mindray Confidential
+65
+11.1 Arm monitor
+,6	G(6
+.	6
+	$,%
+*6
+6G	
+P +? Q
+?	G6G
+	
+P  Q
+?,
+6.
+
+6.
+
+,6	.	
+	
+
+CX?	.	
+C+
+	
+
+CX?	.	
+,
+
+(
+X?	
+
+CX?	.
+X?7
+
+,6	.	
+	
+C+
+	
+
+(
+	
+8C
+:/	(A0.4,(	10	.6G	./
+6	G	.C+/	/0
+*66G	$+?%(0	.6G	.6	(
+//6	G0
+
+[Page 66]
+© 2018 Mindray Confidential
+66
+!!-!Arm monitor
+
+,6	.	
+	
+C+
+	
+
+(
+	
+C	..(	
+X?	
+E((G*	.	.
+(X?1
+X?7
+?	G.0
+6(
+Front rendering
+Built in PC 
+rendering
+
+[Page 67]
+Part
+12
+Fluidic Modular 
+Assembly
+Fluidics System
+Wash buffer box 
+module
+Inlet/outlet pumps
+Fluidics system 
+frame
+DI water and DC
+
+[Page 68]
+© 2018 Mindray Confidential
+68
+12.1 Fluidics system frame
+
+X
+	0X
+Probe wash unit
+Dispersion Unit
+Substrate Unit
+Wash Buffer Inlet
+Probe sampling
+Probe Interior Wash
+wash well discharge
+Dispersion Dispense
+Dispersion Aspirate
+Substrate 
+dispensing
+Probe Exterior Wash
+@
+Waste Cuvette 
+Discharge
+WC tank waste 
+Discharge
+
+[Page 69]
+© 2018 Mindray Confidential
+69
+12.2 Fluidics diagram
+WC Tank
+
+[Page 70]
+© 2018 Mindray Confidential
+70
+12.3 Wash buffer box module
+B6	(5
+	G
+E	(5.
+P ,	..0(		 Q
+,	(.
+.	(.	/
+/
+E	(5
+E	(5	
+E	(5
+.	
+E	(5((
+E	(5 ' :	 S
+E	(5	G ' B S 	(6	(5
+
+[Page 71]
+© 2018 Mindray Confidential
+71
+12.4 Fluidic Modular Assembly
+SV
+02
+SV
+03
+SV
+04
+SV
+05
+SV
+06
+SV
+07
+SV
+12
+SV
+09
+T
+Connector
+PS
+02
+PS
+01
+SV
+08
+wash buffer 
+bubble sensor 
+(DT01)
+SV
+01
+SV
+13
+Wash buffer 
+split flow 
+tank(SFT)
+VC
+01
+VC
+02
+ WC waste tank 
+(WC)
+SR03
+SR02
+SR04
+SR01
+
+Z.(	.6	((		.	0.46(1/.
+	.		
+Important fluidic parts:
+1. Sampling syringe(SR03)
+2. Probe interior wash syringe (SR02)
+3. Probe exterior wash syringe (SR04)
+4. Dispersion syringe (SR01)
+5. wash buffer bubble sensor(DT01)
+6. Probe interior wash clog pressure 
+sensor(PS01)
+7. Probe exterior wash clog pressure 
+sensor(PS02)
+Note:
+The sheet metal has the letters of fluidic 
+components, which are easy to find 
+during maintenance.
+
+[Page 72]
+© 2018 Mindray Confidential
+72
+12.5 Inlet/outlet pumps
+LP01
+LP03
+LP02
+E	((
+C0	
+E	(:$1%
+C0	
+E	($E	(%
+3(1.
+6	(
+/
+	
+.6	(
+5
+LP04
+
+$((,(	,4((./.((	(	06	(	.6	(1	(	06	(
+
+=@	6	(4((.(	(1		.	(	6	(56	(
+
+!#E	(5, S ((.	spirate the wash buffer into the 5L wash buffer tank.
+
+[Page 73]
+© 2018 Mindray Confidential
+73
+YZ[\] -CL-6000i ^_`
+12.6 DI water and Probe Cleanser
+	.6		0((	(./.	*	0
+((			/
+&0(./				/*	
+Probe Cleanser
+DI water
+
+[Page 74]
+Part
+13
+Board Positions
+Hardware System
+Circuit interface module
+Special Board Functions
+Hardware Frame
+
+[Page 75]
+© 2018 Mindray Confidential
+75
+13.1 Hardware Frame 
+PC
+Et hernet
+Mai n 
+control 
+system
++ 	.
+1?	.
+P`]+ ?Q
+@B
++ 	.
+1?	.
+Pa]+ ?Q
++ 	.
+1?	.
+P=]+ ?Q
++ 	.
+1?	.
+Pc]+ ?Q
++ 	.
+1?	.
+Pb]+ ?Q
++ 	.
+1?	.
+Pd]+ ?Q
+1" .
+	.
+PD]+?Q
+CAN
+Cuvett e Pi ckup uni t
+cuvett e arraying di sk
+Aspi rati ng waste  and shadi ng l i ght modul e
+Reagent carousel modul e
+Gri pper X- axi s
+Gri pper Y- axi s
+Gri pper Z- axi s
+Gri pper Finger
+Vort ex  mi xi ng module
+Sample/ Di l ut i on Pl ate
+Aut o cuvet te di scardi ng module
+Probe Dri ve Hori zontal
+Probe Dri ve Verti cal
+Peri st alt i c pump
+Di spersi on Carousel rotary 
+Di spersi on Aspirate assembly
+Di spersi on Di spense assembly
+Substrate Syringe 
+Subst rat e Bubble Det ect ion 
+Li qui d l evel detecti on board
+SDM- X
+SDM- Y
+SDM- Z
+SAMPLE STATUS DET BOARD 
+Sampli ng syringe(SR03)
+Int eri or wash syri nge(SR02) 
+Exterior wash syringe(SR04) 
+Dispersion syri nge (SR01)
+clog pressure sensor/vacuum 
+pressure sensor/wash buffer 
+bubble sensor
+Power 
+（12V/ 24V/±12V）
+Reagent 
+refri gerati on 
+system
+Opti cal 
+measurement 
+system
+Temperature 
+control 
+system
+TTL
+TTL
+TTL
+36V
+	*)
+6
+(*
+	*)
+6
+(6
+PE
+AC
+L/N/ PE
+RS422
+
+[Page 76]
+© 2018 Mindray Confidential
+76
+13.2 Circuit interface module
+6G
+/	
+LIS
+MB
+MB
+MB
+MB
+LIS
+	(G
+6(*
+	(G
+6(6
+	*)
+6(*
+	*)6
+(6
+*
+7
+
+#
+	.	.+	
+$,	.	.(G%
+0(		4
+(.	0
++?6G	
+*7
+
+#
+@	+	
+$,	.	%
+0(		4E
+(	04(((	*
+	0+?
+6G		.
+6G	
+
+[Page 77]
+© 2018 Mindray Confidential
+77
+13.3 Board Positions
+【5】
+【4】
+【6】
+【9】
+【7】
+【1】
+【3】
+【2】
+【8】
+V
+-
+'
+6
+
+`
+ic`iiceieii
+?#!+	?	.,?
+a
+ic`iic<d`ii
+?:l3	03/0	?	.,?
+=
+ic`ii`<eeii
+,61(?	.
+b
+ic`ii`qc=ii
++	.1?	. P :]+? Q
+c
+ic`iicqaiii
+?+ @B.1	.,? P ]+? Q
+d
+ic`ii`qc=ii
++	.1?	. P 9]+? Q
+e
+ic`ii`qc=ii
++	.1?	. P ]+? Q
+<
+ic`ii`qc=ii
++	.1?	. P B]+? Q
+q
+ic`ii`qc=ii
++	.1?	. P !]+? Q
+`i
+ic`iicqd=ii
+?+ 1".	.,? P D]+? Q
+``
+ic`iiaqi=ii
+?#91?	.
+`a
+iaaiiibaeii
+,6:   :!  E
+`=
+iaaiiiba<ii
+,6:   !  E
+`b
+ic`iicqabii
+?+ 19!?(,?
+【11】
+【14】
+【12】
+【13】
+【10】
+36V
+There are letter abbreviations or numbers next to the board 
+The address of the 1#~6# 
+motor drive board
+
+[Page 78]
+© 2018 Mindray Confidential
+78
+【5】
+13.3 Board Positions
+V
+-
+'
+6
+
+`
+ic`iibcacii
+@((
+	. P :] Q
+a
+ic`iibcacii
+@((
+	. P ] Q
+=
+ic`iibcacii
+@((
+	. P 9] Q
+b
+ic`iibcacii
+@((
+	. P ] Q
+c
+ic`iibcacii
+@((
+	. P B] Q
+d
+ic`iibcacii
+@((
+	. P !] Q
+【2】
+【1】
+【3】
+【4】
+Cuvette Auto Loader
+Probe Drive Module
+Dispersion assembly
+	.1*+.
+【6】
+	.1*+.
+
+[Page 79]
+© 2018 Mindray Confidential
+79
+13.3 Board Positions
+V
+-
+'
+6
+
+`
+ic`iiba`ci`
+2.?	.,?
+a
+ic`iibca=i`
+?!+ + +,& 
+
+X &
+ ?@3
+,?
+=
+ic`iicq`<ii
+?+ 	G.		.,?
+b
+ic`iicq`qii
+?+ (	.		.,?
+c
+ic`iic``iii
+9# O*(	(	?	.,?
+d
+ic`iicqc`ii
+?+ ,(		.,?
+e
+ic`iib=ddii
+?+# .	.,?
+<
+ic`iiab`cii
+?93	
+,?
+q
+ic`iicq=bii
+\F,,?F?+ 1
+`i
+ic`iicq=cii
+[F,,?F?+ 1
+``
+ic`iicq=dii
+F,,?F?+ 1
+【7】
+【2】
+【1】
+【3】
+【4】
+【5】
+【6】
+【8】
+【9】
+【10】
+【11】
+,		((*
+Dispersion assembly
+	.1*+.
++/1
+F1
+*((	(.	
+PC start-up button 
+Dispersion assembly
+
+
+[Page 80]
+© 2018 Mindray Confidential
+80
+!@-$8
+
+87$$B
+,@B8
+
+8
+
+
+•
+	(    1	0  9!  /  { 6
+(*/].1	.
+•
+
+\	8(4[	8(	.	8((/0	
+	6.*9!
+
+
+•
+! ' ,6  .	4   6
+.	((	.*	.65.	(
+5
+•
+D ' ,6.	49!.	(
+(	.*465.	(5
+"
+
+•
+
+,DB ' 4	3	0#MB
+•
+
+,B:B ' 9!4	3	09M9D#
+•
+
+,B!! ' 
+
+[Page 81]
+© 2018 Mindray Confidential
+81
+!@-$8
+
+87$@B
+
+,'
+8 / a768?
+J17
+J16
+J15
+J14
+J11
+J12
+J5
+J6
+J7
+J8
+J13
+J1
+J3
+J4
+J2
+D21
+D23
+D19
+D20
+D2
+D1
+S2
+S1
+a
+
+,'
+
+ I
+  	 /	4 	
+6		.	..1	.(4
+1	.	(((4	./.	G8
+((
+
+1	.\	8(/0
+
+1	.[	8(/0
+
+1	.	8(/0
+
+1	.A0/0
+
+1	.\	8((((/0
+
+1	.[	8((((/0
+
+1	.	8((((/0
+
+1	.A0(((/0
+
+*(
+(	
+
+	
+6
+0	.
+The address of the 2# motor drive board  is 0011 (4321)
+
+[Page 82]
+© 2018 Mindray Confidential
+82
+!@-$8
+
+87$6,=
+'
+8 / Pa768 0
+J12
+J3
+J2
+J1
+J10
+J11
+J9
+U42
+J7
+J5
+J6
+D5
+D39
+D40
+D41
+D42
+D43
+D45
+D1
+D2
+D4
+D3
+D8
+D11
+D9
+D10
+D12
+D21
+D14
+D13
+D15
+D7
+D16
+D17
+D20
+D19
+D18
+J4
+Pa6,=
+	
+ I
+  	 /	4 	 6
+		.	..1	.(41	.
+	(((4	./.	G8((
+
+Drive and control motor of sampling syringe(SR03)
+
+Drive and control motor of probe interior wash syringe (SR02)
+
+Drive and control motor of probe exterior wash syringe (SR04)
+
+Drive and control motor of dispersion syringe (SR01)
+
+Drive and control wash buffer related fluidic valves
+
+Drive and monitor wash buffer bubble sensor
+
+Drive and monitor probe interior wash clog pressure sensor
+
+Drive and monitor probe exterior wash clog pressure sensor
+
+Drive and monitor vacuum pressure sensor
+
+Drive and monitor wash buffer related syringe sensors
+
+Drive and monitor wash buffer tank sensor
+
+Drive and monitor wash buffer related  floaters
+
+[Page 83]
+© 2018 Mindray Confidential
+83
+!@-$8
+
+87$'
+'
+8
+
+
+•
+Keep powering on the PC and analyzer. After the computer is 
+shut down, it can press this button to restart the computer and 
+the analyzer.
+•
+After restarting the computer, the button indicator will be ton 
+through the USB port of the computer.
+Interface
+BM40 PC startup button board connector (J1): 8PIN, return 
+button signal to main control board, and receive 5V power from 
+PC USB port 
+Indicators
+When the PC is turned on, the indicator will on; When the PC 
+shuts down, the indicator will off.
+J1
+D3
+D4
+D5
+D6
+D7
+D8
+D10
+D11
+	
+	.,?
+PC
+Integrated 
+network adapter
+CL-2600i
+MCB
+BS-600M/1000M
+MCB
+	
+USB
+.	(
+USB 5V
+Button signal
+Wake up
+ network cable
+
+[Page 84]
+Part
+14
+Important Changes
+
+[Page 85]
+© 2018 Mindray Confidential
+85
+!$-!TSH-24052-CL-2600i&CL-2800i  Auto cuvette discarding module has been optimized
+Before Changed
+After Changed
+Compatibility
+ Description
+Part Number
+Part description
+Part Number
+Part description
+115-094766-00
+Auto cuvette 
+discarding module
+115-108991-00
+Auto cuvette 
+discarding module 
+(with motor adapter 
+cable)
+Unidirectional 
+compatibility
+Note '
+1) Old machine ' when replacing the new version auto cuvette discarding module, it need to use a motor 
+adapter cable and upgrade operating software version ≥V01.00.04;
+2) New machine(SN: ≥BL2-51000686 or ≥ BL3-51000115 or ≥ BN5-52000003) ' when replacing the new 
+version auto cuvette discarding module, it not need to use the motor adapter cable.
+Change background: old version auto cuvette 
+discarding module has a small probability in 
+movement error
+Case reason: old version motor torque is 
+small, when movement in a critical resistance 
+value, old version auto cuvette discarding 
+module has a small probability in movement 
+error
+Optimize1: motor use a bigger torque
+Optimize2: linear guide rail is installed on a 
+plate to ensure flatness
+
+[Page 86]
+© 2018 Mindray Confidential
+86
+!$-!TSH-24052-CL-2600i&CL-2800i  Auto cuvette discarding module has been optimized
+Note :Old machine after replacing the new version auto cuvette discarding module, please finish the following steps
+Step1 ' please upgrade operation software version to ≥V01.00.04
+Step2 ' please set the parameters of  “Waste Disposal Unit”, “Open Position” parameter set to 132, “Close Position” 
+parameter set to -155. //This step is mainly to avoid the old parameters causing the new component to hit the limit 
+position
+
+[Page 87]
+© 2018 Mindray Confidential
+87
+!$-!TSH-24052-CL-2600i&CL-2800i  Auto cuvette discarding module has been optimized
+Step3 ' finish the alignment procedure “Auto Discarding Mechanism Clearance Adjustment” to align the correct 
+parameters for  "Waste Disposal Unit”- "Open Position" and "Close Position"
+
+[Page 88]
+© 2018 Mindray Confidential
+88
+!$-A-TSH-25004-CL-2600i&CL-2800i 7# motor drive board (BM40 Drive & detection board PCBA) is upgraded
+           Due to vacuum sensor need to replace the new model, so 7# motor drive board 
+(BM40 Drive & detection board PCBA) is upgraded
+MPX 4250
+Hardware Change
+MPX 5100
+1. New version 7# motor drive board (BM40 Drive & detection board PCBA) need to upgrade
+operation software more than V01.00.07
+2. Notice ' It need to upgrade operation software more than V01.00.07 for the new version 
+board, otherwise, DMN will alarm“ Driver detect board Update failed", Operation software will 
+show "Motor Drive Board 7 status abnormal" in system status
+
+[Page 89]
+© 2018 Mindray Confidential
+89
+!$-A-TSH-25004-CL-2600i&CL-2800i 7# motor drive board (BM40 Drive & detection board PCBA) is upgraded
+3. How to identify the new version 7# motor drive board (BM40 Drive & detection board PCBA)
+3
+2
+1
+1
+1
+2
+2
+3
+3
+Old version 7# motor drive board (BM40 Drive & detection board 
+PCBA)
+New version 7# motor drive board (BM40 Drive & detection board 
+PCBA)
+
+[Page 90]
+© 2018 Mindray Confidential
+90
+!$-@A-TSH-25018-CL-2600i&CL-2800i Fluidic Parts and Hardware Parts have been changed 
+        To reduce crystallization of the Dispersion Unit dispensing probes D1/D2/D3/D4 and dispensing valve connector disconnect tube problems caused by long-term shutdown of the instrument and no 
+emptying, the SV02/SV03/SV04/SV05/SV06 are changed to the valve of the barbed connector so as to improve the connection strength of the valve connector and tube.
+Before Changed
+After Changed
+Compatibility 
+Description
+Part Number
+Part Description
+Part Number
+Part Description
+082-002436-00
+ WIRE OF SMC 
+VALVE
+115-117306-00
+BM40 dispersion 
+wash valve 
+(single)
+Unidirectional 
+Compatibility
+The SN of first machine: CL-2600i (BL2-57001071) S CL-2800i P BL3-57000157 Q
+Notice1: The new version valve is actually a two-way valve, but this valve uses a three-way valve plate.
+The 3(NO) is a false channel, so a plug is added as an identification feature
+Notice2: How to identify two-way valve and three-way valve (Notice: Please do not use three-way valve
+to dispensing valves SV02/SV03/SV04/SV05/SV06, otherwise it will influence the Dispersion Unit
+dispensing performance !!!)
+Change1 : Dispersion Unit Dispensing Valves SV02/SV03/SV04/SV05/SV06 has been changed 
+LVM10R3
+LVM105R
+
+[Page 91]
+© 2018 Mindray Confidential
+91
+!$-@A-TSH-25018-CL-2600i&CL-2800i Fluidic Parts and Hardware Parts have been changed 
+        To reduce crystallization of the Dispersion Unit dispensing probes D1/D2/D3/D4 and dispensing valve connector disconnect tube problems caused by long-term shutdown of the instrument and no 
+emptying, the SV02/SV03/SV04/SV05/SV06 are changed to the valve of the barbed connector so as to improve the connection strength of the valve connector and tube.
+Before Changed
+After Changed
+Compatibility 
+Description
+Part Number
+Part Description
+Part Number
+Part Description
+082-002436-00
+ WIRE OF SMC 
+VALVE
+115-117306-00
+BM40 dispersion 
+wash valve 
+(single)
+Unidirectional 
+Compatibility
+The SN of first machine: CL-2600i (BL2-57001071) S CL-2800i P BL3-57000157 Q
+Change1 : Dispersion Unit Dispensing Valves SV02/SV03/SV04/SV05/SV06 has been changed 
+Notice3: When old machine replacing with the new version valve, it can only tighten one screw
+
+[Page 92]
+© 2018 Mindray Confidential
+92
+!$-@A-TSH-25018-CL-2600i&CL-2800i Fluidic Parts and Hardware Parts have been changed 
+        To address the issue of sensor failure caused by internal leakage in the pressure 
+sensor, PS01 and PS02 have been replaced with the new version.
+Before Changed
+After Changed
+Compatibility 
+Description
+Part Number
+Part Description
+Part Number
+Part Description
+115-015130-00
+PS01 
+clog sensor
+115-085777-00
+PS01 
+clog sensor
+Bidirectional 
+Compatibility
+115-077624-00
+PS02 
+clog sensor
+115-118958-00
+PS02 
+clog sensor
+Bidirectional 
+Compatibility
+The SN of first machine: CL-2600i (BL2-57001071) S CL-2800i P BL3-57000157 Q
+Change2 : Clog Sensors PS01/PS02 have been changed 
+Change3 : Reagent Refrigeration Board has been changed 
+   For unified materials, CL-2600i&CL-2800i has started to use BS-1000M new 
+version Reagent Refrigeration Board
+Before Changed
+After Changed
+Compatibility 
+Description
+Part Number
+Part Description
+Part Number
+Part Description
+051-005861-00
+BA1K Reagent 
+Refrigeration 
+Board PCBA
+051-005861-01
+BA1K Reagent 
+Refrigeration 
+Board PCBA
+Bidirectional 
+Compatibility
+The SN of first machine: CL-2600i (BL2-5700XXXX) ， CL-2800i （ BL3-5700XXXX ） , start 
+to
+use in 2025 July
+
+[Page 93]
+© 2018 Mindray Confidential
+93
+Update Description
+Version
+Author 
+Date
+Update Description
+1.0
+Dong Zedong
+February 19, 2024 
+New add
+2.0
+Dong Zedong
+March 30, 2026 
+Add product highlights and important 
+changes
+
+[Page 94]
+© 2018 Mindray Confidential
+94
+Approval Description
+Version
+Approver 
+Date
+Approval Description
+V1.0
+Zhang Ao and Guo Lichao
+February 19, 2024 
+N/A
+V2.0
+Lei and Guo Lichao
+March 31, 2026 
+N/A
+
+[Page 95]
+© 2018 Mindray Confidential
+95
+Thank you b
+
+## Installation Training V1.0
+
+[Page 1]
+© 2018 Mindray Confidential
+CL-2600i Installation 
+Training
+ OTY-12002 (4.0)
+	
+		
+  !  "#  $% &
+
+[Page 2]
+© 2018 Mindray Confidential
+2
+Principle
+' ( )'*+$,,&))	+
+Throughput
+500t/h
+480t/h
+240t/h
+240t/h
+120/180t/h
+180t/h
+Model
+CL-8000i
+CL-6000i
+CL-2600i
+CL-2000i
+CL-1000i/CL-1200i
+CL-900i
+Fastest result 
+time
+17min
+Reagent 
+positions
+36
+36
+25
+36
+25
+15
+Sample 
+positions
+300
+300
+70
+300
+60
+50
+Consumables 
+Unattended
+>4hour
+>4hour
+>4hour
+>4hour
+>4hour
+>4hour
+	
+
+
+
+
+
+
+	
+
+[Page 3]
+© 2018 Mindray Confidential
+3
+	
+
+[Page 4]
+© 2018 Mindray Confidential
+4
+
+
+
+
+
+ 
+
+!	-	-	
+$,	-	-).&
+ " ( /!  0!  
+ #" ( /%   0!  
+12% 3 $%%41#56&
+ 
+78
+
+-9	: 4
+ 
+
+
+
+
+$%
+ "& #"
+
+
+'
+ 
+
+!;		
+$,	-	&
+
+[Page 5]
+© 2018 Mindray Confidential
+5
+
+
+,	%,	<.):)		
+,	'=./:)		
+,	6)	!  
+
+[Page 6]
+© 2018 Mindray Confidential
+6
+()*
+
+&"
++
+*,-
+*.
+
+/
+0
+
+
++1
+105-004552-00 	r 1X10L
+2
+Tank
+Indoor temperature
+105-015410-00
+
+			 12×17mL （12 bottle/box ）
+1
+Box
+105-005664-00
+  kit (CLIA) 2×50T-EN
+1
+Kit
+2-8℃ temperature
+105-005665-00
+  kit (CLIA) 2×50T-EN
+1
+Kit
+105-005932-00
+Anti-thyroid Abs Control(H)3 vials-EN
+1
+Box
+105-005671-00
+ kit (CLIA) 2×50T-EN 
+1
+Kit
+105-005934-00
+Anti-TP Positive Control 3 vials-EN
+1
+Box
+105-005672-00
+  kit (CLIA) 2×50T-EN 
+1
+Kit
+105-005936-00
+Anti-HCV Positive Control 3 vials-EN
+1
+Box
+105-004223-00
+(CLIA)  kit-EN 2×50T 
+1
+Kit
+105-008891-00
+Rd Multi Control (H)-EN 3 bottles 
+1
+Box
+105-009044-00
+	 4x75mL/box  //Installation prime at least 2 bottles
+1
+Box
+105-009143-00
+	20ml/Bottle
+1
+Bottle
+105-016463-00
+	
+		 (0.002 μg/mL, 3ml/Bottle)
+2
+Bottle
+,
+!
+,7	+->,	):			?'@	
+% 4  A%%  +)'7/;B
+(2(3(45.
+
+
+6)7893:52
+&% 4 %!!4  +)/$  CD7E%F4&
+System wash 
+solution
+System detection solution A
+CL-2600i use Detergent C
+(Not CD80)
+If you want to check more, please refer G CL-2600i&CL-2800i Installaton Materials Checklist H which can be downloaded from TIS
+
+[Page 7]
+© 2018 Mindray Confidential
+7
+)*;
+* ,-
+* .
+
+0 .
+
+*
+,	)	):
+	-<	)
+)D	:
+%  		D	D )		 		
+D
+IJK IJKLKM II
+?@:	)
+)		 		
+D
+IJK IMJNLO II
+?@:D	)D
+)		 		
+D
+IJK IMJNMP II
+?@:D:
+
+)		 		
+D
+IJK IMJNLN II
+?@:.D
+QD
+)		 		
+D
+IJK IMJNLJ II
+?@::	):
+		
+)		 		
+D
+IJK IMJNLI II
+?@::	):
+	--D)
+)		 		
+D
+IJK IMJNMR II
+?@:=	
+	--D)
+)		 		
+D
+IJK IMJNLM II
+?@:	D:
+<	)D)
+)		 		
+D
+KKS ILRPRR II
+?@:*	
+	D)
+)		 		
+D
+KKS ILRPRP II
+?@:=	
+	D)
+)		 		
+D
+IJK IMJNLP II
+?	)
+)		 		
+D
+KKS IPLRNI II
+Q@:	D
+)
+)		 
+D
+IJK IJRMRJ II
+T	D	Q@
+)		 
+D
+,	T"))
+-=DT"<
+=-))		)
+ 	+ )		
+Q@)):
+D)
+)		 
+D
+IJK ILSOJJ II
+
+:			
+-DQ@
+:?TUT	D
+D=
+)) 		
+D
+IJK IMJNMO II
+?@:):
+)	)	-
+:?TUT	D
+D=
+)) 		
+D
+115-102042-00, BM40 machine adjustment fixture kits
+Note:
+1) Manual alignment fixtures can finish all installation alignments, please prepare them in advance.
+2) If you want to try gripper or sample probe auto alignment, please prepare the auto alignment fixtures in advance.
+3) If you do not have any fixtures, please purchase the 115-102042-00  CL-2600i&CL-2800i Alignment  fixture kits.
+If you want to check more, please refer G CL-2600i&CL-2800i Installaton Materials Checklist H which can be downloaded from TIS
+
+[Page 8]
+© 2018 Mindray Confidential
+8
+5)*
+
+
+
+
+[Page 9]
+© 2018 Mindray Confidential
+9
+4)**
+
+
+'@	
+=)
+,		
+T9)
+,
+,U
+#8*	=
+		-
+/;))<.<	.)	
+8	--).
+4  /	=
+T
+#/	-	=
+;
+V-<)% $!&	=
+<.	-
+<-=
+'
+)		)
+=
+'
+
+='
+, W <D	 X
+	
+%$:-&
+U/
+
+;)
+/)	.
+
+=
+>. 
+ W <D	 X
+*
+(62:536>2:46.2
+W <D	 X
+
+*
+%5)	=E%!A
+T)
+%A 1% # 	=
+If you want to check more, please refer G CL-2600i&CL-2800i Computer Configuration and Settings H which can be downloaded from TIS
+If optioning an arm monitor, it will have a touch monitor, no need to prepare monitor.
+
+[Page 10]
+© 2018 Mindray Confidential
+10
+3)*
+
+	=9
+
+If you want to check more, please refer G CL-2600i&CL-2800i Installation important work tips H which can be downloaded from TIS
+CL-2600i&CL-2800i
+Installation Software
+(Please download the latest)
+Software
+Minimum version
+Download Path
+Operation Software
+V01.00.03.32395 
+TIS→CL-2600i/CL-2800i→Model 
+Database→Software Package
+SOP for Modifying CL-2600i Client 
+Probe Auto Position Adjustment-2.0.zip
+BL2-41XXXXXX/ BL2-42XXXXXX/ BL2-
+43XXXXXX/ BL2-44XXXXXX/ BL2-
+45XXXXXX, just these SN machine
+TIS→CL-2600i/CL-2800i→Model 
+Database→Training Materials
+ServiceUserTool
+V01.00.15.1913
+Mindray iService Installation 
+Software_Biochemistry&Immunoassay
+V01.32.00.15867
+TDS→IVD iService→002_Software
+Mindray CL-2600i Operation Video-
+V1.0_20240719
+/
+TIS→CL-2600i/CL-2800i→Model 
+Database→Video
+CL-2600i&CL-2800i
+Installation related Guide & Report
+(Please download the latest)
+Guide & Report
+Download Path
+Installation Guide
+TIS→CL-2600i/CL-2800i→Manual→Installation 
+Part
+Installation Video
+TIS→CL-2600i/CL-2800i→Model 
+Database→Video
+CL-2600i&CL-2800i Installaton Materials Checklist
+TIS→CL-2600i/CL-2800i→Model 
+Database→Recommended Inventory List
+CL-2600i&CL-2800i Computer Configuration and Settings_V1.0_EN.pptx
+TIS→CL-2600i/CL-2800i→Model 
+Database→Training Materials
+CL-2600i&CL-2800i Installation CheckList
+CL-2600i&CL-2800i Pre-Installation Guide and Site Survey Report
+CL-2600i&CL-2800i Installation Acceptance Report
+CL-2600i&CL-2800i Handover Form for Engineers and Applications Specialists
+CL-2600i&CL-2800i Installation important work tips
+
+[Page 11]
+© 2018 Mindray Confidential
+11
+
+
+,	%,	<.):)		
+,	'=./:)		
+,	6)	!  
+
+[Page 12]
+© 2018 Mindray Confidential
+12
+()
+?@
+
+•
+The system is for indoor use only.
+•
+The bearing platform (or ground) should be level (with gradient less than 1/200).
+•
+The bearing platform (or ground) should be able to support at least 500 kg.
+•
+The installation site should be well ventilated.
+•
+The installation site should be free of dust.
+•
+The installation side should not be in direct sun.
+•
+The installation site should be kept away from a heat or draft source.
+•
+The installation site should be free of corrosive gas and flammable gas.
+•
+The bearing platform (of ground) should be free of vibration.
+•
+The installation site should be kept away from large noise and power supply interference.
+•
+Keep the system away from brush-type motors and electrical contact device that is frequently 
+switched on and off.
+•
+Do not use such devices as mobile phones and radio transmitter near the system.
+•
+The system should be installed in a place with altitude height between -400 to 3000 meters.
+•
+R&D confirm that CL-2600i/CL-2800i also can be installed in a place with altitude height 
+between 3000 to 4000 meters, but it need a special test, if you meet this situation, please rise 
+up to GTS and R&D.
+
+[Page 13]
+© 2018 Mindray Confidential
+13
+)A
+CL-2600i Main unit(crated) B
+Size: 1450 mm(L)× 1060mm(D)× 1460mm(H)
+Weight: 450 kg (±10%)
+CL-2600i Main unit(uncrated) (
+Size:1145mm(L)× 873 mm(D)× 1230mm(H)
+Weight:  350 kg (±10%)
+CL-2600i Main unit(uncrated + remove front cover and door) (
+Size:1145mm(L)× 850 mm(D)× 1230mm(H)
+Weight:  330 kg (±10%)
+
+[Page 14]
+© 2018 Mindray Confidential
+14
+5)0'
+CL-2600i
+1450mm
+1145mm
+1460mm
+CL-2600i Main unit(crated) B
+Size: 1450mm(L)× 1060mm(D)× 1460mm(H)
+Weight: 450 kg (±10%)
+Space Requirements for Unpacking
+Width: ≥2m
+Length : ≥4m
+
+[Page 15]
+© 2018 Mindray Confidential
+15
+4)
+
+ANL-PC
+LIS-PC
+UPS
+ı 3000VA
+Air Switch
+(220V , >16A)
+CL-2600i
+(1650VA)
+LIS
+ANL-Net
+Power
+>500mm
+>500mm
+873mm
+1145mm
+Sewer or 
+Waste tank
+WasteTubes
+LIS-PC
+UPS
+ı 3000VA
+Air Switch
+(220V , >16A)
+CL-2600i
+(1650VA)
+LIS
+Power
+>500mm
+>500mm
+873mm
+1145mm
+Sewer or 
+Waste tank
+WasteTubes
+LIS-PC
+UPS
+ı 6000VA
+Air Switch
+(220V , >30A)
+CL-2600i
+(1650VA)
+LIS
+Power
+>500mm
+>500mm
+873mm
+1145mm
+Sewer or 
+Waste tank
+WasteTubes
+BS-1000M
+(2000VA)
+900mm
+Sewer or 
+Waste tank
+DI Water
+LIS-PC
+UPS
+ı 6000VA
+Air Switch
+(220V , >30A)
+CL-2600i
+(1650VA)
+LIS
+Power
+>500mm
+873mm
+1145mm
+Sewer or 
+Waste tank
+WasteTubes
+BS-600M
+(2000VA)
+860mm
+Sewer or 
+Waste tank
+DI Water
+1) CL-2600i(Without Arm monitor)
+2) CL-2600i(With Arm monitor)
+3) M680(With Arm monitor)
+4) M980(With Arm monitor)
+1380+1145=2525mm
+1720+1145=2865mm
+
+[Page 16]
+© 2018 Mindray Confidential
+16
+3)*
+=
+CL-2600i &CL-2800i Power supply
+Parameter
+Description
+Power
+AC 220V Version machine ( 220~240V, 50/60Hz
+AC 110V Version machine ( 110~127V, 50/60Hz
+Ground voltage: 0~5V. 
+Voltage fluctuation
+±10%
+Frequency fluctuation
+±1 HZ
+Input power
+1650 VA
+Power cord
+Use the power cord in the accessory kit
+Model
+UPS
+Quantity of three pin sockets
+CL-2600i(without arm 
+monitor)
+≥3000VA
+CL-2600i*1+Machine external PC&monitor*2=3
+CL-2600i(with arm monitor)
+≥3000VA
+CL-2600i*2=2
+M680(with arm monitor)
+≥6000VA
+CL-2600i*2+BS-600M*1=3
+M980(with arm monitor)
+≥6000VA
+CL-2600i*2+BS-1000M*1=3
+
+[Page 17]
+© 2018 Mindray Confidential
+17
+)Drainage Inspection
+8"
+ C'
+D
+E
+F
+G
+H
+I
+D 
+
+H>
+
+ (6@2
+F>
+
+ 6 2
+G>
+
+ 56
++2
+I
+=
+
+ 6* 2
+E.
+A 
+8"
+J(
+D
+E
+F
+G
+=
+D 
+
+H>
+
+ (6@2
+F>
+
+ 6 2
+G>
+
+ 56
++2
+I
+=
+
+ 6* 2
+E.
+A 
+H
+I
+Sewer Drainage Requirements:
+1) Width: ≥50mm
+2) Height: ≤100mm
+3) Length: <5m
+Waste Tank Drainage Requirements:
+1) Width: /
+2) Height: /
+3) Length: <2m
+
+[Page 18]
+© 2018 Mindray Confidential
+18
+K)L@+
+
+
+[Page 19]
+© 2018 Mindray Confidential
+19
+
+
+,	%,	<.):)		
+,	'=./:)		
+,	6)	!  
+
+[Page 20]
+© 2018 Mindray Confidential
+20
+()'Quantity of Goods
+Analyzer
+Accessory kit
+Waste tank
+Arm
+Touch Monitor
+M680&M980 Cascade Accessory kit
+CL-2600i(Without Arm Monitor) quantity of goods:  Analyzer*1, Accessory kit*1, Waste tank(2 tanks)*1
+If Drm Monitor, quantity of goods will add:  Arm*1, Touch Monitor*1
+If D "& #"
+', quantity of goods will add:  M680&M980 Cascade Accessory kit*1
+
+[Page 21]
+© 2018 Mindray Confidential
+21
+)0'C	A
+Before Analyzer Unpacking :
+1)
+Please check the Tilt warning label
+2)
+Please check the SN and packing list
+3)
+Please confirm slope board facing an open area
+Slope board
+Analyzer Unpacking and Transfer :
+1)
+Remove the buckles of the packaging box and lower the 
+slope board
+2)
+Screw down analyzer 4 foundations
+3)
+Remove analyzer 4 fixed sheet metals
+4)
+Screw up analyzer 4 foundations and 	):analyzer
+
+[Page 22]
+© 2018 Mindray Confidential
+22
+5)Remove Packing Materials
+YRemove the wrapping film 
+and sponge
+ZRemove the fixed tape and sponge
+[\:Demove incubation 
+		)) shade tape
+]Remove 2 waste 
+discharge plugs
+
+[Page 23]
+© 2018 Mindray Confidential
+23
+4)Remove Packing Materials
+YRemove SDM 2 
+fixed sheet metals
+ZRemove gripper 
+2 fixed sheet metals
+[T=	D	)
+% fixed sheet metals
+]Confirm 5 fixed sheet metals have 
+been removed  
+B
+A
+C
+D
+E
+A
+B
+C
+D
+E
+If CL-2600i need to be 
+installed a M680/M980, 
+please remove this limit stud. 
+(Single CL-2600i no need 
+remove this limit stud)
+F
+√
+X
+
+[Page 24]
+© 2018 Mindray Confidential
+24
+4),
+!After removing the SDM cover, wrap the substrate button cable with adhesive tape to 
+avoid short circuit.
+The connector pins are easy to be short-
+circuited by metal
+When connector pins short-circuited by metal, 
+the cables will be burned after power on!!!
+Wrap the substrate button cables with 
+adhesive tape to avoid short circuit
+Note:
+1) After removing the SDM cover, please  wrap the 
+substrate button cable with adhesive tape to avoid 
+short circuit ^
+2) Before power on, please also check whether 
+other module connectors are not connected. It 
+also should be wrapped with tape to avoid short 
+circuit.
+×
+√
+
+[Page 25]
+© 2018 Mindray Confidential
+25
+3)Install peristaltic pump tubes
+Install peristaltic pump tubes
+Note:
+1)
+After installing each peristaltic pump tube, please rotate the roller of the peristaltic pump by hand more than 10 times;
+2)
+Two end white clamps need to face to face and clamp in the slots without deviation.
+
+[Page 26]
+© 2018 Mindray Confidential
+26
+)Open Accessory kit 
+Open accessory kit
+Note:
+1) The CL-2600i accessory kit maybe have a little different in different configuration.
+
+[Page 27]
+© 2018 Mindray Confidential
+27
+K)Connect 2 waste tubes
+1) Prepare the 2 waste tubes
+8"
+ C'
+D
+E
+F
+G
+H
+I
+D 
+
+H>
+
+ (6@2
+F>
+
+ 6 2
+G>
+
+ 56
++2
+I
+=
+
+ 6* 2
+E.
+A 
+8"
+J(
+D
+E
+F
+G
+=
+D 
+
+H>
+
+ (6@2
+F>
+
+ 6 2
+G>
+
+ 56
++2
+I
+=
+
+ 6* 2
+E.
+A 
+H
+I
+or
+Sewer Drainage Requirements:
+1) Width: ≥50mm
+2) Height: ≤100mm
+3) Length: <5m
+Waste Tank Drainage Requirements:
+1) Width: /
+2) Height: /
+3) Length: <2m
+2) Connect the 2 waste tubes
+
+[Page 28]
+© 2018 Mindray Confidential
+28
+")@
+Accessory
+1) Connect Ion Fan Wire connector
+2) Install Hopper Partition Plate
+
+[Page 29]
+© 2018 Mindray Confidential
+29
+")@
+Accessory
+3) Install Hopper Spring Plate
+X
+√
+Remove the colored protective film
+Remove the colorless protective film
+Colorless 
+protective film
+Colored
+protective film
+Hopper 
+spring plate
+
+[Page 30]
+© 2018 Mindray Confidential
+30
+#)$%
+
+1) Install Normal Wash buffer Base Plate 
+2) Install Wash buffer
+
+[Page 31]
+© 2018 Mindray Confidential
+31
+()*
+-
+1)Prepare the sample probe
+2) Remove the cover
+3) Remove the 2 screws and springs
+4) Connect the tube connector and wire connector
+5) Confirm sensor block plate is in the anti-
+collision sensor middle
+6) Install the 2 screws and springs , then confirm 
+the sample probe up and down spring smoothly 
+Please 
+tighten it
+
+[Page 32]
+© 2018 Mindray Confidential
+32
+(()*6=
+
+
+2
+8"
+_`a
+
+bc " de " fghij
+)"k+	-"	
+lm
+,<
+lm
+,<
+lm
+,<
+HDMI/
+VGA/DP
+USB
+LIS
+LAN1
+
+[Page 33]
+© 2018 Mindray Confidential
+33
+(()*6=
+
+2
+Touch Monitor
+USB Out
+USB HUB
+USB in
+USB out
+PC
+MCB
+Touch
+VGA
+HDMI
+Power
+HDMI
+USB Out
+Power
+Power
+Power
+Power
+LAN1
+LAN2
+CL-2600i
+MB
+MB
+MB
+LIS
+LIS
+USB Out
+Start Button
+USB 5V
+China Power cord
+Handheld scanner
+Arm
+wireless 
+keyboard&mouse
+PC
+CL-2600i
+(With arm monitor)
+
+[Page 34]
+© 2018 Mindray Confidential
+34
+(()*6=
+
+2
+Touch Monitor
+USB Out
+USB HUB
+USB in
+USB out
+PC
+MCB
+Touch
+VGA
+HDMI
+Power
+HDMI
+USB Out
+Power
+Power
+Power
+Power
+LAN1
+LAN2
+CL-2600i
+MB
+MB
+LIS
+LIS
+USB Out
+Start Button
+USB 5V
+China Power cord
+Handheld scanner
+Arm
+wireless 
+keyboard&mouse
+PC
+Router
+MCB
+BS-600M/BS-1000M
+CCB-J1( 网口转接线)
+Start-Key
+Start- 开机键
+Note: CL-2600i “Interchange”network cable is reserved for concentrated wash buffer, no need to connect at the current time
+M680/M980
+(With arm monitor)
+
+[Page 35]
+© 2018 Mindray Confidential
+35
+(()*6=
+
+
+2
+MCB
+Power
+Power
+Power
+MB
+MB
+LIS
+LIS
+Start Button
+USB 5V
+PC
+Router
+MCB
+BS-600M/BS-1000M
+CCB-J1( 网口转接线)
+Start-Key
+Start- 开机键
+M680/M980
+(Without arm monitor)
+LIS network cable as 
+Cascade network cable
+Note: CL-2600i “Interchange”network cable is reserved for concentrated wash buffer, no need to connect at the current time
+MB
+
+[Page 36]
+© 2018 Mindray Confidential
+36
+(()*6=
+
+2
+Note: If CL-2600i select an arm monitor, the arm and touch monitor will be 
+delivered with CL-2600i 
+Step1: Prepare the arm, touch monitor and PC
+
+[Page 37]
+© 2018 Mindray Confidential
+37
+Step2: Change the path of MB network cable and LIS network cable
+(()*6=
+
+2
+MCB
+CL-2600i
+MB
+MB
+MB
+LIS
+LIS
+MCB
+CL-2600i
+MB
+MB
+MB
+LIS
+LIS
+Default for CL-2600i(without arm monitor)
+When MB network cable connect to built-in PC or M680/M980 router
+
+[Page 38]
+© 2018 Mindray Confidential
+38
+Step3: Install the arm
+(()*6=
+
+2
+Limit screw
+Fix screw
+
+[Page 39]
+© 2018 Mindray Confidential
+39
+Step4: Install handheld scanner cable hanger
+(()*6=
+
+2
+X
+✔
+Step5: Install handheld scanner bracket and keyboard bracket 
+Can not use 
+self tapping screws
+
+[Page 40]
+© 2018 Mindray Confidential
+40
+Step6: Install touch monitor
+(()*6=
+
+2
+Step7: Install handheld scanner, wireless keyboard & mouse and touch monitor related cables(Power, HDMI, Touch), 
+1) Remove default screws 
+2) Pre-install 2 M4X12 cross-recessed combination screws 
+3) Fix the 4 M4X12 cross-recessed combination screws 
+Left
+Fix
+metal
+
+[Page 41]
+© 2018 Mindray Confidential
+41
+Step8: Connect PC related cables 
+(()*6=
+
+2
+	U/
+$,&
++<
+<.	
+W / X
+/	.<.
+	
+W  X
+/,
+<-
+
+<-
+
+,<	-	
+	
+
+8U/	-	
+8
+	
+,
+MB network cable need to 
+connect LAN1 which has the 
+wake-on-lan function
+
+[Page 42]
+© 2018 Mindray Confidential
+42
+Step9: Connect analyzer 2 power cords
+(()*6=
+
+2
+
+[Page 43]
+© 2018 Mindray Confidential
+43
+,
+!;=
+'-
+Case ( Accidentally touching the network cable 
+may cause machine disconnect
+Circuit interface module without metal ridge 
+machine ( Please use ribbon to tie the 
+network cable with power cord fixed metal 
+together
+Network 
+cable
+Circuit interface module with metal bridge 
+machine ( Please use ribbon to tie the 
+network cable with metal bridge together
+
+[Page 44]
+© 2018 Mindray Confidential
+44
+,
+!	
+9
+*
+
+
+
+
+
+Case B
+1 X CL-2600i/CL-2800i can normal use during daily time 
+2 X Customer feedback: machine was accidentally powered off, and after being powered back on, 
+the analyzer was in Not initialized/ Initialize status
+3 X Customer can not eliminate this case through "HOME"
+4 X Customer can not eliminate this case through “Close the operating software + Restart the 
+operating software "
+Solution B
+1 X Power off the PC
+2 X Power off the Machine
+3 X Power on the Machine
+4 X Power on the PC
+5 X Restart the operating software 
+Qty of Case (
+3
+
+[Page 45]
+© 2018 Mindray Confidential
+45
+,
+!'-	
+
+=
+
+1) Check fixing parts are removed out
+2) Check accessories are installed well
+Please refer G CL-2600i&CL-2800i Installation CheckList_V1.2_EN.pdf H
+AC 220V Version machine (
+220~240V, 50/60Hz
+AC 110V Version machine ( 110~127V, 
+50/60Hz
+Ground voltage: 0~5V. 
+3) Check power supply is OK
+4) After checking, please open the PC and 
+Power ON CL-2600i
+
+[Page 46]
+© 2018 Mindray Confidential
+46
+Step1: Set LAN1 network card IP
+()'*
+Step2: Close windows defender firewall
+PC
+Network card IP: 192.168.23.3
+CL-2600i
+MCB IP: 192.168.23.250
+PC
+Network card IP: 192.168.23.3
+BS-600M (M1)
+MCB IP: 192.168.23.250
+CL-2600i (M2)
+MCB IP: 192.168.23.251
+M680
+
+[Page 47]
+© 2018 Mindray Confidential
+47
+()'*
+Step1
+Step2
+Speed and Duplex
+Auto Negotiation
+1.0Gbps full duplex 
+ 
+Step3
+If there is an optional value of "1.0Gbps full duplex" for 
+"speed and duplex", it indicates that the network card 
+is a gigabit network card
+CL-2600i requires a gigabit network card to connect 
+the machine, and the gigabit network card "speed 
+and duplex" need to be set "Auto Negotiation" 
+or "1.0Gbps full duplex"
+Step4
+100 Mbps full duplex 
+ 
+Speed and Duplex
+√
+√
+×
+If the value of “speed and duplex” for the gigabit network card is “100 Mbps full 
+duplex”, the computer will not be able to connect to the CL-2600i ^ please kindly 
+note it nnnn
+Case
+request timeout
+Step3: Check LAN1 network card “Speed and duplex” settings
+
+[Page 48]
+© 2018 Mindray Confidential
+48
+()'*
+1):Turn on the wake-up settings of the 
+integrated network card so that it can receive 
+wake-up signals 
+2): Turn on the wake-up power setting of the 
+integrated network card to ensure that the 
+network card can receive and process wake-up 
+signals in real time
+3):Enable the WOL switch of  motherboard 
+BIOS so that the motherboard can recognize 
+network wake-up signals and control the PC 
+auto open
+Path: integrated network card properties→Configure→Advanced→Property: Wake on xxx
+Path: integrated network card properties→Configure→Power management
+CL-2600i
+CL-2600i
+Path: Bios→Power or Advanced Related settings
+Keep Power Off
+PC
+CL-2600i
+Received 
+wake-up signal
+PC Integrated network card
+When pressing the  “wakeup” button
+MCB will send a wake-up signal
+Y
+N
+PC mainboard
+will Auto Startup PC
+MCB: Monitoring 
+the startup button
+“wakeup” button
+When the computer startup, PC USB 5V makes the button indicator light on
+CL-2600i
+	-<	)
+
+[Page 49]
+© 2018 Mindray Confidential
+49
+Step1: Un-Zip the 	):<		.	D	--ouble click “Setup.exe" to start installing operation software
+(5)
+
+
+	=
+Un-Zip-1
+Un-Zip-2
+Double click “Setup.exe" to start installing operation software
+Note: CL-2600i o BS-600M o
+BS-1000M o M680 o M980 
+use the same 	
+):<		.	D
+
+[Page 50]
+© 2018 Mindray Confidential
+50
+Step2: please select Model, booting up and language, then just need to klick “Next” and “Next” until “Finish” 
+(5)
+
+
+	=
+Select Model
+Keep Default
+Keep Default
+Keep Default
+
+[Page 51]
+© 2018 Mindray Confidential
+51
+(5)
+
+
+	=
+Step3: please select Model, booting up and language, then just need to klick “Next” and “Next” until “Finish” 
+Select language
+This step maybe take 1-2 minutes to wait
+Do not worry about it
+
+[Page 52]
+© 2018 Mindray Confidential
+52
+Step1: Open the DMN
+(4)0
+
+
+	=
+After installing operation software, the DMN will auto open in first time
+DMN manual open path:  D:\Mindray\CL2600i\WorkStation\dmn
+
+[Page 53]
+© 2018 Mindray Confidential
+53
+CL-2600i
+MCB IP: 192.168.23.250
+BS-600M (M1)
+MCB IP: 192.168.23.250
+CL-2600i (M2)
+MCB IP: 192.168.23.251
+M680
+Note: If CL-2600i upgraded to M680/M980, it needs to configure the IP 192.168.23.251 for CL-2600i with DMN
+Please select manual 
+method
+
+[Page 54]
+© 2018 Mindray Confidential
+54
+Step2: upgrade the control software and check the upgrade details
+(4)0
+
+
+	=
+Open details to check every board are 
+upgraded succeeded
+Before opening DMN
+please power on 
+CL-2600i
+After upgrade
+1) Please restart CL-2600i
+2) Please restart PC
+After open DMN, no need restart CL-2600i to connect 
+DMN, just need to wait more than 30s
+If want to upgrade again
+1) Please restart CL-2600i
+2) Please re-open DMN
+
+[Page 55]
+© 2018 Mindray Confidential
+55
+1 X Open the operation software
+(3)
+
+
+	=
+Installation note: 
+1)
+Please confirm disable aspirating/dispensing coupler detection are not selected
+2)
+Path: Setup →System →Configuration →Substrate Air Bubble Detection Setup
+Please check them not 
+selected
+
+[Page 56]
+© 2018 Mindray Confidential
+56
+()
+
+Step1: Open the Engineer Software, Path: System →Maint.→Install→Engineer Software    (Note: This path need ServiceUser or R&D account) 
+Alignment path
+1)
+Manual Alignment Path: Engineer Software→Alignment→ Alignment
+2)
+Auto Alignment Path: Engineer Software→Alignment→ Position auto calibration
+Backup System Parameters Path: Engineer Software→Parameter Configuration
+Manual method Alignment
+Auto method Alignment
+Backup System Parameters
+
+[Page 57]
+© 2018 Mindray Confidential
+57
+()
+
+Step2:Please complete the alignment procedure one by one 
+Before Alignment: 
+Backup System Parameters
+Dispersion Unit
+Auto cuvette discarding module
+Aspirating waste  and 
+shading light module
+Cuvette Auto Loader
+1 X Dispersion Alignment Dodging 
+Reset
+2 X Dispersion Carousel Position 
+offset
+3 X Dispense Station Vertical 
+Position
+4 X Aspirate Station Vertical 
+Position
+5 X Dispersion Mixing Speed
+1 X Close status: 
+Waste Aspirating Position
+2 X Open status:
+ =)	-D,)
+*!;)	-
+)	-Up)	-D
+	)		
+-q)
+1 M Shading light status:
+Working Position(Vertical height 
+of the light shield: 1mm)
+*!;)	-
+)	-Up	,)
+:D-D
+1 X Cuvette Arraying Disk 
+Entrance Alignment
+Gripper Unit
+All Horizontal and Vertical Positions 
+Probe Unit
+All Horizontal and Vertical Positions 
+Gripper Unit
+2. Horizontal and Vertical Auto 
+Calibration of All WorkingPositions
+Probe Unit
+7. Probe Auto Position Calibration
+Manual Alignment
+Manual Alignment
+Auto Alignment
+Note: Just need to select one method
+SDM Unit
+13. Bar Code Scanning and 
+Sample Detection Stability Test
+Rgt Carousel
+6. Reagent Bar Code Scanning 
+Stability
+SDM Unit
+11. Lane of Modular System XAxis 
+Position Alignment
+12. Alignment of Sample Rack 
+Position in Lanes of Modular System
+14. Modular Parameter Configuration
+15. SDM aging of modular system
+Bar Code Scanning 
+Stability
+When CL-2600i 
+upgraded to M680/980
+After Alignment: 
+Backup System Parameters
+Note: Before Cuvette Auto 
+Loader alignment, please 
+load some cuvettes
+
+[Page 58]
+© 2018 Mindray Confidential
+58
+()
+
+Note1: how to backup system parameters
+Backup System Parameters Path: Engineer Software→Parameter Configuration →Parameter Configuration
+Step1: Non-Motion Para select any one Unit
+Step2: Click “Save All Parameters”  //it will one-key save all unit all parameters
+Step3: Save to default folder path or customize folder path
+Step4: Rename System Parameters Folder
+Default folder path
+
+[Page 59]
+© 2018 Mindray Confidential
+59
+% X ))U
+ X =-)	-D-
+V	))	D,)EU)
+*	Q@<
+):<	.D	-	D
+6 X =-)	-D-
+=
+)	-D,)E8.	-<)-):E	
+ X Aspirating waste  and shading light module Shading light status: 
+working Position(Vertical height of the light shield: 1mm)
+4 X Cuvette Auto Loader Cuvette Arraying Disk Entrance Alignment: The fixture can be 
+placed smoothly. And it is on the same ):	 with cuvette arraying hole 
+Same 
+surface
+()
+
+Note2: There are fixture pictures in the alignment procedure, it is friendly for engineer
+
+[Page 60]
+© 2018 Mindray Confidential
+60
+(K)?
+*62
+'D)		,$;&
+QD	
+	)))
+
+;
+)	
+:V	)/>
+)	)
+	D	-D
+,
+))
+QDr-
+		)
+		
+))-
+% 
+)
+		
+	.-
+ 
+'+))	
+).	
+<	)
+		
+))'+
+% 
+)
+'+
+))	
+-	
+<	)
+,,
+6 
+)
+))
+,
+6 
+)
+% X ,	))	-
+	%	
+	=--		
+ X ,	-))
+-))D-)%EE6	-
+	
+,	))	
+-
+	-)
+))	
+QD
+r-
+,		
+%
+VD-))%77
+67-)	-)	
+	.$,	))	
+	-D	&
+)	))	-
+	.$,	)	=--
+		&
+%-)
+<--<
+	=-
+)<
+D
+Material
+Quantity
+Volume
+Remark
+Diluted acid solution
+2 bottles
+More than one-third
+Use in machine 1 clean substrate bottle            to 
+perform packaging
+Deionized water
+2 bottles
+More than two-thirds
+Use 2 new clean substrate bottle in the 
+accessory kit
+Substrate
+2 bottles
+More than 200T
+Can directly use 300T/500T specification 
+substrates
+Wash buffer
+1 box
+/
+Can be loaded in advance
+1 X Path: Engineer Software-Alignment-Alignment-Auto Prime and Drainage-Engineer Installation Prime
+2 X Note1: In this process, When filling with acid, water, emptied and substrate , it will dual channel cross prime, so two 
+corresponding bottles of materials need to be loaded simultaneously
+3 X Note2 ( If there are no 2 bottles of substrate, the factory process also can be used to complete prime// This method is not 
+recommended. It is recommended to prepare 2 bottles of substrate in advance
+'D)		,
+
++! s5 
+Start
+End
+,-
+Introduction
+		
+))V	
+! 
+)
+		
+))
+)	
+ 
+)
+LOOK ME
+
+[Page 61]
+© 2018 Mindray Confidential
+61
+(K)?
+*62
+Enter the “Engineer Installation Prime” procedure, Path: Engineer Software → Alignment → Alignment → Auto Prime and Drainage → Engineer Installation Prime  
+Note:
+1) Just do it step by step
+2) No need to change default  prime parameters
+3) It need to load 2 bottle diluted acid solution/DI water/substrate at the same time
+4) It need to empty the waste after prime diluted acid solution/DI water/substrate
+
+[Page 62]
+© 2018 Mindray Confidential
+62
+Only diluted acid solution waste 
+Diluted acid solution waste + DI water waste, will touch substrate probe
+So, 	)+<	):D<	ttt
+,	)+--
+	-)<	)
+(K)?
+*62
+%	)+<	)	:D--	-)<	)
+
+[Page 63]
+© 2018 Mindray Confidential
+63
+(K)?
+*62
+:Q)'D)		,E	).-))%-)<--<	=-)<D
+))U%-)<--<	=-)<D
+
+[Page 64]
+© 2018 Mindray Confidential
+64
+(")
+
+-+Import Chemistry Parameters
+CL-2600i use Detergent C
+(Not CD80)
+%	).)		D)	=	-
+
+-!
+Operation software→Reagent→R List→)	)
+
+[Page 65]
+© 2018 Mindray Confidential
+65
+(")
+
+-+Import Chemistry Parameters
+Import Chemistry Parameters
+ 1) Operation software →Setup → Tests → View&Set Test → Import . Click “Open 
+File”, and select the relevant chemistry parameter to open, or Open “Default”
+2 X Select installation  chemistries or select “Select All” to import
+
+[Page 66]
+© 2018 Mindray Confidential
+66
+(#) >
+9.?%'
+%Home the machine
+Klick machine status here
+Note ( Please close the front and rear shields
+Daily Clean
+√
+Daily Clean log path: D:\Mindray\CL2600i\WorkStation\SAD_1_WorkDirectory\MaintenRecordLog
+
+[Page 67]
+© 2018 Mindray Confidential
+67
+(#) >
+9.?%'
+6Effect Check
+√
+Effect check log path: D:\Mindray\CL2600i\WorkStation\SAD_1_WorkDirectory\MaintenRecordLog
+
+[Page 68]
+© 2018 Mindray Confidential
+68
+,
+!.&?%'&-.
+
+
+
+;
+
+
+[Page 69]
+© 2018 Mindray Confidential
+69
+,
+!.&?%'&-.
+
+
+
+;
+
+Start
+Auto 
+Startup 
+Time 
+Yesterda
+y has 
+test
+Testing 
+Before/Af
+ter Daily 
+Clean 
+Machine 
+run in 
+Standby
+7:00 
+Auto Daily Clean 
+After
+Yes
+No
+Yes
+No, Waiting...
+7:00
+No need Daily Clean
+Current day
+After Auto 
+Startup 
+Time has 
+testing  
+Last time 
+Daily 
+Clean 
+>24hours
+Current day
+No need Daily Clean
+No
+No
+Yes
+Yes
+Yes
+Before
+Machine 
+run in 
+Standby
+Current day (No 7:00)
+Auto Daily Clean
+Yes
+Start
+Last time
+Effect Check
+>7days
+Yes
+Machine run 
+in Standby
+Auto Effect Check
+Yes
+Start
+Last time
+Substrate 
+Dispensing
+>24hours
+Yes
+Start to 
+Sample/QC/CAL 
+Test
+Auto Substrate Dispense Compensation
+before batch testing
+Yes
+Sample/QC/CAL Test
+Effect Check: 3*New cuvettes + Has Dispersion + 200μL Substrate/cuvette + Has Measuring 
+result
+Substrate Dispense Compensation: 3*Maintenance cuvettes + No Dispersion + 200μL 
+Substrate/cuvette + No Measuring result
+
+[Page 70]
+© 2018 Mindray Confidential
+70
+)$*	
+
+
+
+%	.	D))
+DCF 	D)) 
+Procedure Path: Engineer Software → 	D)) →	D))→ Photometer 	D)) 
+Log Path: D:\Mindray\CL2600i\WorkStation\EngineerSoft\SAD_1_WorkDirectory\Diagnostics
+Note: if Dark Count fail, please confirm the gap between shade cover and incubation
+
+[Page 71]
+© 2018 Mindray Confidential
+71
+)$*	
+
+
+
+6System Check
+System 
+detection solution B(2)
+System 
+detection solution A(1)
+This gap between probe and sample cup 
+need more than 2mm
+System detection solution A(1)
+System detection solution B(2)
+Procedure Path: Engineer Software → 	D)) →+)	D))
+Installation System Check just need
+to selected these 3 Procedure
+Log Path: D:\Mindray\CL2600i\WorkStation\EngineerSoft\SAD_1_WorkDirectory\Diagnostics
+Hitachi Cup
+
+[Page 72]
+© 2018 Mindray Confidential
+72
+)$*	
+
+
+
+System Check and Auto maintenance Procedure Introduction  
+Procedure
+New cuvette
+Sample
+Volume
+Dispersion
+Substrate
+Measure
+Times
+Average
+Requirements
+Background Test
+Y
+None
+/
+N
+Y
+Y
+10
+Ave1
+1 X 3000≤Ave1≤6000
+2 X SD≤100 W software SD≤200 X
+Wash Buffer Detection
+Y
+Wash buffer 
+from sample 
+probe
+10
+N
+Y
+Y
+3
+Ave2
+1 X Wash Solution Contamination=Ave2-Ave1
+2 X -500≤Wash Solution Contamination≤500
+Sample Probe System 
+Repeatability
+Y
+System 
+detection 
+solution A
+10
+N
+Y
+Y
+10
+Ave3
+1 X CV≤1.5% W software CV≤2% X
+Wash Test
+Y
+System 
+detection 
+solution B
+50
+Y
+Y
+Y
+10
+Ave4
+1)  QEi W ppm X =(Qi-Ave1)/((Ave3-Ave1 )•5*10000)×10^6
+2)  max(QEi) u 1ppm, SD(QEi) u 0.15ppm
+Empty Cuvette Wash Test
+Y
+None
+/
+Y
+Y
+Y
+5
+Ave5
+1)
+Ave5<Ave4
+2)
+Ave5 -Ave1=Cleaning Effect
+3) -500≤Cleaning Effect≤500
+Effect Check
+Y
+None
+/
+Y
+Y
+Y
+3
+Ave
+1 X 2500≤Qi≤6500
+Substrate Dispense 
+Compensation
+Maintenance 
+cuvette
+None
+/
+N
+Y
+N
+3
+/
+/
+Daily Clean
+Dispersion Aspirate Probe Clog Detection
+Special Wash Probes
+DCF Detection
+Maintenance 
+cuvette
+
+[Page 73]
+© 2018 Mindray Confidential
+73
+)$*	
+
+
+
+Clinical Repeatability Test
+1) Preprocess the installation reagents
+2) Load the installation reagents
+3) Master Curve Scan
+Path: “Operating software”> “Reagent”> “Overview”> “Master 
+Curve Scan”, Scan the main curve QR codes of the installation 
+reagents one by one.
+
+[Page 74]
+© 2018 Mindray Confidential
+74
+)$*	
+
+
+
+Clinical Repeatability Test
+4) Scan calibration card
+ (Have calibrators on-site)
+4) Enable disposable calibrator setting
+(No calibrators on-site)
+5) Apply Calibration
+Path: “Operating software”> “Cal”> “Cal Setup”> 
+“Add Calibrator”, Scan the calibration card barcode 
+of the installation reagents one by one.
+Path: “Operating software”> “Cal”> “Cal Setup”> “Request 
+Setup”, enable the disposable calibrator of the installation 
+reagents one by one. 
+Note: After finish Clinical Repeatability Test, please disable 
+the disposable calibrator setting
+Path: “Operating software”> “Cal”> “Overview”> “Order 
+Cal”, select installation reagents one by one and apply 
+for calibration.
+
+[Page 75]
+© 2018 Mindray Confidential
+75
+)$*	
+
+
+
+Clinical Repeatability Test
+6) Sample Preparation
+Sample Cup
+Dead volume
+Φ14×25 mm, 0.5 ml
+(Beckman sample cup)
+50μL
+Φ14×25 mm, 2 ml
+(Beckman sample cup)
+150μL
+Φ12×37 mm, 2 ml
+(Hitachi sample cup)
+100μL
+EP tube, 1.5ml
+100μL
+Chemistry
+Aspiration volume
+LH
+20μL
+Anti-HCV
+45μL
+Anti-TP
+55μL
+Anti-TPO
+15μL
+Anti-Tg
+15μL
+ Sample Volume=(Chemistry aspiration volume+5)*times + 
+dead volume
+If you do not want to calculate 
+the sample volume:
+1)
+Select the sample cup type
+2)
+Set test replicates times
+3)
+The software will show the 
+“Required S Volume(μL)”
+
+[Page 76]
+© 2018 Mindray Confidential
+76
+)$*	
+
+
+
+	+introduction. When apply the test, please select the correct sample cup
+Routine S tube
+EP tube 1.5mL
+Mindray disposable vial
+Sample cup 0.5mL-L
+Sample cup 2mL-L
+Sample cup 2mL-H
+Beckman sample cup
+Beckman sample cup
+Hitachi sample cup
+
+[Page 77]
+© 2018 Mindray Confidential
+77
+)$*	
+
+
+
+Clinical Repeatability Test
+7) Apply Clinical Repeatability Test 
+Sample ID
+Chemistry
+Control Sample
+test replicates times
+JZJMD-1
+LH
+Rd Multi Control (H)
+15
+JZJMD-2
+Anti-HCV
+Anti-HCV Positive Control
+15
+JZJMD-3
+Anti-TP
+Anti-TP Positive Control)
+15
+JZJMD-4
+Anti-TPO
+Anti-thyroid Abs Control(H)
+15
+JZJMD-5
+Anti-Tg
+15
+
+[Page 78]
+© 2018 Mindray Confidential
+78
+)$*	
+
+
+
+:		)E	:linical repeatability test, you can enable the Measured Value to check the RLU value
+
+[Page 79]
+© 2018 Mindray Confidential
+79
+)$*	
+
+
+
+Clinical Repeatability Test
+8) Check Clinical Repeatability Test Result 
+Chemistry
+
+   
+   
+   
+   
+Reagent Batch No.
+QC Lot No.
+Wash Buffer Lot No.
+Cuvette Lot No.
+Test Date/Time
+1
+1361435. 80
+1200137. 67
+880189. 35
+130741. 64
+150004. 70
+2
+1368412. 44
+1211017. 86
+869896. 83
+130807. 05
+149945. 24
+3
+1367695. 95
+1221204. 35
+869229. 88
+124237. 71
+149837. 22
+4
+1361118. 68
+1195012. 22
+857018. 78
+126595. 30
+151399. 03
+5
+1407093. 15
+1126336. 91
+872850. 01
+130027. 13
+150472. 45
+6
+1373983. 84
+1233350. 04
+875852. 74
+129666. 40
+151333. 63
+7
+1350578. 40
+1176636. 10
+881111. 97
+130508. 75
+147294. 31
+8
+1363911. 32
+1208033. 96
+883912. 54
+125031. 50
+151635. 88
+9
+1351553. 55
+1220487. 85
+825101. 65
+130151. 99
+147332. 96
+10
+1351235. 44
+1258833. 61
+891594. 77
+127372. 24
+154430. 50
+11
+1351889. 50
+1240619. 03
+901786. 22
+130090. 55
+149229. 74
+12
+1354369. 97
+1213242. 65
+902869. 38
+124638. 07
+152353. 37
+13
+1355862. 42
+1185401. 50
+865253. 00
+130434. 43
+148266. 48
+14
+1353901. 23
+1247042. 69
+871464. 59
+127702. 24
+150010. 64
+15
+1326460. 44
+1206266. 01
+867881. 13
+129060. 90
+152660. 58
+SD
+17061. 92
+32228. 49
+18792. 02
+2360. 79
+1970. 77
+AVE
+1359966. 81
+1209574. 83
+874400. 86
+128471. 06
+150413. 78
+CV
+1. 3%
+2. 7%
+2. 1%
+1. 8%
+1. 3%
+  
+	 	     ! "#
+
+$% 	 	    	  	  
+ 	   & 	&   	   	
+'% 	  &	( )  	 	        *+,%
+
+[Page 80]
+© 2018 Mindray Confidential
+80
+()
+%&	+))-	-	/	-
+Path: Operating software→Setup→Analysis→S. Ordering Setup
+Path: Operating software→Setup→System→Smpl Bar Code
+&)))D)
+Path: Operating software→Setup→System→LIS
+6&--	
+When finish installation
+&D)	
+
+[Page 81]
+© 2018 Mindray Confidential
+81
+)'
+'
+%&.)		.)	-=+D	Q)-
+&)		-			-D:T"	-
+
+When your region or country finish the 
+first CL-2600i installation, please collect 
+installation data and log for R&D and GTS
+Email: dongzedong@mindray.com
+(GTS-Dong)
+
+[Page 82]
+© 2018 Mindray Confidential
+82
+5)L
+
+
+!  "#  8	-=?:'D)	-
+	)	))v% v'@)@
+!  "#  )			T
+Method1: Word version
+Method2: Use ServiceUserTool to Output
+
+[Page 83]
+© 2018 Mindray Confidential
+83
+Update Description
+Version
+Author 
+Date
+Update Description
+1.0
+Dong zedong
+November 28, 2024 
+New add
+
+[Page 84]
+© 2018 Mindray Confidential
+84
+Approval Description
+Version
+Approver 
+Date
+Approval Description
+V1.0
+Zhang Ao and Guo Lichao
+November 28, 2024 
+N/A
+
+[Page 85]
+© 2018 Mindray Confidential
+85
+Thank you N
+
+## Maintenance Training V1.0
+
+[Page 1]
+© 2018 Mindray Confidential
+CL-2600i Maintenance Training
+ OTY-12002 (4.0)
+IVD Global Technical Support Department
+Document No.: A-MCLIA-26001-CL-2600i&CL-2800i(V1.0)
+
+[Page 2]
+© 2018 Mindray Confidential
+2
+Maintenance
+Auto Maintenance
+Customer Maintenance
+Proactive Maintenance
+① Auto Maintenance Procedure—Daily Clean
+
+Task1: Dispersion Aspirate Probes A1,A2,A3,A4 Clog Detection---to monitor dispersion system status
+
+Task2: Use probe cleanser to soak and wash probes:---to keep the probes clean
+
+Sampling Probe
+
+Dispersion Unit Aspirate Probes A1,A2,A3,A4
+
+Waste Probe
+
+Task3: DCF Detection----to monitor photon measuring system status
+
+Auto startup time: please set the time before customer using, the default setting is 07:00
+
+Startup Method 1 : if every day has test, the procedure will auto startup at the setting time
+
+Startup Method 2 : it also can manually startup in daily maintenance menu
+
+Friendly design: maintenance cuvettes can be reused for 7 days, this design can reduce the consumption of cuvette 
+For machine itself
+For customer
+For engineer
+
+[Page 3]
+© 2018 Mindray Confidential
+3
+Maintenance
+Auto Maintenance
+Customer Maintenance
+Proactive Maintenance
+② Auto Maintenance Procedure—Effect Check
+
+Task1: to monitor wash buffer system status
+
+Task2: to monitor substrate system status
+
+Auto startup time: interval time can be set between 1 day to 7 days, the default setting is 7 days
+
+Startup Method 1 : the procedure will auto startup at the setting time
+
+Startup Method 2 : it also can manually startup in daily maintenance menu
+
+Friendly design: it no need effect check every day, this design can reduce the consumption of substrate
+For machine itself
+For customer
+For engineer
+Notice: if no test interval time more than 24 hours, it will auto run the substrate dispense compensation during next test.
+
+[Page 4]
+© 2018 Mindray Confidential
+4
+Maintenance
+Auto Maintenance
+Customer Maintenance
+Proactive Maintenance
+Clean sampling probe
+Clean waste probe
+Clean wash well
+Clean machine cover
+Normally, daily maintenance free for customer
+Friendly design 1:  about lifetime sampling syringe, customer no need replace the 
+sample syringe
+Friendly design 2:  about enhanced alkaline (NaClO) washing solution, customer 
+no need wash dispersion unit aspirate probes A1,A2,A3,A4 in daily.
+Only Clean sampling probe, waste probe, wash well, machine cover as need
+lifetime sampling syringe
+CL-2600i use Detergent C
+(Not CD80)
+For machine itself
+For customer
+For engineer
+
+[Page 5]
+© 2018 Mindray Confidential
+5
+Maintenance
+Auto Maintenance
+Customer Maintenance
+Proactive Maintenance
+Login ServiceUser
+Half year maintenance
+01-check operation software 
+version
+Exit ServiceUser
+Half year maintenance
+02-Clean dust screens
+Half year maintenance
+03-Clean probes exterior and 
+wash well
+Half year maintenance
+04-Check Probe Vertical Anti-
+collision Function
+Half year maintenance
+05-Check Probe Water Outlet
+Half year maintenance
+06-Probe Linearity Test
+Half year maintenance
+07-Clean Vortexer
+Half year maintenance
+08-Gripper Maintenance
+Half year maintenance
+09-Dispersion Aspiration & 
+Dispense Probe Maintenance
+Half year maintenance
+10-Dispersion Carousel Overflow 
+Check
+Half year maintenance
+11-Replace Dispersion 
+Aspiration Peristaltic Pump 
+Tubes
+Half year maintenance
+12-Check Substrae Syringe
+Half year maintenance
+13-Check Sample Syringe
+Half year maintenance
+14-Check Interior and Exterior 
+Wash Syringe
+Half year maintenance
+15-Check Dispersion Syringe
+Half year maintenance
+16-Replace ion fan electrode 
+probe
+Half year maintenance
+17-Replace Plastic Spring Plate
+Annual maintenance
+18-Clean hopper&pickup 
+unit&switching rack
+Annual maintenance
+19-Clean SDM scanner lens
+Annual maintenance
+20-Clean Machine Cooling Fan 
+and Reagent Refrigeration 
+Module Cooling Fan
+Half year maintenance
+21-Component Life Statistics
+Half year maintenance
+22-Daily Clean
+Half year maintenance
+23-Dark Count and DCF
+Half year maintenance
+24-System Check
+Half year maintenance
+Last - please finish 5S and 
+maintenance report
+For machine itself
+For customer
+For engineer
+
+[Page 6]
+© 2018 Mindray Confidential
+6
+Maintenance
+Auto Maintenance
+Customer Maintenance
+Proactive Maintenance
+For machine itself
+For customer
+For engineer
+CL-2600i&CL-2800i Maintenance Videos are released. They contain 25 sub-videos and 1 total video, please download them as needed.
+Download Path: TIS→CL-2600i/CL-2800i→Model Database → Video
+
+[Page 7]
+© 2018 Mindray Confidential
+7
+1. Maintenance Kit
+Maintenance Kit Information
+Content Information
+Order 
+Number
+Part Description
+Part Number
+Part Description
+Qty
+115-
+102602-
+00
+CL-2600i 
+semiyearly 
+Maintenance Kit
+082-002512-00
+Pump Tubing ID 1.59mm dist=90mm
+5
+047-036697-00
+plastic sheet
+(only use one, the other one for backup)
+2
+025-000018-00
+KS-10IonBlower—electrode probe 
+2
+033-000151-00
+finger clamp spring
+(CL-2600i only one gripper, so maintenance just 
+need one finger clamp spring)
+1
+095-002872-00
+magnet separate pass needle tool
+1
+A90-000043---
+Dust-free fibre cloth(size:9"×9")
+3
+A90-000118---
+UBY wooden stick double headed (pointed) 
+cotton swab 100 pieces/EA (pack)
+1
+047-046374-00
+Scanner label(CL-2600i&CL-2800i) 
+(Paste onto handheld scanner as needed)
+1
+
+[Page 8]
+© 2018 Mindray Confidential
+8
+2. Maintenance Materials and Tools(1/4)
+115-102602-00
+CL-2600i semiyearly Maintenance Kit
+105-009141-00 System Detection Solution-EN /BOX
+1) 105-016463-00 System Detection Solution A (0.002 μg/mL, 
+5*3ml) 
+2) 105-016465-00 System Detection Solution B (0.02 μg/mL, 1×5mL)
+105-009143-00
+System Wash Solution 20ml/Bottle
+Used for washing substrate tubes as need
+Need 1 bottle System Detection Solution A 
+Notice: engineer need to apply in advance
+
+[Page 9]
+© 2018 Mindray Confidential
+9
+2. Maintenance Materials and Tools(2/4)
+115-102042-00
+BM40 machine adjustment fixture kits
+115-089791-00
+Cuvette scale Maintenance Kit 
+Used for alignment as need
+Used for dispersion aspiration volume as as need
+Notice: engineer need to apply in advance
+
+[Page 10]
+© 2018 Mindray Confidential
+10
+2. Maintenance Materials and Tools(3/4)
+Brush
+Dust catcher
+Normal tools
+Used for 
+replacing ion fan 
+electrode probe
+Used for 02-Clean dust screens and 
+20-Clean Machine Cooling Fan and 
+Reagent Refrigeration Module 
+Cooling Fan 
+Notice: engineer need to prepare in advance
+
+[Page 11]
+© 2018 Mindray Confidential
+11
+2. Maintenance Materials and Tools(4/4)
+Paper Towel
+Probe Cleanser
+75% Medical alcohol
+Medical gloves
+DI water
+MS aspirating probes 
+cleaning Tool 
+Hitachi Cup
+Used for system 
+check 
+sample cup
+From machine 
+accessory 
+kit
+Used for cleaning wash 
+well and Dispersion 
+Aspiration Probes 
+A1,A2,A3,A4 
+Notice: please invite customer to prepare in advance
+
+[Page 12]
+© 2018 Mindray Confidential
+12
+Update Description
+Version
+Author 
+Date
+Update Description
+1.0
+Dong Zedong
+March 30, 2026 
+New add
+
+[Page 13]
+© 2018 Mindray Confidential
+13
+Approval Description
+Version
+Approver 
+Date
+Approval Description
+V1.0
+Lei and Guo Lichao
+March 31, 2026 
+N/A
+
+[Page 14]
+© 2018 Mindray Confidential
+14
+Thank you ！
+
+## New Function Training V1.0
+
+[Page 1]
+© 2018 Mindray Confidential
+CL-2600i&CL-2800i New Function 
+Training
+ OTY-12002 (4.0)
+	
+		
+  !  "#  $% &
+
+[Page 2]
+© 2018 Mindray Confidential
+2
+%'()
+''()
+*(		)+
+,)(		'
+$- .
+/0	0	1(2
+!3(4)	1
+$0		&
+
+
+[Page 3]
+© 2018 Mindray Confidential
+3
+Auto 
+Alignment 
+Sensor 
+Picture
+Auto Alignment Sensor 
+Introduction
+Principle 5 Contact displacement sensor
+Contact compressed 5 High Level (5V) 
+Contact uncompressed 5 Low Level (0V)
+Horizontal Position Auto Alignment Principle
+Vertical Position Auto Alignment Principle
+('
+ 6 0
+78 . '
+-9	'
+: 	'(;
+< =(>	?(@		lignmentA1>	?(1	( B
+C D	?(@		lignment1D	?(1	(;
+E 1>	?(@		lignmentAF)>	?(1	(;
+G @	(
+H 0	3()1I(41)(J1I(	(	1
+((
+:(9		(	lignment
+<FJ	9(		F9	)
+F)
+	
+
+
+
+
+
+
+
+	
+ !
+Compressible 
+contact
+"
+#
+
+$
+	
+%
+
+
+
+Gripper
+Auto Alignment Sensor 
+Incubation module
+sensor home position 
+Function introduction
+
+[Page 4]
+© 2018 Mindray Confidential
+4
+ Positions 
+
+) 
+of each 
+module
+Horizontal 
+and 
+Vertical 
+Auto 
+Calibration 
+of All 
+Working 
+Positions
+Incubation module
+Three mounting holes
+Cuvette arraying disk
+14 # hole position 
+Vortex  mixing module
+Mixing position
+Sample/Dilution Plate
+Sampling/Diluting Position 
+Auto cuvette discarding module
+Waste Aspirating Position
+Dispersion module
+IO position which with Cuvette 
+position offset fixture 
+%(	=?
+(9	
+	(	)
+*0	2((9
+		(
+	)')((
+/ 
+	2		)4?
+①Install the auto calibration sensor 
+into gripper and connect the 
+sensor connector
+②Install dispersion module cuvette 
+position offset fixture 
+:Maintenance Cuvette Position 5# K 6#
+<Cuvette arraying 14#
+CSampling/Diluting Position 1# K 2# and 
+mixing position
+①Click continue
+②The screen will displays the 
+calibration progress in real time.
+③Position auto alignment will last 
+10~ 15 min.
+①After alignment Completed 
+take out all alignment fixture;
+②If there are alignment failed 
+holes, do not take out the 
+fixture. Please  alignment the 
+hole separately.
+Important ！！
+& !
+Incubation module
+sensor home position 
+'()
+'(*
+:Put the auto calibration sensor contact into 
+Incubation module sensor home position 
+Click continue. The gripper moves once. 
+<7(			)	)	
+	()	JJ(F	
+F4?	1(F	F
+	1;2LMN	1NON P
+	1Q(		 %R 
+Click 
+continue
+'
++
+The screen will 
+displays the 
+alignment 
+progress in real 
+time.
+Function introduction
+
+[Page 5]
+© 2018 Mindray Confidential
+5
+Common Faults 
+, - 
+.
+
+%
+
+
+/
+ 0
+% 5
+! !
+1.
+
+/
+2
+2
+345
+3
+2
+	3(5
+1%
+
+/
+2
+2
+
+3	45
+
+3
+
+
+
+2%
+
+.
+	3
+67	3(5
+
+[Page 6]
+© 2018 Mindray Confidential
+6
+Common Faults 
+,& - 
+45
+
+44568
+ 5 F			((	1A?1	1(		)	
+9	(		1Q(1		3
+
+(F@	((	9		
+,! - 
+3
+3
+3
+9
+
+%
+
+3
+8
+* 5 S	1(1
+(		(F		1	(	91	3
+94?'F()			F		=	1A(			)
+1		3	1Q(		=	1
+! !
+
+[Page 7]
+© 2018 Mindray Confidential
+7
+Auto Alignment Sensor 
+Picture
+Auto Alignment 
+Sensor Introduction
+Level sense signal 
+When touching the metal surface, the level 
+sense signal will be triggered
+Horizontal Position Auto 
+Alignment Principle
+Vertical Position 
+Auto Alignment 
+Principle
+The software calculates the height of the 
+vertical position after the level sense signal is 
+triggered on the metal surface
+Positions 
+) of each 
+module
+Horizontal and Vertical 
+Auto Calibration of All 
+Working Positions
+The sample probe finds the 2 points 
+around the hole and the software 
+calculates the center of the circle. 
+6 Before auto alignment, the radial 
+position need be OK .
+Follow the prompts and steps without any special operation procedures. 
+Wash well(With metal)
+Sample/Dilution Plate(With metal)
+SDM Aspirate Position(Need a Fixture  ) 
+Reagent carousel(Need a Fixture)
+&3 &
+Function introduction
+Note ：
+1 ）Only SDM and reagent carousel module need to place a fixture;
+2 ）According to prompt, please place the SDM aspirate position alignment fixture  into rack channel 1 with its hole facing inward;
+3 ） According to prompt, please place the reagent carousel aspirate position alignment fixture  into position 1 ,
+
+[Page 8]
+© 2018 Mindray Confidential
+8
+Common Faults 
+The following message is displayed: "Calibration error: Check if probe is bent." Check if the 
+relative position of the probe and XXX (alignment position) deviates too much. 
+Trigger logic 5 The level sense signal is not triggered within the probe alignment stroke range. (Remove the probe 
+cover cover. The level sense indicator * is not lit all the time.)
+Solution 5
+•
+Condition 1: During auto alignment, the probe touches the calibration metal surface and has obvious deformation. 
+•
+The contact point between the probe and the calibration metal may contain non-conductive materials. - Visually 
+check the calibration metal and the probe for obvious dust, wash buffer crystals, and wash buffer gel. If any, 
+remove them manually ;
+•
+The contact point may be out of the stroke range due to the bending of the probe-visually check whether the 
+probe is obviously bent, and perform the straightness test. When slightly bent, manually release the probe or 
+replace a new probe. 
+•
+Condition 2: During auto alignment, the probe does not touches the calibration metal surface; 
+•
+The recorded coordinate of the working position deviates too much from the actual calibration, which exceeds 
+the calibration capability. Please align this position manually firstly.(When there is no manual alignment tool, 
+perform manual coarse adjustment first and then perform auto calibration.) 
+&3& &
+*Level sense board green LED indicator D3: It is lit when the user touches the lower part of the probe after the probe calibration procedure.
+
+[Page 9]
+© 2018 Mindray Confidential
+9
+Part 1: The module only can be alignment manually. Please alignment from left to right.
+Dispersion Unit
+Auto cuvette discarding module
+Aspirating waste  and 
+shading light module
+Cuvette Auto Loader
+1 . Dispersion Alignment Dodging 
+Reset
+2 . Dispersion Carousel Position 
+offset
+3 . Dispense Station Vertical 
+Position
+4 . Aspirate Station Vertical 
+Position
+5 . Dispersion Mixing Speed
+1 . Close status: 
+Waste Aspirating Position
+2 . Open status:
+ 9(	1)'(
+
+-(	1
+(	17T(	1)
+0	(		1Q(
+1 : Shading light status:
+Working Position(Vertical height 
+of the light shield: 1mm)
+
+-(	1
+(	17T	'(
+F)1)
+1 . Cuvette Arraying Disk 
+Entrance Alignment
+Gripper Unit ; Manual alignment  or Auto alignment :
+All Horizontal and Vertical Positions 
+Probe Unit ; Manual alignment  or Auto alignment :
+All Horizontal and Vertical Positions 
+Part 2: Gripper Unit and Probe Unit 6 Auto alignment is recommended to save time and ensure quality. .
+!1
+
+< !
+
+[Page 10]
+© 2018 Mindray Confidential
+10
+% . ((7
+ . 91(	1)1
+S	((	)'(A7(
+@	4?J
+(FJ	2)	1	)
+* . 91(	1)1
+9
+(	1)'(AU2	1J(1(FA	
+ . Aspirating waste  and shading light module Shading light status: 
+working Position(Vertical height of the light shield: 1mm)
+/ . Cuvette Auto Loader Cuvette Arraying Disk Entrance Alignment: The fixture can be 
+placed smoothly. And it is on the same (F	 with cuvette arraying hole 
+!1
+
+<& !
+Same 
+surface
+
+[Page 11]
+© 2018 Mindray Confidential
+11
+! . 7 P U@		1	'((
+V . '7 P U@		1	'((
+!1
+
+<! !
+! . 7 P U@		1	'((
+V . '7 P U@		1	'((
+Manual 
+alignment 
+Auto
+alignment 
+Choose one 
+from two
+
+[Page 12]
+© 2018 Mindray Confidential
+12
+4)	
+	(((
+/
+&
+-(	
+FS	(8I
+/
+!'
+%/
+=((
+%/
+>(	(
+	)	1)
+W 
+?4)X1
+		(
+/
+All in One
+Before -
+1 K Multiple paths 
+(Consult the manual 
+frequently)
+2 K Borrowed factory 
+process
+(Select steps and reset 
+parameters)
+3 K Priming long time
+(Replacing process, 
+replacing materials, 
+substrate prime takes a 
+long time)
+4 K Misunderstood 
+description
+(Priming may be 
+incorrect)
+135min→70min
+Now
+1 K ALL in One 5 All processes are combined into one process: Engineer Installation Prime 
+2 K Proprietary process 5 All parameters and steps are designed for installation Prime
+3 K Priming short time 5 The process does not need to be switched. The two substrate channels can be primed at the same time. The sample probe, 
+substrate and dispersion can be primed simultaneously. Substrate Prime Time Optimization: 15s→5s, Substrate Prime Volume Optimization: 700 
+μL→770μL B
+4 K Pictures embedded in the process 5 It provides an intuitive understanding of the priming process
+=@1
+
+ABBCD &
+8	2)1
+Introduction
+Engineer Installation Prime
+
+[Page 13]
+© 2018 Mindray Confidential
+13
+,)(		'$-&
+4)	
+	(((
+
+-
+(	
+FS	(8I
+(	(
+	)	1)
+'
+((
+4)X1
+		(
+		
+((1
+% 
+(
+		
+	21
+ 
+,3((	
+(2	
+J	(
+		
+((,3
+% 
+(
+,3
+((	
+1	
+J	(
+''
+* 
+(
+((
+'
+* 
+(
+% . '	((	1
+	%	
+	911		
+ . '	1((
+1(()1(%AA*	1
+	
+'	((	
+1
+	1(
+((	
+4)
+X1
+'		
+%
+S)1((%YY
+*Y1(	1(	
+	2$'	((	
+	1)	&
+(	((	1
+	2$'	(	911
+		&
+%1(
+J11J
+	91
+(J
+)
+Material
+Quantity
+Volume
+Remark
+Diluted acid solution
+2 bottles
+More than one-third
+Use in machine 1 clean substrate bottle            to 
+perform packaging
+Deionized water
+2 bottles
+More than two-thirds
+Use 2 new clean substrate bottle in the 
+accessory kit
+Substrate
+2 bottles
+More than 200T
+Can directly use 300T/500T specification 
+substrates
+Wash buffer
+1 box
+/
+Can be loaded in advance
+1 . Path: Engineer Software-Alignment-Alignment-Auto Prime and Drainage-Engineer Installation Prime
+2 . Note1: In this process, When filling with acid, water, emptied and substrate , it will dual channel cross prime, so two 
+corresponding bottles of materials need to be loaded simultaneously
+3 . Note2 5 If there are no 2 bottles of substrate, the factory process also can be used to complete prime// This method is not 
+recommended. It is recommended to prepare 2 bottles of substrate in advance
+,)(		'
+
+3! RV 
+Start
+End
+=@1
+
+ABBCD& &
+'((
+Introduction
+		
+((S	
+! 
+(
+		
+((
+(	
+ 
+(
+
+[Page 14]
+© 2018 Mindray Confidential
+14
+
+ 5 ,)FJ	))0	7
+-1	3=(
+9 5
+% . 'JI'JF;
+ . 0(	;
+E
+
+>E
+E
+ !
+SDM sensor Path 5 Engineer Software-Diagnostics-SDM 
+Diagnostics
+You can use these functions for troubleshooting
+
+[Page 15]
+© 2018 Mindray Confidential
+15
+
+ 5 ,)FJ	))
+0	71		1(2
+9 5
+% . 		I=	(F1	;
+ . 0(	;
+1
+
+
+>E
+E
+& !
+
+& 5 -	)FJ	3(	1
+	19(			()(
+9 5
+% . -()F(3(9(	1	
+You can use these functions for troubleshooting
+
+[Page 16]
+© 2018 Mindray Confidential
+16
+9
+
+C
+F
+9
+
+,G
+>E
+E
+! !
+
+ 5 ,)FJ	))
+=1)71		1=		1
+-	
+9 5
+% . 0=		1-	
+	;
+
+ 5 ,)FJ	))
+
+	7=		(Z3
+9 5
+% . 0=		(	;
+You can use these functions for troubleshooting
+
+[Page 17]
+© 2018 Mindray Confidential
+17
+Daily Clean ; Use maintenance Cuvette :
+
+Purpose 5 Dispersion Aspirate Probe Clog Detection + Special Wash Probes + 
+DCF Detection
+
+Flow 5
+
+Maintenance Cuvette Position Checking and filling;
+
+Dispersion Aspirate Probe Clog Detection for A1/A2/A3/A4
+
+Special Wash Probes(Sampling Probe, Dispersion Aspirate Probe 
+A1/A2/A3/A4, Waste Probe)
+
+DCF Detection
+
+Waste Aspirating and maintenance cuvette go back to its position
+
+Auto Startup Time 5 Default 7:00, customers can define other times
+
+Execution time 5 25 min 
+
+When encountering interruptions 5
+
+If the auto startup time is reached but the machine is still testing, daily 
+clean will restart when the machine is standby B
+
+During daily cleaning, reagents can be loaded. Click  reagent stop and 
+load the reagents B
+
+Daily Clean Pause 5 After selection, daily cleaning can be interrupted and insert 
+sample testing. After the sample testing is completed, daily cleaning can continue
+
+Log Path 5 D:\Mindray\CL2600i\WorkStation\SAD_1_WorkDirectory\
+MaintenRecordLog
+?G4
+1AE
+
+D =
+The option function will be 
+canceled in next software
+
+[Page 18]
+© 2018 Mindray Confidential
+18
+Effect Check 6 Use new Cuvette .
+
+Purpose 5 Monitor machine performance and prevent consumables 
+contamination
+
+Flow 5
+
+Take a new cuvette 
+
+No sample added
+
+4-Steps Dispersion
+
+Add 200μL substrate
+
+Measure photons
+
+Waste Aspirating and Auto 9(	1)
+
+Repeat 3 times
+
+Effect Check Interval time 5 Default 7 days P Can be set to 1~7 
+days, with the time interval being the interval between the last time the 
+effect started and the current time point.
+
+Execution time 5 18 min 
+
+When encountering interruptions 5
+
+If the interval time is reached but the machine is still testing, 
+effect check will restart when the machine is standby
+
+When conducting effect check , samples can be inserted at any 
+time without affecting the effect check B
+
+During effect check, reagents can be loaded. Click  reagent 
+stop and load the reagents B
+
+Log Path 5 D:\Mindray\CL2600i\WorkStation\SAD_1_WorkDirectory\
+MaintenRecordLog
+The option function will be 
+canceled in next software
+?G4
+1AE
+
+D& =
+
+[Page 19]
+© 2018 Mindray Confidential
+19
+Substrate Dispense Compensation ; Use maintenance Cuvette :
+
+Purpose 5 To avoid the evaporation of substrate in the substrate tube during 
+prolonged idle or unused use of the machine, which may result in insufficient liquid 
+injection for the next time
+
+Flow 5
+Only Embed this process before batch testing(for example: sample test or effect check)
+
+Maintenance Cuvette Position Checking and filling
+
+Maintenance cuvette go into dispersion module
+
+No 4-Steps Dispersion
+
+Add 200μL substrate
+
+No measure photons
+
+Waste Aspirating and maintenance cuvette go back to its position
+
+Repeat 3 times
+
+Substrate Dispense Compensation Time 5 Default 24 hours P customers can 
+define 4~24 hours
+
+Execution time 5 2 min 
+
+When encountering interruptions 5
+
+If the substrate has been injected within 24 hours (including testing, effect 
+check, etc.), no substrate dispense compensation will be performed B
+
+If the substrate has been injected more than 24 hours, substrate dispense 
+compensation will be performed before effect testing or sample batch testing. 
+Attention: If encountering effect check, it will cause an increase of 2 minutes in 
+the process time of effect check (18min+2min=20min)
+
+Log Path 5 instrumentlog controlunitlog
+The option function will be 
+canceled in next software
+?G4
+1AE
+
+D! =
+
+[Page 20]
+© 2018 Mindray Confidential
+20
+Cuvette Discarding Time
+
+Purpose 5 Provide maintenance cuvette for daily clean, substrate 
+dispense compensation, post batch cleaning processes, etc
+
+Cuvette Discarding Time 5 Default 7 days P customers can define 
+1~30 days
+
+Note 5
+
+Before auto maintenance, maintenance cuvette position will 
+checking and filling
+
+When it reaches Cuvette Discarding Time, next              
+“maintenance cuvette position will checking and filling” will throw 
+these old maintenance cuvettes  and get 6 new cuvettes.
+Other functions
+Substrate Air Bubble Detection Setup - Default not blocked, it 
+will monitor the suction and injection of substrates for bubbles;
+Auto piercing reagent bottle - Default selection, when loading 
+new reagents, the reagent cross gel film will be punctured to 
+reduce reagent collision faults;
+Dispersion Aspirate Flow Real-time Detection 5 Default not 
+selected, the functional algorithm is still being optimized and 
+cannot be used at present to avoid false alarms B
+Drain Condensate Interval 5 Default 2 hours P machine will 
+auto drain condensate  every 2 hours B
+The option function will be 
+canceled in next software
+?G4
+1AE
+
+D= =
+
+[Page 21]
+© 2018 Mindray Confidential
+21
+Update Description
+Version
+Author 
+Date
+Update Description
+1.0
+Dong zedong
+March 26, 2024 
+New add
+
+[Page 22]
+© 2018 Mindray Confidential
+22
+Approval Description
+Version
+Approver 
+Date
+Approval Description
+V1.0
+Zhang Ao and Guo Lichao
+March 26, 2024 
+N/A
+
+[Page 23]
+© 2018 Mindray Confidential
+23
+Thank you H

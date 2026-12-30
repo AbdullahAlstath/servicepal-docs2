@@ -1,0 +1,1235 @@
+# CL-2600i Technical Notes, knowledge-base fault cases and how-to guides
+
+
+## TN A-TSH-26080 — operation software upgraded to V01.00.14 (2026-12)
+
+[Page 1]
+Mindray Global Service Department
+Advisory Notice - Technical News
+Ref No.：A-TSH-26080-CL-2600i&CL-2800i
+Reference：EBJ779
+Applies to overseas offices
+Mindray All Overseas Offices
+Mindray Overseas Offices(USA excluded)
+Mindray DS USA INC.
+√Mindray Argentina
+Mindray Australia
+√Mindray Brazil
+√Mindray Chile
+√Mindray Colombia
+√Mindray Ecuador
+√Mindray Egypt
+√Mindray France
+√Mindray Germany
+√Mindray Holland
+√Mindray India
+√Mindray Indonesia
+√Mindray Italy
+√Mindray Japan
+√Mindray Kazakhstan
+√Mindray Kenya
+√Mindray Korea
+√Mindray Malaysia
+√Mindray Mexico
+√Mindray Morocco
+√Mindray Nigeria
+√Mindray Pakistan
+√Mindray Panama
+√Mindray Peru
+√Mindray Pilipinas
+√Mindray Poland
+√Mindray Romania
+Mindray Russia
+√Mindray Saudi Arabia
+√Mindray South Africa
+√Mindray Spain
+√Mindray Thailand
+√Mindray Turkey
+√Mindray UAE
+√Mindray UK
+√Mindray Uzbekistan
+√Mindray Venezuela
+√Mindray Vietnam
+Others
+Applies to relevant department
+ International Marketing Department
+Others
+Applies to International TIS/TDS
+√International TIS/TDS
+Author：
+Dong
+    
+    Date：
+2026-12-09
+ 
+Approved by：
+Guo Li Chao
+    
+    Date： 
+2026-12-16
+ 
+Advisory Notice - Technical News
+Subject
+CL-2600i&CL-2800i operation software is upgraded to V01.00.14
+RECORD IDENTIFIER
+Document No.：A-TSH-26080-CL-2600i&CL-2800i
+Content
+Version：V1.0
+√Software/Manual Upgrade
+Prepared by：Dong
+Appearance Upgrade
+
+[Page 2]
+Date：2026-12-09
+Parts Change
+Product model：CL-2600i&CL-2800i
+Reagent Change
+Remarks：N/A
+Control Target Value Change
+Calibrator Target Value Change
+Application Parameter Change
+Stop Production
+Others
+CONTENT
+To Whom It May Concern,
+Subject：CL-2600i&CL-2800i operation software is upgraded to V01.00.14
+A new version of CL-2600i&CL-2800i operation software has been released. The
+changes are as follows:
+1. Version Information
+Operating Software
+Before
+Changed
+After Changed
+Compatibility
+Description
+Operation
+Software Material Version
+V01.00.13.33310
+V01.00.14.33397
+Unidirectional
+compatibility
+CLIA Module Operation Software
+Version
+V01.00.09.26390
+V01.00.10.26437
+Unidirectional
+compatibility
+Operation Software Material Version Path: Engineer Software→Version Info→Component
+Version→SDM→Operating Sofware
+CLIA Module Operation Software Version Path: Engineer Software→Version Info→Component
+Version→M1→Operating Sofware  //When machine is M680/M980, CLIA Module is M2
+2. New Fuction 1: Support for the Ukrainian Language
+
+[Page 3]
+3. New Fuction 2: Support for the New Version PMT
+Notice: Starting from November 2026, newly shipped machines (S/N: BL2/BL3-
+6BXXXXXX onwards) are equipped with the new version PMT. Please ensure that
+operation software version V01.00.14 or later is used during installation. Otherwise,
+the new version PMT will not function properly, and the operation software may fail
+to connect to the machine.
+4. New Fuction 3: Enhance Diluent Empty Aspiration Alarm
+Newly Outbound Instruments: The Sample Probe Empty Aspiration Threshold in
+Diluting Position, it has been increased from 4863 to 9000; 
+Previously Outbound Instruments: The Sample Probe Empty Aspiration Threshold
+in Diluting Position, it needs to be manually changed to 9000; To enable the
+enhanced alarm function, the software can be upgraded and the parameter modified
+as needed.
+
+[Page 4]
+Contact Information：
+If you have any questions or need assistance with downloads, please feel free to
+contact Mindray regional service engineer or Mindray Service Department (email:
+service@mindray.com).
+Thank you for your kind attention and cooperation.
+Sincerely yours,
+Mindray Global Service Department
+Shenzhen Mindray Bio-Medical Electronics Co., Ltd.
+Advisory Notice-Technical News Revision
+Version
+Effective Date
+Description
+1.0
+2026-12-09
+Document released.
+
+## TN A-TSH-26046 — operation software upgraded to V01.00.13 (2026-07)
+
+[Page 1]
+Mindray Global Service Department
+Advisory Notice - Technical News
+Ref No.：A-TSH-26046-CL-2600i&CL-2800i
+Reference：EBJ765
+Applies to overseas offices
+Mindray All Overseas Offices
+√Mindray Overseas Offices(USA excluded)
+Mindray DS USA INC.
+√Mindray Argentina
+√Mindray Australia
+√Mindray Brazil
+√Mindray Chile
+√Mindray Colombia
+√Mindray Ecuador
+√Mindray Egypt
+√Mindray France
+√Mindray Germany
+√Mindray Holland
+√Mindray India
+√Mindray Indonesia
+√Mindray Italy
+√Mindray Japan
+√Mindray Kazakhstan
+√Mindray Kenya
+√Mindray Korea
+√Mindray Malaysia
+√Mindray Mexico
+√Mindray Morocco
+√Mindray Nigeria
+√Mindray Pakistan
+√Mindray Panama
+√Mindray Peru
+√Mindray Pilipinas
+√Mindray Poland
+√Mindray Romania
+√Mindray Russia
+√Mindray Saudi Arabia
+√Mindray South Africa
+√Mindray Spain
+√Mindray Thailand
+√Mindray Turkey
+√Mindray UAE
+√Mindray UK
+√Mindray Uzbekistan
+√Mindray Venezuela
+√Mindray Vietnam
+√Others
+Applies to relevant department
+ International Marketing Department
+Others
+Applies to International TIS/TDS
+√International TIS/TDS
+Author：
+Dong
+    
+    Date：
+2026-07-09
+ 
+Approved by：
+Guo Li Chao
+    
+    Date： 
+2026-07-16
+ 
+Advisory Notice - Technical News
+Subject
+CL-2600i&CL-2800i operation software is upgraded to V01.00.13
+RECORD IDENTIFIER
+Document No.：A-TSH-26046-CL-2600i&CL-2800i
+Content
+Version：V1.0
+√Software/Manual Upgrade
+Prepared by：Dong
+Appearance Upgrade
+
+[Page 2]
+Date：2026-07-09
+Parts Change
+Product model：CL-2600i&CL-2800i
+Reagent Change
+Remarks：N/A
+Control Target Value Change
+Calibrator Target Value Change
+Application Parameter Change
+Stop Production
+Others
+CONTENT
+To Whom It May Concern,
+Subject：CL-2600i&CL-2800i operation software is upgraded to V01.00.13
+A new version of CL-2600i&CL-2800i operation software has been released, changed
+are as follow:
+1. Version Information
+Operating Software
+Before
+Changed
+After Changed
+Compatibility
+Description
+Operation
+Software Material Version
+V01.00.12.33281
+V01.00.13.33310
+Unidirectional
+compatibility
+CLIA Module Operation Software
+Version
+V01.00.09.26377
+V01.00.09.26390
+Unidirectional
+compatibility
+Operation Software Material Version Path: Engineer Software→Version Info→Component
+Version→SDM→Operating Sofware
+CLIA Module Operation Software Version Path: Engineer Software→Version Info→Component
+Version→M1→Operating Sofware  //When machine is M680/M980, CLIA Module is M2
+2. New Fuction: Begin to Support Window11 and the details are as follow
+2.1 Windows OS： Windows 11 Version 24H2 (OS Build 26100.1742)
+
+[Page 3]
+2.2 PC Configuration Recommendations
+1) CPU：i5-10505 and above 
+2) RAM: 16GB and above
+3) Disk : 500GB and above
+4) Disk Number: C and D disk are Must, and C disk should be SSD
+2.3 Special Steps for windows11 PC
+Step1: Enabled the “Turn off real-time protection.” 
+Path: Press “Windows + R” and input “gpedit.msc” to open “Local Group Police
+Editor.” In the editor, go to Local Computer Policy -> Administrative Templates ->
+Windows Components -> Microsoft Defender Antivirus -> Real-time Protection -
+>Turn off real-time protection
+
+[Page 4]
+Step2: Disable “Cloud-Delivered protection” and “Automatic sample submission.” 
+Path: Press “Windows + R,” input “windowsdefender,” and click “OK” to open
+“Windows Security.” ->“Virus & threat protection” ->“Virus & threat protection
+settings” > “Manage settings.” 
+Notice: If do not set the special steps for windows11 PC, it might will get a error
+“Connection failed!”, but this issue is related to the PC and will not 100% happen
+
+[Page 5]
+Contact Information：
+If you have any questions or need assistance with downloads, please feel free to
+contact Mindray regional service engineer or Mindray Service Department (email:
+service@mindray.com).
+Thank you for your kind attention and cooperation.
+Sincerely yours,
+Mindray Global Service Department
+Shenzhen Mindray Bio-Medical Electronics Co., Ltd.
+Advisory Notice-Technical News Revision
+Version
+Effective Date
+Description
+1.0
+2026-07-09
+Document released.
+
+## Fault case Immu20260125 — IP configuration failed during instrument upgrade
+
+[Page 1]
+IP Configuration Failed During
+Instrument Upgrade
+Applicable Scope
+Case No.
+Immu20260125
+Equipment SN
+Equipment Model
+CL-2600i
+Software version
+Process Code
+BM40
+Breakdown Description
+Keyword
+Fault Description
+Reported symptom: During M680 installation and the DMN upgrade
+workflow, 
+the configuration window remained on the same screen for an extended
+period without an error . 
+Both automatic and manual configuration failed to complete.
+Figure 1.Configuration dialog at the reported stall; cropped from the supplied
+record.
+Affected operation: CL-2600i could not change from [Initial Instrument IP
+192.168.23.250] 
+to [Target Instrument IP 192.168.23.251]. A configuration attempt for BS
+600M also failed. 
+Instrument configuration and the upgrade could not proceed normally.
+Operating conditions: The symptom persisted with software V12 and V13, 
+after operating-system reimaging and software reinstallation, 
+and with direct PC-to-main-board network connections.
+
+[Page 2]
+Fault Analysis and rule out
+The sequence below separates observed results from recommended checks. 
+A failed workaround does not conclusively exclude every fault in that
+subsystem.
+1. Network path or instrument address configuration
+Analysis: A failed address change could reflect an incorrect PC
+configuration, 
+communication-path problem, or instrument-side configuration issue.
+Verification Method: Review the PC IP settings, firewall, and adapter
+speed/duplex. 
+With BS powered off and CLIA powered on, test IP 192.168.23.250 and IP
+192.168.23.251. 
+Attempt manual configuration and connect the PC directly to the instrument
+main board.
+Figure 2. adapter speed/duplex
+
+[Page 3]
+Figure 3. PC IP settings
+Figure 4. keep BS power off, then power on CLIA, ping 192.168.23.250 and
+ping 192.168.23.251
+Result: Only IP 192.168.23.250  was reported reachable. 
+Direct connections to the CL-2600i and BS 600M main boards did not resolve
+the problem; 
+manual configuration with BS off also failed. Basic reachability was present, 
+but ping alone did not establish that the address-change function was
+working.
+2. Windows security Settings
+
+[Page 4]
+Analysis: Host security settings were considered as a potential
+communication restriction.
+Verification Method: The record requested firewall and Windows Defender
+checks.
+Result: The available documentation does not independently 
+confirm the effective security configuration or the successful completion of a
+security-only retest.
+Although this potential cause was investigated, 
+the available evidence is insufficient to conclusively rule it out.
+Figure 5.  check windows defender whether closed
+3. SQL service or registration abnormality
+Analysis: An abnormal database service or SQL registration state was
+investigated 
+as a possible application-environment problem.
+Verification Method: Check SQL service and registration status using the
+support procedure; 
+repeat the checks after software reinstallation and before launching the
+operator software.
+Result: Both service and registration checks were reported normal, 
+including after reinstallation. No SQL abnormality was identified as the cause.
+
+[Page 5]
+Figure 6. SQL registration status
+Figure 7.  SQL service status
+4. Operation software or residual database
+Analysis: Software behavior and an incomplete 
+or inconsistent installation environment were considered.
+Verification Method: The engineer tried V12 and V13, reimaged Windows,
+and reinstalled the SW. 
+The record also describes database/registration cleanup, formatting D:, 
+and same-version software reinstallation.
+uninstall M680 operation software
+run special tool to delete old database And register and confirm that old
+database removed
+
+[Page 6]
+format D disk
+reinstall M680 same version operation software
+Result: The version trials and Windows reimage did not resolve the fault. 
+The case subsequently progressed to prerequisite inspection; 
+recovery was reported only after runtime component installation. 
+No separate successful outcome was documented for database cleanup.
+Caution: Database deletion, registration cleanup, and drive formatting are
+historical actions, 
+not routine instructions for this symptom. 
+Do not repeat them without an approved procedure, authorization, and a
+verified backup.
+Figure 8.  confirm that old database removed in delet tool
+5. Root Cause — incomplete runtime
+prerequisite installation
+Evidence: Inspection of Programs and identified missing Microsoft Visual
+C++ 2015 components. 
+The supplied package screenshot highlights four runtime installers. 
+After their installation, the installed-programs screenshot 
+shows Microsoft Visual C++ 2015 Redistributable (x64) and (x86), both
+version 14.0.23026.0. 
+IP configuration and the system upgrade were then reported to work
+normally.
+
+[Page 7]
+Figure 9. Missing Microsoft visual c++ 2015 which should be installed with
+SW package
+Conclusion: The supported case-level cause is an incomplete prerequisite
+installation, 
+specifically missing Visual C++ 2015 runtime components. 
+Recovery after installing the component set supports this conclusion; 
+it does not prove which individual installer was solely responsible.
+Not established: Why the prerequisites were not installed automatically, 
+the unexpected address noted in the DMN log review were not demonstrated. 
+The original log was not supplied, so the address observation is not a
+separately verified root cause.
+Resolution Method
+Recommended low-impact sequence for a matching symptom:
+1. Record the symptom and preserve available application and DMN logs
+before making changes.
+2. Use the latest software package for the installed system version.
+3. Open Control Panel → Programs and Features.
+4. Compare the installed prerequisites against the supplied package and its
+installation instructions;
+5. check both x64 and x86 components.
+6. Open the package’s Components folder. The case instructed installation
+of all four files listed .
+7. Use the files from the approved package rather than substituting
+unrelated downloads.
+·       vcredist_msvc2015_x64.exe
+·       vcredist_msvc2015_x86.exe
+·       vcredist_x64.exe
+·       vcredist_x86.exe
+
+[Page 8]
+Figure 10. Four runtime installer filenames, cropped from the package
+screenshot.
+Complete each approved installer and follow its prompts. 
+Then reopen Programs and Features, verify the expected runtime entries, 
+and repeat instrument IP configuration and the upgrade workflow.
+Resolution Verification
+Figure 11. Check Microsoft visual c++ 2015 programs after install
+Suggestions and Summary
+Check prerequisite completeness early when the UI fail without an
+error, 
+particularly after Windows reimaging or application installation.
+Successful setup completion alone did not establish prerequisite
+completeness in this case.
+Add runtime-component verification to the installation checklist.
+For this case, the visible Visual C++ 2015 x64 and x86 entries both show
+
+[Page 9]
+14.0.23026.0;
+this is case evidence, not a universal version requirement.
+Prefer targeted, approved prerequisite repair before repeating
+reimaging, database cleanup,
+or destructive storage operations.
+For recurrence, capture installer outcomes, installed runtime
+entries, 
+DMN/application logs, and the IP-configuration retest result. 
+Disclaimer: This case is for reference only.
+Written information:
+Initial
+Author
+Rafik
+Elbadawy
+Document
+Version
+1.0
+Revision
+Description
+Initial release
+Upgraded
+by
+Document
+Version
+Revision
+Description
+
+## Fault case Immu20260044 — M680 WOL abnormal auto wake-up
+
+[Page 1]
+M680 WOL abnormal auto wakeup
+Applicable Scope
+Case No.
+Immu20260044
+Equipment SN
+Equipment Model
+CL-2600i
+Software version
+Process Code
+BM40
+Breakdown Description
+Keyword
+Fault Description
+A new M680 was installed in Cambodia; the instrument computer was 
+provided by the distributor.
+When configuring WOL, the computer automatically restarts after every 
+shutdown.
+Fault Analysis and rule out
+The overall troubleshooting strategy is as follows: first, verify that the PC
+configuration meets 
+the requirements and confirm that the one-click wake-up settings are
+correctly configured;
+Next, determine whether the automatic restart is caused by the network cable
+or the BIOS 
+settings.Once the root cause is identified, adjust the corresponding settings to
+complete the 
+analysis.
+1.  First, confirm the PC configuration,and system version to prepare for the
+subsequent
+configuration steps. The computer motherboard is from Dell.
+Processor: Intel Coyre Ultra 5 234 @ 3.40GHz
+RAM: 16GB
+OS: Windows 11 Pro
+OS Version: 23H2
+Please note that cracked versions of Windows are widely used in Cambodia;
+Official Windows may behave differently.
+2. Enter Device Manager to check the network adapter settings. Note that
+this PC
+has two network adapters. Therefore, use the CMD command "ncpa.cpl"to
+quickly open the 
+Network Connections window and identify which network adapter is
+connected to the Ethernet 
+cable. It is possible that the connected adapter has not been configured.
+
+[Page 2]
+------- The network adapter in use is the Realtek PCIe GbE Family Controller.
+3. Verified that both the Wake-on-LAN (Magic Packet) settings and Power
+Options are configured
+ correctly. Also disconnected the Ethernet cable and shut down the computer
+to confirm 
+whether the network connection was causing the issue. 
+------ The computer still automatically restarts after shutdown, proving that the
+auto-restart is 
+not caused by the network adapter or power settings. 
+The issue is most likely in the BIOS settings
+4. Enter the BIOS and verify the following option settings,as they may cause
+the computer to
+ automatically restart after shutdown:
+BIOS Wake on LAN/WLAN    Enable
+Integrated NIC                      Enable
+Deep Sleep Control               OFF
+Enable USB Wake-up Support    Disable
+AC Recovery                             OFF
+Block Sleep                              OFF
+Note: If a blue screen (BSOD) occurs during BIOS modification, re-check the 
+relevant settings.
+
+[Page 3]
+5. Save settings and then shut down to check whether problem solved---solved
+6. Connection back the WLAN ----WOL function normally.
+Suggestions and Summary
+In this case, it is better to isolate the WLAN and bios function problem, which
+is the main cause 
+to cause the problem on auto reboot.
+Disclaimer: This case is for reference only.
+Written information:
+Initial
+Author
+Frank
+Document
+Version
+1.0
+Revision
+Description
+Initial release
+Upgraded
+by
+Document
+Version
+1.0
+Revision
+Description
+
+## How to solve database case (2025-11-12)
+
+[Page 1]
+CL-2600i&CL-2800i How to Solve Database Case
+Catalogue
+1
+How to Solve Database Case 
+(Page 02 to 11)
+2
+Software Work Tips
+(Page 12 to 19 )
+
+[Page 2]
+CL-2600i&CL-2800i How to Solve Database Case
+Database CASE need to check SQL Service and 
+SQL Registry for operation software
+How to check SQL Service and SQL Registry for 
+operation software
+How to backup the database
+How to uninstall operation software
+How to make a blank installation environment
+for reinstalling operation software
+Reinstall the same version operation software in 
+the blank installation environment 
+How to restore the database
+
+[Page 3]
+1. CL-2600i&CL-2800i Database CASE need to check SQL Service and SQL Registry for operation software
+Case1: can not enter operation 
+software
+Case2: Connection failed
+Case3: Not configured
+Case4: Installation progress bar 
+rollback
+Database CASE 
+Check SQL Service and Registry 
+Backup the database
+Uninstall operation software
+Make a blank installation 
+environment
+Reinstall same version operation 
+software
+Restore the database
+
+[Page 4]
+2. CL-2600i&CL-2800i How to check SQL Service and SQL Registry for operation software
+Check Item: SQL Service
+Path: Task manager → Service
+Normal situation: Only two SQL service and 
+they should keep running
+1) PostgreSQLPrimary ---Running
+2) PostgreSQLSlave ---Running
+Abnormal situation: the two SQL service  
+stopped and has 3rd SQL service
+1) PostgreSQLPrimary ---Stopped
+2) PostgreSQLSlave ---Stopped 
+3）PostgreSQL ---Running
+Solution1:
+1) Pls backup database
+2) Invite R&D to repair it
+Solution2:
+1) Pls backup database
+2) Try to reinstall operation software with a 
+blank installation environment
+3) Restore the database
+Stopped
+Stopped
+Running
+Running
+Database CASE 
+Check SQL Service and Registry 
+Backup the database
+Uninstall operation software
+Make a blank installation 
+environment
+Reinstall same version operation 
+software
+Restore the database
+
+[Page 5]
+2. CL-2600i&CL-2800i How to check SQL Service and SQL Registry for operation software
+Check Item: SQL Registry
+Path: 
+regedit→Computer\HKEY_LOCAL_MACHINE\SOFTWARE\PostgreSQL\I
+nstallations\postgresql-x64-12
+Normal situation: Name + Type + Data need same as the picture, one 
+by one
+Abnormal situation: Name + Type + Data, if any one is different, it will 
+influence the operation software
+Solution: Same as SQL Service  Abnormal
+Database CASE 
+Check SQL Service and Registry 
+Backup the database
+Uninstall operation software
+Make a blank installation 
+environment
+Reinstall same version operation 
+software
+Restore the database
+
+[Page 6]
+3. CL-2600i&CL-2800i How to backup the database
+Backup method1: ServiceUserTool
+Path: PC conversion → Backup
+Step:
+1)
+Exit the operation software
+2)
+Open the ServiceUserTool
+3)
+Backup the database, it should all backup succeeded; if it can not 
+backup succeeded, pls copy the database file directly !!!
+Notice: AbsData is BS-MODEL Reaction curve data, CLIA model no need to 
+backup
+Backup method2: Copy the database file directly
+Database directory : Refer the form
+Step:
+1)
+Exit the operation software
+2)
+Show the hidden folder
+3)
+Copy the database file one by one
+What time need to use Manual method:
+1) PC broken, only can read the HD; 2) Can not use ServiceUserTool backup succeeded  
+Database CASE 
+Check SQL Service and Registry 
+Backup the database
+Uninstall operation software
+Make a blank installation 
+environment
+Reinstall same version operation 
+software
+Restore the database
+Database directory 
+Database Information
+C:\pgdata
+Primary data（sample data，QC setting and data，CAL 
+setting）//Software will write primary data in real time
+D:\pgsql
+Slave data（sample data，QC setting and data，CAL 
+setting）//Primary data will be backed-up to Slave data 
+in real time
+D:\DMClientData
+User screen setting, PrintTemp
+D:\DMServerData
+Item setting, LIS setting, System setting
+D:\DMServer\dat\Item
+Item setting(Imported chemistry parameters and 
+Already set Reference Range)
+D:\Mindray\CL2600i\WorkStation\SAD_1_
+WorkDirectory\SAD_DATA.db
+Separate model-M1, Reagent data and CAL data
+D:\Mindray\M680\WorkStation\SAD_1_W
+orkDirectory\SAD_DATA.db
+M680/M980-M1, Reagent data and CAL data
+D:\Mindray\M680\WorkStation\SAD_2_W
+orkDirectory\SAD_DATA.db
+M680/M980-M2, Reagent data and CAL data
+
+[Page 7]
+4. CL-2600i&CL-2800i How to uninstall operation software
+Uninstall method1: uninstall in Control Panel
+Uninstall method2: remove with same version operation software “Setup.exe”
+uninstall
+Database CASE 
+Check SQL Service and Registry 
+Backup the database
+Uninstall operation software
+Make a blank installation 
+environment
+Reinstall same version operation 
+software
+Restore the database
+
+[Page 8]
+5. CL-2600i&CL-2800i How to make a blank installation environment for reinstalling operation software
+Solution1: Special Tool  “run the Delete Demo Software Database tool with admin.bat”
+Step:
+1)
+Exit the operation software
+2)
+Backup the database //this step very important!!!
+3)
+Uninstall the operation software
+4)
+Run the special tool with Administrator two times
+5)
+After running the special tool, you can see it will auto delete (pls check them):
+◆C:\pgdata
+◆D:\pgsql
+◆SQL Service in Task manager
+◆SQL Registry in Regedit
+6)
+Please backup D disk another files those stored by Personal
+7)
+Please format the D disk to delete operation software remaining file
+8)
+Please restart the PC
+Notice: 
+1)
+The special tool will auto delete database, so please backup the database first!!!
+2)
+The special tool will auto delete database, so it will not upload to TIS. If you want to get 
+it, please contact with GTS-Dong
+After running the special tool
+Before running the special tool
+SQL related file have been auto deleted 
+Database CASE 
+Check SQL Service and Registry 
+Backup the database
+Uninstall operation software
+Make a blank installation 
+environment
+Reinstall same version operation 
+software
+Restore the database
+
+[Page 9]
+5. CL-2600i&CL-2800i How to make a blank installation environment for reinstalling operation software
+Solution2: Reinstall the windows OS
+Step:
+1)
+Exit the operation software
+2)
+Backup the database //this step very important!!!
+3)
+Uninstall the operation software
+4)
+Please backup C, D disk another files those stored by Personal
+5)
+Please format C disk and reinstall the windows OS in C Disk
+6)
+Please format D disk to delete operation software remaining file
+7)
+Please restart the PC
+8)
+After these steps, you can see SQL related file have been deleted (pls check 
+them):
+◆C:\pgdata
+◆D:\pgsql
+◆SQL Service in Task manager
+◆SQL Registry in Regedit
+Notice: 
+1) If only formatting D disk and reinstall the operation software,  it will 
+make some database case;
+2) So, please do not format D disk directly
+After reinstalling the windows OS
+Before reinstalling the windows OS
+SQL related file have been deleted 
+Database CASE 
+Check SQL Service and Registry 
+Backup the database
+Uninstall operation software
+Make a blank installation 
+environment
+Reinstall same version operation 
+software
+Restore the database
+
+[Page 10]
+6. CL-2600i&CL-2800i reinstall the same version operation software in the blank installation environment 
+It need to reinstall the same version operation software
+But, it no need upgrade control software in the same version
+Notice: please do not open the operation software before restoring the database!!!
+Database CASE 
+Check SQL Service and Registry 
+Backup the database
+Uninstall operation software
+Make a blank installation 
+environment
+Reinstall same version operation 
+software
+Restore the database
+
+[Page 11]
+7. CL-2600i&CL-2800i How to restore the database
+Restore method1: ServiceUserTool
+Path: PC conversion → Restore
+Step:
+1)
+After reinstalling the same version operation software, please do not open 
+the operation software
+2)
+Open the ServiceUserTool
+3)
+Restore the database, it should all backup succeeded
+4)
+Restart the PC and open the operation software
+Notice: It need to use the same version operation software
+Restore method2: Replace the database file directly
+Database directory : Refer the form
+Step:
+1)
+After reinstalling the same version operation software, please do not open the operation 
+software
+2)
+Show the hidden folder
+3) Stop the SQL Service in Task manager
+◆PostgreSQLPrimary ---Running →Stopped
+◆PostgreSQLSlave --- Running →Stopped
+4) Replace the database file one by one
+5) Restart the PC and open the operation software
+Notice: If other database files are broken, it can only replace the “SAD_DATA.db” and 
+“D:\DMServer\dat\Item” to restore the Reagent data, CAL data and imported parameters
+Database CASE 
+Check SQL Service and Registry 
+Backup the database
+Uninstall operation software
+Make a blank installation 
+environment
+Reinstall same version operation 
+software
+Restore the database
+Database directory 
+Database Information
+C:\pgdata
+Primary data（sample data，QC setting and data，CAL 
+setting）//Software will write primary data in real time
+D:\pgsql
+Slave data（sample data，QC setting and data，CAL 
+setting）//Primary data will be backed-up to Slave data 
+in real time
+D:\DMClientData
+User screen setting, PrintTemp
+D:\DMServerData
+Item setting, LIS setting, System setting
+D:\DMServer\dat\Item
+Item setting(Imported chemistry parameters and 
+Already set Reference Range)
+D:\Mindray\CL2600i\WorkStation\SAD_1_
+WorkDirectory\SAD_DATA.db
+Separate model-M1, Reagent data and CAL data
+D:\Mindray\M680\WorkStation\SAD_1_W
+orkDirectory\SAD_DATA.db
+M680/M980-M1, Reagent data and CAL data
+D:\Mindray\M680\WorkStation\SAD_2_W
+orkDirectory\SAD_DATA.db
+M680/M980-M2, Reagent data and CAL data
+
+[Page 12]
+CL-2600i&CL-2800i Software Work Tips
+1. CL-2600i&CL-2800i How to kill operation software process
+2. CL-2600i&CL-2800i PC HD bad sectors will broken database file and make
+software abnormal
+3. CL-2600i&CL-2800i How to install operation software in daily time for Separate
+Model
+4. CL-2600i&CL-2800i How to install operation software in daily time for M680/M980
+5. CL-2600i&CL-2800i How to migrate CL-2600i database to M680/M980
+6. CL-2600i&CL-2800i What situation need to config IP
+7. CL-2600i&CL-2800i How to check operation software version in software file
+
+[Page 13]
+1. CL-2600i&CL-2800i How to kill operation software process
+If operation software is exited abnormally, you can close the operation process through “BS2800KillAllTask.bat”, Otherwise, it 
+may influence ServiceUserTool running
+
+[Page 14]
+2. CL-2600i&CL-2800i PC HD bad sectors will broken database file and make software abnormal
+Please use a good quality computer
+
+[Page 15]
+3. CL-2600i&CL-2800i How to install operation software in daily time for Separate Model  
+Power on the machine
+Install the latest operation software
+Upgrade the control software with 
+DMN
+Prompt upgrade 
+not completed
+Exit the DMN
+Restart the machine
+Reopen the DMN
+Upgrade the control software again
+Prompt upgrade 
+finished
+Check the upgrade details
+Exit the DMN
+Restart the machine
+Restart the PC
+Open the operation software
+Not completed
+completed
+Yes
+Power on the machine
+Install the latest operation software
+Upgrade the control software with 
+DMN
+Prompt upgrade 
+not completed
+Exit the DMN
+Restart the machine
+Reopen the DMN
+Upgrade the control software again
+Prompt upgrade 
+finished
+Check the upgrade details
+Exit the DMN
+Restart the machine
+Restart the PC
+Open the operation software
+Not completed
+completed
+Yes
+Backup the system parameters
+Exit the operation software
+Backup the database
+Uninstall the operation software
+Meet database 
+case
+Backup the system parameters
+Exit the operation software
+Backup the database
+Please refer procedure “How to 
+Solved Database Case”
+Notice: it can not format/replace D 
+disk directly, otherwise, it will make 
+database case!!!
+Reinstall the same version operation 
+software directly
+No need upgrade the control 
+software
+Exit the DMN
+Restart the machine
+Restart the PC
+Open the operation software
+No database case
+Meet 
+database case
+New installation
+Upgrade software
+Reinstall the same version software
+
+[Page 16]
+4. CL-2600i&CL-2800i Other work tips4: How to install operation software in daily time for M680/M980
+Power on the machine
+Install the latest operation software
+Upgrade the control software with 
+DMN
+Prompt upgrade 
+not completed
+Exit the DMN
+Restart the machine
+Reopen the DMN
+Upgrade the control software again
+Prompt upgrade 
+finished
+Check the upgrade details
+Exit the DMN
+Restart the machine
+Restart the PC
+Open the operation software
+Not completed
+completed
+Yes
+Config IP for CLIA model with manual 
+method and keep BS model power off
+Config IP for BS model with manual method 
+and keep CLIA power off
+M680/M980 New installation
+Power on the machine
+Install the latest operation software
+Upgrade the control software with 
+DMN
+Prompt upgrade 
+not completed
+Exit the DMN
+Restart the machine
+Reopen the DMN
+Upgrade the control software again
+Prompt upgrade 
+finished
+Check the upgrade details
+Exit the DMN
+Restart the machine
+Restart the PC
+Open the operation software
+Not completed
+Yes
+Backup the system parameters
+Exit the operation software
+Backup the database
+M680/M980 Upgrade software
+Uninstall the operation software
+Meet database 
+case
+Backup the system parameters
+Exit the operation software
+Backup the database
+Please refer procedure “How to 
+Solved Database Case”
+Notice: it can not format/replace D 
+disk directly, otherwise, it will make 
+database case!!!
+Reinstall the same version operation 
+software directly
+No need upgrade the control 
+software
+Exit the DMN
+Restart the machine
+Restart the PC
+Open the operation software
+No database case
+Meet 
+database case
+M680/M980 Reinstall the same version software
+completed
+
+[Page 17]
+5. CL-2600i&CL-2800i How to migrate  CL-2600i database to M680/M980
+Install the same version operation 
+software and select M980/M680
+Upgrade the control software with 
+DMN
+Prompt upgrade 
+not completed
+Exit the DMN
+Restart the machine
+Reopen the DMN
+Upgrade the control software again
+Prompt upgrade 
+finished
+Check the upgrade details
+Exit the DMN
+Please do not open the operation 
+software before migrating database 
+Not completed
+completed
+Yes
+Config IP for CLIA model with manual 
+method and keep BS model power off
+Config IP for BS model with manual method 
+and keep CLIA power off
+Backup the system parameters
+Exit the operation software
+Backup the database in ServiceUserTool→Product 
+Configuration menu // it should all backup succeeded
+Uninstall the operation software
+Make a blank installation environment for CL-2600i PC 
+--Please refer procedure “How to Solved Database Case”
+Notice: it can not format/replace D disk directly, otherwise, 
+it will make database case!!!
+Migrate CL-2600i database to M980
+in ServiceUserTool→Product Configuration menu
+// it should all migrate succeeded
+Restart the machine
+Restart the PC
+Open the operation software
+
+[Page 18]
+6. CL-2600i&CL-2800i What situation need to config IP
+Situation
+Config IP
+M680/M980 new installation
+Yes
+M680/M980 upgrade the latest operation software
+No need
+Separate Model new installation
+No need
+Separate Model upgrade the latest operation software
+No need
+Replace the main control board
+Yes
+
+[Page 19]
+7. CL-2600i&CL-2800i How to check operation software version in software file 
+Path: 
+D:\Mindray\M980\WorkStation\STD3
+“VersionManage.xml”
+
+[Page 20]
+Update Description
+Version
+Author 
+Date
+Update Description
+1.0
+Dong Zedong
+November 06, 2025 
+New add
+
+[Page 21]
+Approval Description
+Version
+Approver 
+Date
+Approval Description
+1.0
+Peng Tao, Wu Le, 
+Zhang Ao, Guo Lichao
+November 12, 
+2025 
+N/A
+
+## How to adjust dispersion aspiration volume (2026-03-16)
+
+[Page 1]
+How to adjust Dispersion Aspiration Volume for CL-2600i 
+ 
+1. Dispersion Aspiration Volume Range 
+Machine 
+Range 
+Normal machine 
+140±5μL/s 
+Only happened HBsAg(CE) DUP issue machine 
+120~130μL/s 
+2. Backup System Parameter 
+ 
+3. Chang the Parameter of Dispersion Aspiration Volume 
+Path:【EngineerSoftware】→【ParameterConfiguration】→【Dispersion Unit】→【Pump Aspirate 
+Deceleration Step】 
+Pump Aspirate Deceleration Step 
+Dispersion Aspiration Volume 
+16(default parameter) 
+140±5μL/s 
+10 
+120~130μL/s 
+7 
+110~120μL/s 
+Notice: The Pump Aspirate Deceleration Step parameter value increases by 1, and the Dispersion 
+Aspiration Volume will increases 3.3μL/s
+
+[Page 2]
+4. Run the auto procedure to check Dispersion Aspiration Volume 
+Path: 【EngineerSoftware】→【Diagnostics】→【Diagnosis】→【Dispersion Diagnosis】→【Dispersion 
+Aspirating Flow Diagnosis】 
+Notice:  
+1) Auto Checking Procedure will not very accurate, just for reference 
+2) Dispersion Aspirating Probe A1-A2-A3-A4 volume should very close, if different more than 10μL/s, it 
+need to check peristaltic pump tubes installation status and dispersion unit positions alignment 
+3) After adjusting Dispersion Aspiration Volume, pls run Calibration and QC to further confirm

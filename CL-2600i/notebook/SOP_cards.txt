@@ -1,0 +1,1876 @@
+# CL-2600i SOP, operation card, maintenance card, reagent preprocessor SOP
+
+
+## Standard Operating Procedure (SOP) V1.0
+
+[Page 1]
+CL
+-2600i & CL
+- 2800i
+Chemiluminescence Immunoassay AnalyzerStandard Operating Procedure
+
+[Page 2]
+
+
+[Page 3]
+Introduction
+Use this 
+standard operating procedure 
+in combination with the Operator's Manual, Operation Card 
+and Maintenance Card. 
+Operator
+This instrume
+nt is intended for use and operation only by professionals, doctors or laboratory 
+personnel trained by Mindray or Mindray's agents. 
+Audience
+This SOP is intended for the following clinical laboratory professionals:
+ Personnel Performing Daily Operations
+ 
+Sy stem maintenance and troubleshooting personnel
+ System operator
+Safety InformationPlease operate in strict accordance with the safety 
+information
+in the Operator's Manual.
+
+[Page 4]
+ContentsIntroduction
+································
+································
+································
+································
+·· 1 
+Contents
+································
+································
+································
+································
+········
+2 
+1. Daily Operation Procedure
+································
+································
+································
+······
+4 
+2. Checking Before Powering On
+································
+································
+································
+· 5 
+3. Powering On and Off
+································
+································
+································
+················
+6 
+Startup
+................................
+................................
+................................
+................................
+................................
+..............................
+6 
+Auto startup
+................................
+................................
+................................
+................................
+................................
+....................
+6 
+Shutdown
+................................
+................................
+................................
+................................
+................................
+........................
+6 
+4. Checking System Status
+································
+································
+································
+···········
+7 
+5. Loading Reagent and Consumables
+································
+································
+·······················
+8 
+Load reagent manually
+................................
+................................
+................................
+................................
+...............................
+8 
+Auto load reagent
+................................
+................................
+................................
+................................
+................................
+.........
+8 
+Load probe cleanser, deionized water, wash buffer, 
+substrate and cuvettes
+................................
+.........................
+9 
+Load sample diluent
+................................
+................................
+................................
+................................
+................................
+.. 10
+ 
+6. Calibration
+································
+································
+································
+······························
+10
+ 
+Calibration Setup
+................................
+................................
+................................
+................................
+................................
+........
+10
+ 
+Calibration test
+................................
+................................
+................................
+................................
+................................
+.............
+11
+ 
+Recalling Calibration Results
+................................
+................................
+................................
+................................
+..................
+12
+ 
+7. QC
+································
+································
+································
+································
+············
+13
+ 
+Order Control Tests
+................................
+................................
+................................
+................................
+................................
+.....
+13
+ 
+Prepare Controls
+................................
+................................
+................................
+................................
+................................
+..........
+13
+ 
+Start QC test
+................................
+................................
+................................
+................................
+................................
+..................
+13
+ 
+View QC Results
+................................
+................................
+................................
+................................
+................................
+...........
+13
+ 
+QC rerun
+................................
+................................
+................................
+................................
+................................
+.........................
+14
+ 
+8. Routine Sample Measurement
+································
+································
+······························
+15
+ 
+Manually order samples
+................................
+................................
+................................
+................................
+...........................
+15
+ 
+Order Samples with LIS and Bar Code
+................................
+................................
+................................
+................................
+. 15
+ 
+9. STAT Sample Measurement
+································
+································
+································
+··· 15
+ 
+Order common STAT samples
+................................
+................................
+................................
+................................
+................
+15
+ 
+Order Extra Urgent Samples
+................................
+................................
+................................
+................................
+...................
+15
+ 
+Start Sample Analysis
+................................
+................................
+................................
+................................
+................................
+16
+ 
+10. Adding Samples
+································
+································
+································
+···················
+16
+ 
+Add samples in Running Status
+................................
+................................
+................................
+................................
+.............
+16
+ 
+11. Rerun
+································
+································
+································
+································
+·····
+17
+ 
+Manual rerun
+................................
+................................
+................................
+................................
+................................
+................
+17
+ 
+Auto Rerun
+................................
+................................
+................................
+................................
+................................
+....................
+17
+
+[Page 5]
+12. Viewing and Handling Results
+································
+································
+····························
+17
+ 
+View Results
+................................
+................................
+................................
+................................
+................................
+..................
+17
+ 
+Search Result
+................................
+................................
+................................
+................................
+................................
+................
+17
+ 
+Review Result
+................................
+................................
+................................
+................................
+................................
+...............
+17
+ 
+Send Results to LIS
+................................
+................................
+................................
+................................
+................................
+......
+17
+ 
+Print Result
+................................
+................................
+................................
+................................
+................................
+....................
+18
+ 
+E xport Result
+................................
+................................
+................................
+................................
+................................
+.................
+18
+ 
+13. Maintenance
+································
+································
+································
+·························
+19
+ 
+Daily maintenance
+................................
+................................
+................................
+................................
+................................
+......
+19
+ 
+When Appropriate Maintenance
+................................
+................................
+................................
+................................
+..........
+19
+
+[Page 6]
+1. Daily 
+O peration 
+P rocedure
+Manual startup
+Auto startup
+Check before Startup
+Checking System 
+Status
+Loading Consumables
+Load reagent
+s
+Load wash 
+buffer
+, probe 
+cleanser
+, DI water,
+sample 
+diluent, substrate and cuvette
+s
+Ca libration test process
+Order 
+Calibration
+Prepare
+Calibrators
+Run calibration
+View calibration results
+Recalibrate
+QC test
+Order QC testPrepa
+re Controls
+Run
+QC
+test
+View
+QC Results
+Routine Sample Test 
+Process
+Manual
+order
+samples
+O rder sample test via
+LIS
+Start Sample Analysis
+STAT Sample Test 
+Process
+Order
+STAT samples
+Quickly
+order
+STAT 
+SamplesStart Sample Analysis
+Adding samples
+Add samples 
+in running 
+statusAdd samples in other statuses
+Rerun Procedure
+Manual rerunAuto Rerun
+View and proce
+ss results
+View ResultsSearch ResultReview ResultView Reaction DataView Result TrendSend
+Results to LIS
+Print Result
+Maintenance
+Daily maintenanceand regular
+maintenance
+Shutdown
+Check power, communication cable and power cable connection, printing paper, waste tank, probe, SDM, reagent carousel cover, wash buffer
+, probe cleanser
+, DI water, 
+substrate, cuvettes, solid waste tank.
+
+[Page 7]
+2. Check
+ing
+B efore 
+P ow ering 
+O n
+Perform the following checks to ensure successful startup:
+Check Item
+Inspection Method
+Fluidics
+Check that the fluidic tubes are not bent or folded or leaking. 
+Power supply
+Check if the power supply is available and can provide correct voltage
+. 
+Check the communication cables and power cords of the analyzing unit, operation unit and output unit, and make sure they are connected tightly and not loose. 
+Print
+ing
+paper
+Check if there is enough printing paper in the printer. If not, add printing paper. 
+Waste connection
+Use the waste tank 
+equipped
+for the instrument to collect the 
+waste or drain the waste through the sewer
+(in accordance with 
+local regulations). Check the waste tube connection to make sure that it is not bent and the sewer height meets the requirement. 
+Probe
+Check the probe for dirt and bend. 
+ If it is polluted, clean it. 
+ If it i s bent, replace it. 
+Wash 
+buffer
+, probe
+cleanser, 
+DI 
+wa
+t er, substrate, cuvettes, solid 
+waste container
+Check if the cuvettes, wash 
+buffer
+, substrate 
+, DI water 
+and 
+probe
+cleanser
+are sufficient. If not, fill more. 
+Check the capa
+city of the solid waste container and empty the 
+cuvettes.
+
+[Page 8]
+3. Powering 
+O n and 
+O ff
+Startup
+ Powering On the Analyzer
+1 Open power switch (marked with ANL#). Turn on the computer. 
+2 Turn on the printer. 
+3 Turn on the display of the operat
+ion unit. 
+ Start the operating software
+1 When the operation unit (computer) is turned on, the operating software will run automatically. 
+2 Enter the username and password in the login window and click 
+OK
+. 
+Auto startup
+ Auto Startu
+p Setup
+1
+Select 
+Setup
+> System
+. 
+2
+Choose 
+Auto Startup
+. 
+3 Set up the auto startup time. The system can be started at any time within a week (from Monday to Sunday). 
+4
+Click 
+OK
+. 
+Note
+After setting up the auto startup time, do not
+power off the operation unit and analyzing unit. 
+ Start the operating software
+1 When the startup time is reached, the system automatically starts and the operating software automatically starts running. 
+2 Enter the username and password in the login win
+dow and click 
+OK
+. 
+Shutdown
+1 Make sure that the system status is Standby. 
+2
+Select 
+E xit
+> Shutdown 
+> OK . The Windows operating system is shut down automatically. 
+3 Switch off the power in the following order:
+ Printer power
+ Monitor of operation unit
+, computer of operation unit
+ Analyzing unit power
+
+[Page 9]
+4. Check
+ing
+S ystem 
+S tatus
+1
+Check the 
+s ystem
+status, printer and LIS Status to make sure they are in 
+normal status
+. 
+2 Check whethe
+r the warning and prompt button
+on the right of the main screen display
+s
+red number. If yes, select this button to view the error information quickly or select 
+=> Error Log 
+to view the alarm. Select 
+Details to view cause analysis and solutions, and take 
+corresponding measures
+accordingly
+. 
+3 Check whether the button 
+is yellow
+or red. If yes, select
+=>
+R List
+and check the reagent status and c
+alibration 
+status and take corresponding actions. 
+4 Check whether the button
+is displayed in yellow. If yes, select 
+=> Maintenance
+, view the maintenance frequency tab and procedure in y
+ellow, and perform 
+relevant maintenance.
+
+[Page 10]
+5. Loading R
+eagent and 
+C onsumables
+Load reagent manually
+1 . Select 
+= > 
+=> Reagent
+. 
+2. Select the position to load reagent. Click 
+Rgt
+Load
+. 
+During the test, click 
+R eagent
+Stop
+to pause samp
+ling automatica
+lly on the 
+R eagent
+> R List 
+screen, 
+and the count
+-down timer for reagent loading appears in the 
+System Status
+area. When the 
+countdown is 0, a dialog box pops up. Click 
+OK , and then click 
+Load . Open the reagent carousel cover. 
+3. Please mix the 
+components
+in reagent kit by inverting several times according to the reagent 
+instructions
+for use . Remove the film covered on the reagent 
+pack and check whether the puncture 
+membrane is damaged. Place reagent on the reagent carousel and cover the carousel. 
+4. Ente r the reagent bar code or scan the bar code with hand
+-held bar code reader. 
+5. Click 
+Load
+. 
+6. Repeat step 2 to 5 to a
+ssign position and information for other reagent. 
+7. Click 
+on the 
+R List and print the reagent load list. 
+8. Load reagents to position
+according to the reagent load list. 
+Auto load reagent
+1 .Check System Status, and open the reagent carousel cover.
+
+[Page 11]
+2 . Follow the reagent instructions 
+for use 
+to mix the 
+components
+in reagent kit. Remove the 
+film 
+covered on the reagent pack
+and check whe
+ther the puncture membrane is damaged. Place the 
+bar
+-coded reagent in an idle position of the reagent carousel. 
+3.When the reagent carousel cover is closed, the system scans automatically all the reagent 
+positions
+and displays the 
+latest
+reagent informat
+ion on the 
+R List
+screen. 
+Load probe cleanser, deionized water, wash 
+buffer , substrate and cuvettes
+ Loading 
+P robe Cleanser and Deionized Water
+Check the 
+probe 
+cleanser 
+and DI
+water every day to make sure it is sufficient. 
+Choose
+= > R List 
+= > Consumable
+s . S elect 
+Deter.C
+or 
+D
+I Water
+, click 
+Load Consum
+, 
+and then place the probe cleanser or deionized water in the corresponding position on the analyzer panel. 
+ Loading Wash 
+Buffer
+1 .Peel off the top of the carton and discard it. Pull out the carton mouth and
+unscrew the cap.  
+2. Remove the cap of the exhausted wash buffer tank and install the connector and guide tube into 
+the new tank. 
+3 .Lift the bottle mouth with one hand 
+while
+tighten
+ing the cap with the other hand. Exercise caution 
+to prevent the liquid
+from spilling out. 
+4. Use clean tissue to wipe the spilt wash 
+buffer
+. 
+ Load substrateTwo bottles of substrate can be loaded at the same time. When one is used up (the corresponding indicator is flashing), the system will automatically switch to the othe
+r bottle. 
+1. Use a 
+hand
+- held
+bar
+code 
+reader
+to scan
+the 
+bar
+code
+on the 
+substrate
+bottle.
+2 . Remove
+the protective
+aluminum
+film
+from the 
+bottom
+of the 
+substrate
+bottle.
+3 . Loosen
+the 
+cap
+and
+spike
+the substrate
+bottle
+into the 
+loading
+position.
+4. Pr ess the corresponding 
+indicator
+button
+and
+the indicator
+is off.
+5. Substrate load is complete.
+ Loading CuvettesCuvettes are used to hold sample and reagent. The cuvettes are poured into a hopperand it carries them to a buffer disk and then the gripper 
+grips them to the sampling
+positions. 1200 cuvettes can be loaded every time. When the cuvettes are insufficienton the Consumables screen or the indicator light on the front panel is flickering orbefore the test, load the cuvettes.
+
+[Page 12]
+1. Check whether the 
+carton is damaged or broken.
+2 .Open the carton and take out one bag of cuvettes and then seal the big plastic
+bag.
+3. Check if the plastic bag of the cuvette is damaged. 
+4. Check if there are foreign matters in it. Open the bag of the cuvettes and do not
+drop them
+. 
+5. Open the hopper cover on the shielding cover of the analyzer. 6. Pour the cuvettes into the hopper. 
+7. Close the cover of the hopper
+. 
+The consumables
+screen automatically updates the number of cuvettes left. 
+Load sample diluent
+1. Selec
+t 
+= > 
+=> Reagent
+. 
+2. Select the position to load reagent. Click 
+Rgt
+Load
+. 
+During the test, click 
+Reagent
+Stop to pause sample dispensing automatically on the 
+Reagent 
+> R 
+List screen, and the count
+-down timer for reagent loading appears in the 
+System St
+atus
+area. When 
+the countdown is 0, a dialog box pops up. Click 
+OK , and then click 
+Load . Open the reagent carousel 
+cover. 
+3. Place the 
+sample diluent on the reagent carousel and restore the carousel cover. 
+4. Enter the reagent bar code or scan the bar co
+de with hand
+-held bar code reader. 
+5. Click 
+Load
+. 
+To load sample diluent
+automatically
+, load it to any idle position on reagent
+carousel
+. Close the 
+carousel cover and the system scans the bar code on the sample diluent automatically. 
+6. Calibration 
+Cal ibration Setup
+ Enter master curve information
+1. Select 
+=> Overview
+o r R List
+.
+2. Click 
+Master Curve 
+Scan
+. 
+3. Scan bar code of the master curve with hand
+-held bar code reader. Master curve information 
+analyzed from the bar code will automatically be di
+splayed on the screen and cannot be modified.
+
+[Page 13]
+ New Calibrator
+1. Select 
+= > 
+Cal 
+Setup
+. 
+2. Click 
+Add
+Calibrator
+, and use the hand
+-held bar code reader to scan the bar code on the calibrator. 
+Calibrator information analyzed from the bar code will automati
+cally be shown on the screen and 
+cannot be modified. 
+ Assign Calibrator Position
+1. Select 
+= > Cal Setup
+. 
+2. Select rack number and position of the calibrator.  
+C alibration
+test
+ General calibration testPerform calibration when one of the following 
+conditions occurs:
+ QC alarms are given while the reagent, calibrator and control sample are within theexpiration date.
+ Reagent lot or bottle is changed.
+ The calibration factors of a test are expired.
+ Calibration rules and calibrators are changed.
+ Syringe,
+probe and so on are replaced.
+
+[Page 14]
+1. Select
+= > Overview
+or 
+s elect 
+= > 
+=> Reagent
+. 
+2. Select the 
+test that needs calibration
+. 
+3. Click 
+Order Cal
+and check Calibration information. 
+4. Select 
+calibration 
+by lot or by bottle
+. 
+5. Load the calibrators 
+to a rack according to the calibrator
+load list and place the rack into the 
+lane
+. 
+When loading racks, make sure the calibrators are loaded to the assigned positions. 
+6. Click 
+Start
+. 
+ Calibration 
+for expired 
+tests
+1. Select 
+= > Overview
+or 
+s elect 
+= > 
+=> Reagent
+.  
+2. Check the calibration status of reagent and find the expired 
+tests
+. 
+3. Select an expired 
+test
+. 
+4. Click 
+Order
+Cal
+, and select 
+calibration 
+by lot or by bottle and then click 
+OK
+. 
+5 . Load the calibrators to a rack according to the calibrat
+or Load List
+and place the rack into the lane. 
+When loading racks, make sure the calibrators are loaded to the assigned positions. 
+Recalling Calibration Results
+Choose 
+= > 
+Ca
+l Result , and view the calibration results of the current day or a period of 
+time. Select the following buttons as needed:
+ 
+Cal
+D ata : To view the calibration data of the 
+test
+.
+
+[Page 15]
+ 
+: To export to 
+archive calibration results. 
+7. QC
+Order
+Control 
+Tests
+1
+Choose 
+= > 
+. 
+2 Choose controls, sample 
+cup and tests
+to run. 
+3
+Click 
+S ubmit
+. 
+Pr epar
+e Controls
+1
+Choose 
+= > 
+= > Load List
+. 
+2 Load controls to assigned positions according to the QC 
+load 
+list. 
+Start QC
+test
+Place the rack holding the controls into the lane to start QC test.
+View
+QC Results
+ Recall QC ResultsWhen the QC test is fi
+nished, you are allowed to recall the QC results, L
+-J chart, Twin
+-Plot chart, QC 
+data, and QC summary on the following screens: 
+current
+Results
+, History
+Results
+, Levey
+-Jennings
+, 
+Twin
+- Plot
+, QC Results
+, and 
+QC Summary
+. 
+ View Reaction DataSearch for desired 
+QC results on the 
+Current
+or History screen, select a control on the Results List 
+window, and then click 
+Details . Select the reaction curve and reaction data tab to view the reaction 
+data of the selected control. Check if the reaction data is normal. 
+ View 
+Levey
+-Jennings plot
+Choose 
+= >
+QC 
+Plot
+= > Levey
+-Jennings
+, and check if the result trend of the 
+test
+is 
+normal within the specified period. 
+ View the Twin
+- Plot
+Choose 
+= > QC Plot
+= > Twin
+- Plot
+, and confirm whether systematic error and rand
+om 
+error occur. 
+ Recall
+QC Results
+Choose 
+= > Results , and confirm if the data is normal.
+
+[Page 16]
+QC rerun
+Perform QC rerun when any of the following conditions occurs:
+ Errors occur during measurement, for example, controls are insufficient. 
+ QC test cannot be 
+finished due to instrument failure. 
+ QC result error. 
+ QC rerun
+1
+Choose 
+= > QC Plot
+= > Levey
+-Jennings
+.
+2 Choose controls and tests
+to rerun. 
+3
+Select 
+R erun
+.
+4 Load controls into assigned positions of racks and put 
+the racks into 
+lane
+.
+
+[Page 17]
+8. Routine 
+S ample 
+Measurement
+Manually 
+order
+samples
+ O rder single sample
+1
+Select 
+= > 
+S Orders
+.
+2 Enter sample ID, rack number and position, sample type, sample cup, etc. 
+3
+Choose tests
+and panels. 
+4 To set up the Patient Demographics, click 
+Demographics
+. 
+5
+To define test options, select 
+Options
+.
+6
+Click 
+submit
+. 
+7 Load samples to assigned positions of racks and place racks into lane. 
+ Batch
+order
+1
+Select 
+= > 
+S Orders
+.
+2 Enter the start sample ID and position number and other sample information, and then sel
+ect 
+tests
+and panels. 
+3
+Select
+Batch
+. 
+4 Enter the end sample ID or the total number of 
+ordered
+samples, and click 
+Submit
+. 
+5 Load samples 
+from the 
+set start position. 
+Order Samples with LIS and Bar Code
+Place the bar
+-coded samples in idle positions of t
+he sample rack and 
+put the rack into the lane
+. The 
+system will automatically scan the bar code and download relevant 
+order information from the LIS 
+host. When 
+order information corresponding to the bar code is downloaded, the system will start the 
+analysis
+. 
+9. STAT 
+S ample 
+Measurement
+Order common STAT samples
+The 
+ordering of common STAT samples is similar to that of routine samples. 
+Order
+STAT 
+samples 
+manually 
+or via LIS
+. Select the 
+STAT check box when entering sample information. 
+Order Extra Urgent
+Sampl
+es
+1
+Select 
+= > Current
+or History
+or Status
+. 
+2 Select a sample or sample rack. 
+3
+Select 
+Extra Urgent
+and a prompt box pops up.
+
+[Page 18]
+4
+Click 
+OK
+. 
+Note
+Before loading samples, make sure there are no air bubbles in the sample tubes to avoid inaccurate resul
+ts. 
+Start Sample Analysis
+Place the samples on the sample rack 
+in to the STAT
+lane; sample analysis is started automatically.
+10. Add
+ing
+S amples
+Add samples 
+in Running StatusSamples can be added at any time in rack ID mode and placed on specified racks an
+d positions. 
+To add samples in bar code mode, ensure that the sample bar code scanning and LIS bidirectional communication functions have been enabled and the bar code on the sample tubes has been applied correctly. 
+1
+Order new samples according to 
+“ Manually 
+order
+samples
+”.
+2 Check if the sample 
+order information is correct. 
+3 Load the added samples to the new rack and then put the rack into the lane.
+
+[Page 19]
+11. 
+Rerun
+Manual rerun
+ Rerun by sample on the
+result screen
+1
+Choose 
+Current
+or History
+, and 
+select 
+View Samples
+. 
+2 Search for desired 
+sample 
+results. 
+3
+Click 
+Rerun,
+set up sample and 
+test information, and click 
+OK
+. 
+4 Place the rack into the lane
+.
+ Batch rerun by 
+test on the result screen
+1
+Choose
+Current
+or History
+, and
+select 
+View Tests
+. 
+2 Search for desired results to rerun, and then select 
+test
+. 
+3
+Click 
+Rerun,
+set up test information of the 
+test and sample, and click 
+OK
+. 
+4 Place the rack into the lane
+.
+Auto Rerun
+When the sample test is fini
+shed, the system will rerun the 
+test if the result meets the auto rerun 
+conditions. 
+Set up the critical range, reference range and user
+-defined range, as well as the rerun rules. The 
+system will rerun the sample automatically when
+auto rerun conditions ar
+e satisfied
+. 
+12. Viewing and Handling Results
+View Results
+Choose
+=> Current
+or History
+, and view all sample results. 
+Search Result
+Choose 
+=> Current
+or History
+, and set search conditions to search for desired results. 
+Review Result
+Choose 
+=>
+Curr
+ent
+or History
+, select a sample in the left list, and 
+then 
+check if the 
+results are normal. 
+Send Results to LIS
+Choose 
+=> Current
+or History
+, choose desired samples, and click 
+to set the 
+transmission range. The results within the range are sent to the 
+LIS host.
+
+[Page 20]
+Print Result
+Choose 
+=> Current
+or History
+, choose desired samples, and click 
+. 
+Set 
+Print 
+Report Type and 
+Print Range to print out the specified results. 
+E xport
+Result
+Choose 
+=> Current
+or History
+, click 
+and set the export range, export f
+ormat 
+and Save Path to export sample results within the specified range.
+
+[Page 21]
+13. MaintenanceDaily maintenance
+ Daily clean
+Daily clean function is used to clean the probe, dispersion aspirate probe and waste
+sipper to keep 
+good performance of them, avoid pr
+obe clogging and reduce influence
+of the probe carryover on the 
+test result. About 0.3 ml of probe cleanser and 1 mL of
+deionized water are consumed by each daily 
+clean.
+On the 
+Setup
+> System
+> Configuration
+screen, set the auto startup time for daily clea
+n. Select 
+Auto 
+Startup Time, and click 
+OK . In standby mode, the daily clean procedure is automatically performed at 
+the set time. 
+Or select 
+System
+> Maintenance 
+> Auto
+> Daily Clean
+, and click 
+Execute
+to start the
+Daily Clean
+maintenance procedure.
+ Effect
+Check
+Effect check is used to avoid crystallization in probe washing tubes, dispersion
+dispensing tubes and 
+substrate dispensing tubes and monitor the liquid contamination
+and the working status of the 
+photometric system
+.
+Select 
+Setup 
+> System
+> Configura
+tion
+.Set the Effect Check Interval. In standby mode, the system 
+automatically performs
+effect check at the set time.
+Or select 
+System
+> Maintenance 
+> Auto
+> Effect Check
+, and click 
+Execute
+to manually start the
+Effect Check
+maintenance procedure.
+When App
+ropriate Maintenance
+ Clean Analyzer PanelsThe analyzer and computer are often accessed and easily get dirty. To keep a good
+operating 
+environment and minimize the biohazards, clean the components that are
+often accessed, such as 
+analyzer panel, carousel c
+over, touchscreen, keyboard, etc.
+1 .Make sure that the system is not running tests, and then open the protective shield.
+2 .Use clean gauze moistened with ethanol to clean the analyzer panels and carousel covers.
+3 .Use special detergent for monitor or ke
+yboard to clean the touchscreen and keyboard
+.
+4 .Restore the protective shield.
+Clean 
+the reagent 
+barcode 
+scanning window
+This maintenance procedure is used on the reagent bar code scanning window in order to avoid influencing bar code scanning. 
+1. O pen t he reagent carousel cover.
+
+[Page 22]
+2. Press the reagent carousel load button to rotate the empty reagent position to the bar code scanning window. If there are no empty reagent positions, unload the reagent to vacate a position and rotate it to the scanning posit
+ion
+. 
+3. Use clean gauze to clean the bar code scanning window inside the reagent compartment. If necessary, you can use gauze soaked with ethanol or deionized water. Make sure that there is no trace or dust left on the glass.
+ Clean probe exterior and was
+h well
+The exterior of the 
+probe and waste needle is easy to be dirty, which may cause carryover between 
+samples or between reagent and result in inaccurate test results. If crystallization occurs in the wash well, the probe may not be clean and the test r
+esult may be affected. 
+1. Rotate the probe arm
+to move the probe to a position convenient for cleaning, and then use gauze 
+soaked with ethanol to gently wipe the probe exterior. Clean the probe tip until it becomes clear without stain. Use gauze moistened with deionized water to clear the ethanol on t
+he probe. Do not 
+pull the probe horizontally to prevent probe damage
+.
+2 .Use gauze soaked with probe cleanser to gently wipe the wash well till it is clean. Use gauze moistened with deionized water to wipe off the probe cleanser on the wash well
+.
+ Remove A
+ir Bubbles in 
+Sample S
+yringe
+1. Select 
+System
+> Maintenance
+> Semi Auto
+. 
+2. Select 
+Remove
+Air Bubbles
+in Sample
+Syringe
+and click 
+Start . The system starts fluidic prime 
+automatically
+.
+3. When fluidic prime is finished, observe if there are air bubbles in
+the syringe
+. 
+4. If air bubbles are not removed completely, select Return to prime the probe again until the bubbles are removed. If air bubbles are removed, select Continue to perform system mechanical reset.
+ Fluidic Prime
+Fluidic Prime is used to prime 
+the probe wash tubes, dispersion tubes and substrate tubes to remove 
+air bubbles and clean the tubes
+. 
+1. Select 
+System
+> Maintenance
+> Semi Auto
+. 
+2. Select
+Fluidic 
+Prime
+, click
+Execute
+and then click 
+OK
+. 
+3. Select the assembly to be primed and set the 
+prime cycles. Click 
+Continue
+. When prime 
+procedur
+es are finished, click 
+Complete
+. 
+ Check Maintenance Cuvette PositionsCheck the positions for loading maintenance cuvettes (6 positions on t
+he right upper corner as shown 
+below). If there is vacancy in the 
+six positions, place the cuvette in the vacant posit
+ion.
+
+[Page 23]
+
+
+[Page 24]
+P/N:
+046
+- 02 8757
+- 00(1.0)
+
+## Operation Card V1.0
+
+[Page 1]
+Daily Procedure
+Manual Start
+- up 
+Auto start
+- up
+Check before Power on 
+Check instrument status 
+Load reagent
+and consumables
+Load reagent, sample diluent, 
+probe 
+cleanser
+, DI water, 
+wash buffer, cuvettes and substrate
+Calibration
+Request Calibration Prepare calibratorRun calib
+ration
+View calibration results
+QC
+Request QC testPrepare controlRun QC testView QC results
+Routine sample test
+Manual 
+order test
+Request test via LIS
+STAT test
+Order
+STAT test
+Run STAT test
+Add sample
+tests
+A dd sample in running status
+Rerun
+Manual rerunAuto rerun
+View and process results
+View resultReview resultPrint resultSend results to LIS
+Maintenance
+Shutdown
+CL
+-2600i&CL
+- 2800i
+Chemilum
+inescence Immunoassay Analyze
+r 
+Operation Card
+Check power, communication cables, waste connection, reagen
+t s, consumables, 
+solid waste 
+container
+,
+and printer
+.
+
+[Page 2]
+Prepare reagents and consumables
+Select 
+- > 
+, select 
+to load reagents. Select 
+and then select 
+to load consumables. Restore the reagent 
+carousel cover after placing the 
+reagent. Scan the barcode in the reagent box to input master 
+calibration curve.Calibration
+ Select 
+- > 
+- >
+to add calibrator 
+manually.
+ Select 
+- >
+, and select 
+the ca librator in the calibrator list; 
+set up 
+th
+e position for it and 
+select 
+.
+ Select 
+- >
+, select the 
+test
+and 
+to request 
+calibration. Place the calibrator on the rack, place the rack into 
+rack lane
+. calibration test
+is
+started automatically
+.
+ Select 
+- >
+to veiw the calibration results
+.
+QC
+ Select 
+- >
+- >
+to add control manually or through 
+ba rcode scanning.
+ Select 
+- >
+, and select 
+the control in the control list
+; set up th
+e
+position for it and 
+select 
+.
+ Select
+- >
+to request QC test. Place the control in the defined 
+position of 
+the rack and put the rack into the rack 
+lane
+. QC test
+is started
+automatically
+.
+ Select 
+- >
+- > 
+, 
+, or 
+to view the QC results or select 
+and select the triangle at 
+the bottom right corner of the 
+test to view QC results
+.
+Routine 
+Sample Test
+In sample rack mode
+: Select 
+- >
+, input 
+order 
+information, and 
+click 
+. Pla ce samples on the sample racks according to the assigned rack number 
+and position number. Put the racks into rack 
+lanes
+.Sample analysis is started automatically.
+In bar code mode: Place samples on the racks and load the racks into rack 
+lanes
+. Sample anal
+ysis is started 
+automatically.STAT 
+S ample
+Test
+Select
+- > 
+input 
+order
+information, select
+, 
+and click
+.Place the STAT sample into a rack and load it to STAT 
+lane.
+Sample 
+analysis is started automatically.Results recall
+Select
+- > 
+or
+, to view the 
+test results. 
+Rerun samples
+Select
+- > 
+or
+, choose desired samples and 
+results, and then select 
+; or rerun the sample on the 
+screen.
+Auto Rerun samples 
+Select 
+- >
+- >
+to set up auto rerun rules, rerun 
+types and rerun 
+tests . When auto conditions are 
+met, auto rerun will be initiated.
+Recalling rerun results
+Select
+- > 
+or
+, choose desired sample to 
+view the relevant result
+s. Select 
+and 
+to print and send results to LIS.
+Note:
+For detailed operat
+ing instructions of the instrument, see the 
+Operator’s Manual
+. 
+046- 027021- 00( 1. 0)
+
+## Maintenance Card V2.0
+
+[Page 1]
+1 Daily Clean
+(Irregular
+)
+⚫ Select 
+Setup
+˃ System
+˃Configuration
+. Set the start time of 
+daily clean. In 
+standby mode, the daily clean procedure is automatically performed at the set time.
+⚫ Or select
+System
+˃Maintenance
+˃ Auto
+ ˃Daily Clean
+, and click 
+Execute
+to 
+manually start the Daily Clean maintenance procedure
+.
+2 Effect Check (
+Irregular
+)
+⚫ Select 
+Setup
+˃ System
+˃ Configuration
+. Set the effect check interval. In 
+standby mode, the system automatically performs effect check at the set 
+time.
+⚫ Or select 
+System
+˃Maintenance
+˃Auto
+˃Effect Check
+, and click 
+Execute
+to 
+manually start the
+Effect Check
+maintenance procedure.
+⚫ The recommended interval is 7 days.
+3 Clean Analyzer Panels (Irregular)
+⚫ Make sure that the system is not running tests.
+⚫ Use clean gauze moistened with ethanol to clean the ana
+lyzer panels and 
+carousel cover
+. 
+⚫ Use special detergent for monitor or keyboard
+to clean the touchscreen and 
+keyboard.
+4 Clean the Reagent Bar Code Scanning Window
+(Irregular)
+⚫ Remove the reagent carous
+el cover.
+⚫ Press the reagent carousel load button to rotate the empty reagent position to the bar code scanning window. If there are no empty reagent positions, unload the reagent to vacate a position and rotate it to the scanning position.
+⚫ Use clean gauze 
+to clean the bar code scanning window inside the reagent 
+compartment. If necessary, you can use gauze soaked with ethanol or deionized water. Make sure that there is no trace or dust left on the glass
+. 
+5 Clean Probe Exterior and Wash Well (Irregular)
+⚫ Choo
+se Clean Probe Exterior and Wash Well
+.
+ 
+Chemiluminescence Immunoassay Analyzer
+Maintenance Card
+
+[Page 2]
+⚫ Rotate the probe arm to move the probe to a position convenient for cleaning, and then use gauze soaked with ethanol to gently wipe the probe exterior. Clean the probe tip until it becomes clear without stain.
+Use ga
+uze 
+moistened with deionized water to clear the ethanol on the probe
+. Do not 
+pull the probe horizontally to prevent probe damage
+.
+⚫ 
+Use gauze soaked with 
+probe cleanser 
+to gently wipe
+the wash well till it is 
+clean. Use 
+gauze moistened with deionized water 
+to wipe off the probe 
+cleanser on the wash well. 
+6 Remove Air Bubbles in 
+Sample 
+Syringe (Irregular)
+⚫ Execute 
+Remove Air Bubbles in 
+Sample 
+Syringe
+.
+⚫ When fluidic prime is finished, observe if there
+are air bubbles in the syringe
+.
+⚫ If air bubbles are not remov
+ed completely, select 
+Return
+to prime the probe 
+again until the bubbles are removed. If air bubbles are removed, select Continue
+to perform system mechanical reset
+.
+7 Fluidic Prime (
+6 - month
+)
+⚫ Execute 
+Fluidic Prime 
+procedure. 
+⚫ Select the 
+assembly to be pr
+imed
+and set the 
+prime
+cycle
+s. Click 
+Continue
+. 
+When prime procedures are finished, click 
+Complete
+.
+8 Check Maintenance Cuvette Positions
+(Irregular)
+⚫ Check the positions for loading maintenance cuvettes (6 positions on the right upper corner as shown 
+below
+) . If there is vacancy in the six positions, place 
+the cuvette in the vacant posit
+i on.
+ 
+ 
+ 
+046- 027023- 00 ( 2. 0)
+
+## Reagent Preprocessor Operation SOP H-046-019556-00
+
+[Page 1]
+试剂预处理器操作SOP  
+ 1 / 4 
+试剂预处理器操作SOP 
+注意： 
+1. 试剂静置于试剂预处理器的时间不超过30min。若超出30min，须使用该瓶试剂进行质
+控测试，若不失控则直接使用。若失控，则须重新定标后再使用。 
+2. 预处理后需手动混匀试剂，检查底部是否有磁珠沉淀，混匀后方可上机。 
+3. 试剂需在2-8℃环境下放置，混匀完成后请及时上机装载。 
+操作步骤 
+1. 取出试剂瓶，将预处理器和试剂瓶放置到台面； 
+ 
+ 
+2. 将试剂瓶依次推入预处理器槽内，磁珠腔朝内，推到底； 
+       
+       
+ 
+ 
+3. 15s 后取出试剂瓶，观察磁珠腔底部磁珠是否已完全吸附到两侧，若没有，则
+重复2 步骤； 
+     
+     
+ 
+ 
+4. 取出试剂瓶，轻搓或颠倒混匀后上机。 
+ 
+试剂瓶放反 
+试剂瓶未推到底 
+磁珠未吸附完全
+
+[Page 2]
+试剂预处理器操作SOP  
+ 2 / 4 
+故障及异常操作处理 
+现象1：开盖状态下预处理器可能会引起试剂盘转动。 
+原因分析：试剂盘开闭状态由霍尔传感器控制，开盖状态下，预处理器内的强磁
+铁产生的磁场会使霍尔传感器误识别为闭合状态，引起试剂盘转动。 
+ 
+处理方式：结构设计已考虑漏磁因素。另外尽量将预处理器放置距离试剂盘霍尔
+器件5cm 外操作。 
+ 
+现象2：多次操作后，磁珠腔底部磁珠依然无法完全吸附到两侧。 
+原因分析：a、试剂瓶放置颠倒或未放置到位。b、磁珠试剂已失效。 
+处理方式：a、参照SOP 图示操作。b、更换试剂。 
+ 
+现象3：预混匀完成后，长时间轻搓或颠倒无法混匀磁珠试剂。 
+原因分析：考虑磁珠试剂已失效。 
+处理方式：更换试剂。 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+霍尔传感器 
+>5cm
+
+[Page 3]
+试剂预处理器操作SOP 
+3 / 4 
+Reagent Preprocessor Operation SOP 
+Note: 
+1.
+Do not exceed 30min for reagents to remain in the reagent preprocessor. If it exceeds 30min, it is required to 
+use the reagent for quality control test. It can be used directly if it is not out of control. If it is out of control, it 
+must be recalibrated before use.
+2.
+After pretreatment, it is required to mix the reagents manually, and check whether there are magnetic beads 
+precipitation at the bottom. Load on the preprocessor after mixing.
+3.
+The reagents need to be placed in 2-8℃ environment. After mixing, please load on the preprocessor in time.
+Steps: 
+1.
+Take out the reagent bottles, and put the preprocessor and the reagent bottles on the panel.
+2.
+Push the reagent bottles into the preprocessor in turn with the magnetic bead cavity facing inward, and push 
+the bottles to the end.
+ 
+3.
+Take out the reagent bottles after 15s and observe whether the magnetic beads at the bottom of magnetic 
+bead cavity have been fully absorbed to both sides. If not, repeat step 2.
+Reversed reagent bottles 
+Reagent bottles are not pushed to the end 
+The magnetic beads are not 
+fully absorbed to both sides.
+
+[Page 4]
+试剂预处理器操作SOP 
+4 / 4 
+4.
+Take out the reagent bottles, rub slightly or turn upside down to mix them, and then load on the preprocessor.
+Trouble Shooting 
+Phenomenon 1: The preprocessor may cause the reagent carousel to rotate when the cover of the reagent 
+carousel is open.  
+Cause analysis: The opening and closed state of the reagent carousel is controlled by the Hall sensor. In the cover 
+opening state, the magnetic field produced by the strong magnet in the preprocessor will make the Hall sensor 
+misidentify as the closed state and cause the reagent carousel to rotate. 
+Handling method: Magnetic leakage factors have been considered in the structure design. Try to operate after 
+placing the preprocessor more than 5cm away from the Hall sensor. 
+Phenomenon 2: After many times of operations, the magnetic beads at the bottom of magnetic bead cavity still 
+cannot be fully absorbed to both sides. 
+Cause analysis: a. The reagent bottles are upside down or not placed in place. b. The magnetic bead reagents have 
+failed. 
+Handling method: a. Operate in accordance with the SOP diagrams. b. Replace the reagents. 
+Phenomenon 3: After premixing is finished, long time slightly rubbing or turning upside down cannot mix the 
+magnetic bead reagents. 
+Cause analysis: The magnetic bead reagents have failed. 
+Handling method: Replace the reagents. 
+Hall sensor 
+>5cm
+046- 019556- 00( 1. 0)

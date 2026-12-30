@@ -1,0 +1,4638 @@
+# Mindray CLIA Monthly Technical Notices 2025
+
+
+## Monthly Technical Notice 20250501
+
+[Page 1]
+Monthly Technical Notice For CLIA
+
+[Page 2]
+Contents 
+1. 
+Field Service prompt.................................................................................................. 4 
+1) Substrate background RLU decreases ......................................................... 4 
+2) CL-2600i&CL-2800i model information updated ................................... 6 
+3) CL-900i & CL-960i Tips for using the upgradetool ................................ 7 
+4) Tips for CL-2600i reagent Loading ............................................................... 9 
+5) Tips for CL-2600i whole machine tubes emptying ................................ 10 
+2. 
+Technical News ......................................................................................................... 10 
+1) TN download path： ....................................................................................... 10 
+2) TN:CL-900i & CL-960i Material optimization and software upgrade 
+to V08.00.31 ............................................................................................................. 11 
+3) TN:CL-1000i & CL-1200i software upgrade to V01.02.35 .................. 12 
+4) TN:CL-2600i&CL-2800i Operation Software is upgraded to 
+V01.00.06 .................................................................................................................. 12 
+3. 
+Common tool ............................................................................................................ 14 
+1) Superstar password ......................................................................................... 14 
+2) Maintenance Kit list .......................................................................................... 14 
+3) Machine adjustment fixture kits List ........................................................... 15 
+4) Recommended Spare Parts List ................................................................... 15 
+4. 
+Update history ........................................................................................................... 17
+
+[Page 3]
+
+
+[Page 4]
+1. Field Service prompt 
+1) Substrate background RLU decreases 
+Case: Substrate background test failed. SD meets the requirement. But the 
+average is less than 3000. 
+ 
+Reason: The R&D has added control measures to optimize the consistency 
+between substrate batches and between bottles. Under the new control 
+measures, the substrate background is reduced by about 500 compared with 
+historical batches, and there is no significant difference in signals within the 
+RLU ranges involved in daily tests. 
+New lot: Substrates in batches 20240401/20240402/20240501/20240502 
+and above 20240505
+
+[Page 5]
+Impact Analysis: The substrates are mainly involved in the following scenarios: 
+1、Customer routine tests (sample 、calibration and QC): Except for 
+background test, there is no significant difference in other signals, so there is 
+no significant impact on the reagent performance. There is no sense to 
+switch the substrate batches. 
+2、Installation and alignment: The impact of the installation and calibration 
+report. The background value of some instruments is lower than 3000 
+(about 2100~6000). 
+3、Instrument effect check: Only a few CL-900i series instruments will 
+prompt that the result is lower than 2500. 
+Follow-up measures: Upgrade the software and update the substrate 
+background RLU range to avoid false alarms. At that time, we will release  TN 
+to all engineers.
+
+[Page 6]
+2) CL-2600i&CL-2800i model information updated 
+1. Many countries will have a lot of CL-2600i new installations，new add a 
+installation training PPT which has more step pictures and installation 
+connection diagrams. 
+Download Path: TIS→CL-2600i→Model Database →Training Materials 
+ 
+2. CL-2600i has launched nearly a year and has a lot of work tips from global 
+different countries. These work tips are divided to different service scenarios 
+and can be quickly searched 
+Download Path: TIS→CL-2600i→Model Database →Training Materials
+
+[Page 7]
+3) CL-900i & CL-960i Tips for using the upgradetool 
+Case: The customer uses a new 900i (After EJK024 version). After the engineer 
+upgrades the software, the software pup-up the following error when entering 
+the software:“Model checking failed，please select CL-900i……“That is, model 
+identification error
+
+[Page 8]
+Reason: There is a Bug in CL-900i series upgradetool ： Click [No Select] and 
+then click [Select All] will upgrade the kernel version of the main control board. If 
+you select an incorrect model at this time, The tool will upgrade the main 
+control board to an incorrect version，and then the instrument cannot be 
+correctly verified and cannot be used normally. 
+ 
+Solution：If you encounter problems with misidentification, proceed as follows:
+
+[Page 9]
+a 
+Confirm the software version, only the version before 08.00/01.31 will have 
+this problem; 
+b 
+Keep the original software version and open upgradetool. 
+c 
+Select the correct instrument version; 
+d 
+Click "No select" and then click "select all" 
+e 
+Download and wait for the upgrade to complete 
+Tip1 : CL-900i version distinction 
+ 
+SN：Before EJK024:Start with BB1/BC1; After EJK024: : Start with BK2/BK4/BK7 
+Appearance: 
+ Before EJK024 ：substrate cover is light. After EJK024 :substrate cover is dark. 
+Tip 2：In version 08.00/01.31, software has fixed this bug, no matter how to 
+select and click, upgrade tool will no longer change the kernel version 
+4) Tips for CL-2600i reagent Loading 
+CL-2600i The distance between Reagent Preprocessor and Reagent carousel 
+cover sensor need to >5cm, Otherwise, it will influence the reagent loading 
+function
+
+[Page 10]
+5) Tips for CL-2600i whole machine tubes emptying  
+CL-2600i if machine stopped or power off more than 2 weeks, please empty the 
+whole machine tubes in time 
+ 
+2. Technical News 
+1) TN download path： 
+Please log in to the TIS platform to download TN，
+
+[Page 11]
+TIS：https://tis.mindray.com/#/home  
+The CL-900i series is used as an example. The path to download TN is as 
+follows：ModelDatabase/Immunoassay/ BM51International(CL-900i)/TN 
+ 
+2) TN:CL-900i & CL-960i Material optimization and 
+software upgrade to V08.00.31 
+1. Document No.:TSH-25004; Data: 2025-02-07 
+2. The liquid detection board is upgraded to improve the detection of the 
+status of the dispersion inlet tubing and reduce the error rate; 
+3. New software added Polish language support 
+4. Fixed the upgradetool usage problem; 
+5. Fixed an issue where some text could not be displayed properly due to 
+untranslated text
+
+[Page 12]
+3) TN:CL-1000i & CL-1200i software upgrade to 
+V01.02.35 
+1. Document No.: TSH-25009; Data: 2025-02-10 
+2. New software added Polish language support 
+3. Fixed an issue where some text could not be displayed properly due to 
+untranslated text 
+4) TN:CL-2600i&CL-2800i Operation Software is 
+upgraded to V01.00.06 
+1. Document No.: TSH-25003; Data: 2025-02-12 
+2. Repair the problem, if machine PC installed some three-part software, when 
+restart the operation software, it maybe can not normally open the 
+operation software with alarm “Unable to position program input point 
+sqlite3_key in dynamic link library” 
+3. Repair the problem, if machine PC set to buddhist calendar, it will auto 
+delete machine log "Datalog" in next day 
+4. Avoid that the sample probe clog or collide with a cuvette when aspirating 
+in dilution position of the pretreatment chemistries, 
+5. : When "Engineer Installation Prime" procedure priming times count to 0, 
+old software willrestore to default value which looks like not start prime, the 
+new software will keep 0. 
+6. Add a procedure "Engineer Maintain Substrate Tubes". When substrate
+
+[Page 13]
+tubes meet contamination, it can use this procedure to wash and re-prime 
+substrate tubes. 
+7. Start to support Polish, Greek, and Romanian language 
+8. DMN support to show system version number which is related to operation 
+software version V01.00.06 
+9. Support to see Alarm Details about Cause and Solution
+
+[Page 14]
+3. Common tool 
+1) Superstar password 
+May：05606750 
+2) Maintenance Kit list 
+Module 
+Order Number 
+Part Description 
+Applicable Range 
+CL-900i&CL-960i 
+033-000151-00 
+Manipulator Spring 
+This part is applied to After 
+EJK024 version analyzers,SN 
+start with(BK2/BK4) 
+115-087247-00 
+1-year maintenance 
+kit 
+This part is applied to After 
+EJK024 version analyzers,SN 
+start with(BK2/BK4) 
+CL-1000i&CL-1200i 
+115-035778-00 
+CL-1000i&1200i 
+Annual Maintenance 
+Kit 
+Before EHG024(2016.7),Serial 
+number(Before YQ-67000250/YR-
+6A000051) 
+115-040915-00 
+1-year maintenance 
+kit 
+After EHG025,Serial number(After 
+YQ-6A000572/YR-6A000051,W7-) 
+CL-2000i&CL-2200i 
+115-021947-00 
+CL-2000i&2200i 
+Accessory Kits 
+This part is applied to the old and 
+version 1 Machines, Before W5-
+6A000030. 
+115-040854-00 
+BM11 1-year 
+maintenance kit 
+This part is applied to the version 
+2 Machines, after W5-
+6A000030(Inclued); All of the W6 
+machines. 
+CL-2600i&CL-2800i 
+115-102602-00 
+CL-2600i semiyearly 
+Maintenance Kit 
+/ 
+CL-6000i 
+115-052383-00 
+CL-6000i Season 
+Maintenance Kit 
+/ 
+115-052382-01 
+CL-6000i semiyearly 
+Maintenance Kit 
+/ 
+CL-8000i 
+115-090517-00 
+CL-8000i semiyearly 
+Maintenance Kit 
+/
+
+[Page 15]
+3) Machine adjustment fixture kits List 
+Module 
+Order Number 
+Part Description 
+Applicable Range 
+CL-900i&CL-960i 
+115-038415-00 
+BM50 machine 
+adjustment fixture 
+kits 
+This part is applied to After 
+EJK024 version analyzers,SN 
+start with(BK2/BK4) 
+115-087228-00 
+BM51 machine 
+adjustment fixture 
+kits 
+This part is applied to After 
+EJK024 version analyzers,SN 
+start with(BK2/BK4) 
+CL-1000i&CL-1200i 
+115-042852-00 
+BM20 machine 
+adjustment fixture 
+kits 
+/ 
+CL-2000i&CL-2200i 
+115-042852-00 
+BM20 machine 
+adjustment fixture 
+kits 
+/ 
+CL-2600i&CL-2800i 
+115-102042-00 
+BM40 machine 
+adjustment fixture 
+kits 
+/ 
+CL-6000i 
+115-052182-01 
+BM60 machine 
+adjustment fixture 
+kitst 
+/ 
+CL-8000i 
+115-090755-00 
+BM80 machine 
+adjustment fixture 
+kits 
+/ 
+ 
+4) Recommended Spare Parts List  
+The recommended Spare Parts list has been updated. Please refer to it if 
+necessary. The path is as follows： 
+Tis/Model Database/Recommended Inventory List/XX model ecommended 
+Spare Parts List_EN_20250501
+
+[Page 16]
+
+
+[Page 17]
+4. Update history 
+Version Update time 
+Main content 
+Author 
+Remark 
+250402 
+2025-04-02 
+ 
+1. 
+Release the initial version 
+Kolin、Dong、Tony 
+Release 
+250501 
+2025-05-01 
+ 
+ 
+1. 
+Tips for CL-2600i reagent 
+Loading 
+2. 
+Tips for CL-2600i whole 
+machine tubes emptying  
+3. 
+Superstar Password for May 
+4. 
+Release the List of 
+Recommended Spare Parts 
+Dong、Kolin 
+Update
+
+## Monthly Technical Notice 20250603
+
+[Page 1]
+Monthly Technical Notice For CLIA
+
+[Page 2]
+Contents 
+1. 
+Field Service prompt.................................................................................................. 4 
+1) Substrate background RLU decreases ......................................................... 4 
+2) CL-2600i&CL-2800i model information updated ................................... 6 
+3) CL-900i & CL-960i Tips for using the upgradetool ................................ 7 
+4) Tips for CL-2600i reagent Loading ............................................................... 9 
+5) Tips for CL-2600i whole machine tubes emptying ................................ 10 
+6) 【Invite open beta】CL-2600i Wake-On-Lan verify tool ................... 10 
+2. 
+Technical News ......................................................................................................... 12 
+1) TN download path： ....................................................................................... 12 
+2) TN:CL-900i & CL-960i Material optimization and software upgrade 
+to V08.00.31 ............................................................................................................. 13 
+3) TN:CL-1000i & CL-1200i software upgrade to V01.02.35 .................. 13 
+4) TN:CL-2600i&CL-2800i Operation Software is upgraded to 
+V01.00.06 .................................................................................................................. 13 
+5) TN:CL-2600i&CL-2800i Operation Software is upgraded to 
+V01.00.07 .................................................................................................................. 14 
+6) TN: CL-2600i&CL-2800i 7# motor drive board (BM40 Drive & 
+detection board PCBA) is upgraded ................................................................ 16 
+7) TN: CL-2600i&CL-2800i Maintenance Videos are released ............... 18 
+3. 
+Common tool ............................................................................................................ 19 
+1) Superstar password ......................................................................................... 19
+
+[Page 3]
+2) Maintenance Kit list .......................................................................................... 19 
+3) Machine adjustment fixture kits List ........................................................... 20 
+4) Recommended Spare Parts List ................................................................... 20 
+4. 
+Update history ........................................................................................................... 22
+
+[Page 4]
+1. Field Service prompt 
+1) Substrate background RLU decreases 
+Case: Substrate background test failed. SD meets the requirement. But the 
+average is less than 3000. 
+ 
+Reason: The R&D has added control measures to optimize the consistency 
+between substrate batches and between bottles. Under the new control 
+measures, the substrate background is reduced by about 500 compared with 
+historical batches, and there is no significant difference in signals within the 
+RLU ranges involved in daily tests. 
+New lot: Substrates in batches 20240401/20240402/20240501/20240502 
+and above 20240505
+
+[Page 5]
+Impact Analysis: The substrates are mainly involved in the following scenarios: 
+1、Customer routine tests (sample 、calibration and QC): Except for 
+background test, there is no significant difference in other signals, so there is 
+no significant impact on the reagent performance. There is no sense to 
+switch the substrate batches. 
+2、Installation and alignment: The impact of the installation and calibration 
+report. The background value of some instruments is lower than 3000 
+(about 2100~6000). 
+3、Instrument effect check: Only a few CL-900i series instruments will 
+prompt that the result is lower than 2500. 
+Follow-up measures: Upgrade the software and update the substrate 
+background RLU range to avoid false alarms. At that time, we will release  TN 
+to all engineers.
+
+[Page 6]
+2) CL-2600i&CL-2800i model information updated 
+1. Many countries will have a lot of CL-2600i new installations，new add a 
+installation training PPT which has more step pictures and installation 
+connection diagrams. 
+Download Path: TIS→CL-2600i→Model Database →Training Materials 
+ 
+2. CL-2600i has launched nearly a year and has a lot of work tips from global 
+different countries. These work tips are divided to different service scenarios 
+and can be quickly searched 
+Download Path: TIS→CL-2600i→Model Database →Training Materials
+
+[Page 7]
+3) CL-900i & CL-960i Tips for using the upgradetool 
+Case: The customer uses a new 900i (After EJK024 version). After the engineer 
+upgrades the software, the software pup-up the following error when entering 
+the software:“Model checking failed，please select CL-900i……“That is, model 
+identification error
+
+[Page 8]
+Reason: There is a Bug in CL-900i series upgradetool ： Click [No Select] and 
+then click [Select All] will upgrade the kernel version of the main control board. If 
+you select an incorrect model at this time, The tool will upgrade the main 
+control board to an incorrect version，and then the instrument cannot be 
+correctly verified and cannot be used normally. 
+ 
+Solution：If you encounter problems with misidentification, proceed as follows:
+
+[Page 9]
+a 
+Confirm the software version, only the version before 08.00/01.31 will have 
+this problem; 
+b 
+Keep the original software version and open upgradetool. 
+c 
+Select the correct instrument version; 
+d 
+Click "No select" and then click "select all" 
+e 
+Download and wait for the upgrade to complete 
+Tip1 : CL-900i version distinction 
+ 
+SN：Before EJK024:Start with BB1/BC1; After EJK024: : Start with BK2/BK4/BK7 
+Appearance: 
+ Before EJK024 ：substrate cover is light. After EJK024 :substrate cover is dark. 
+Tip 2：In version 08.00/01.31, software has fixed this bug, no matter how to 
+select and click, upgrade tool will no longer change the kernel version 
+4) Tips for CL-2600i reagent Loading 
+CL-2600i The distance between Reagent Preprocessor and Reagent carousel 
+cover sensor need to >5cm, Otherwise, it will influence the reagent loading 
+function
+
+[Page 10]
+5) Tips for CL-2600i whole machine tubes emptying  
+CL-2600i if machine stopped or power off more than 2 weeks, please empty the 
+whole machine tubes in time 
+ 
+6) 【Invite open beta】CL-2600i Wake-On-Lan verify 
+tool   
+Dear all
+
+[Page 11]
+If CL-2600i/M680/M980/other select an arm monitor, the machine PC need to 
+put in the machine, this means that the machine PC need to power on with the 
+start button.  
+ 
+But it need to set the machine PC WOL(Wake-On-Lan) settings before using the 
+start button, Due to different countries have different brand and model PC, so 
+the WOL settings maybe is a hard work or need spend so much time. 
+ 
+I have found a Wake-On-Lan verify tool which can verify machine PC WOL 
+settings before installation, but I am not very sure it is suitable for your local 
+distributors machine PC, pls help me confirm with your local distributor. 
+ 
+Notice: this is not emergency, pls do it when you have time. After checking, pls 
+return some on-site information, like 
+1) Local PC brand and model picture; 
+2) Local PC windows OS version 
+3) Local PC WOL setting pictures 
+4）Can this special tool wake up your local machine computer？
+
+[Page 12]
+2. Technical News 
+1) TN download path： 
+Please log in to the TIS platform to download TN， 
+TIS：https://tis.mindray.com/#/home  
+The CL-900i series is used as an example. The path to download TN is as 
+follows：ModelDatabase/Immunoassay/ BM51International(CL-900i)/TN
+
+[Page 13]
+2) TN:CL-900i & CL-960i Material optimization and 
+software upgrade to V08.00.31 
+1. Document No.:TSH-25004; Data: 2025-02-07 
+2. The liquid detection board is upgraded to improve the detection of the 
+status of the dispersion inlet tubing and reduce the error rate; 
+3. New software added Polish language support 
+4. Fixed the upgradetool usage problem; 
+5. Fixed an issue where some text could not be displayed properly due to 
+untranslated text 
+3) TN:CL-1000i & CL-1200i software upgrade to 
+V01.02.35 
+1. Document No.: TSH-25009; Data: 2025-02-10 
+2. New software added Polish language support 
+3. Fixed an issue where some text could not be displayed properly due to 
+untranslated text 
+4) TN:CL-2600i&CL-2800i Operation Software is 
+upgraded to V01.00.06 
+1. Document No.: TSH-25003; Data: 2025-02-12 
+2. Repair the problem, if machine PC installed some three-part software, when 
+restart the operation software, it maybe can not normally open the
+
+[Page 14]
+operation software with alarm “Unable to position program input point 
+sqlite3_key in dynamic link library” 
+3. Repair the problem, if machine PC set to buddhist calendar, it will auto 
+delete machine log "Datalog" in next day 
+4. Avoid that the sample probe clog or collide with a cuvette when aspirating 
+in dilution position of the pretreatment chemistries, 
+5. : When "Engineer Installation Prime" procedure priming times count to 0, 
+old software willrestore to default value which looks like not start prime, the 
+new software will keep 0. 
+6. Add a procedure "Engineer Maintain Substrate Tubes". When substrate 
+tubes meet contamination, it can use this procedure to wash and re-prime 
+substrate tubes. 
+7. Start to support Polish, Greek, and Romanian language 
+8. DMN support to show system version number which is related to operation 
+software version V01.00.06 
+9. Support to see Alarm Details about Cause and Solution 
+5) TN:CL-2600i&CL-2800i Operation Software is 
+upgraded to V01.00.07 
+1. Document No.: TSH-25004; Data: 2025-05 
+2. Fault Change1: To avoid the first value of dark count greater than 350, it will 
+wait more 1 minute before reading the dark count values
+
+[Page 15]
+3. Fault Change2: Delete non-real FY2 sensor diagnosis in SDM diagnosis 
+4. Fault Change3: To reduce reagent barcode scanner communication error, it 
+will optimize the communication protocol 
+5. Fault Change4: To avoid sample rack move over and put on the convex 
+platforms, which will let the sample rack can not normally trigger the rack 
+channel sensor, it will optimize the transport speed 
+6. Fault Change5: To avoid meeting some abnormal alignment, it will prompt 
+gripper need to home first 
+7. Fault Change6: To avoid cuvette happen gripping collision in incubation 
+module measuring light hole, it will optimize gripper horizontal position 
+calculation formula of the incubation module measuring light hole 
+8. Fault Change7: To avoid cuvette happen gripping empty in dispersion unit 
+IO hole, it will optimize gripper vertical position calculation formula of the 
+dispersion unit IO hole 
+9. Fault Change8: After gripper auto alignment of incubation module, it will 
+auto calculate the manual alignment parameters, so gripper manual 
+alignment of incubation module will not see much deviation in installation 
+for CL-2600i finished auto alignment in factory 
+10. Fault Change9: reek and Romanian language translation errata 
+11. Fault Change10: Solved M980/M680 BS-Model and CLIA Model same 
+name chemistries (like CK-MB, MYO) can not be ordered in panels order 
+method
+
+[Page 16]
+12. New function1: Operation software V01.00.07 + ServiceUser Tool 
+V01.00.19.1980, start to support CL-2600i database and BS-600M/BS-
+1000M database upgrade together to M680/M980 
+13. New function2: Start to support anti-vendor conflict between Mindray 
+machine and OEM machine.Notice: Mindray machine and OEM machine 
+can not cross use operation software, otherwise, it will alarm "999930503 
+incorrect vendor configuration" and need R&D provide the "authorization 
+code“ to unlock 
+14. New function3: Start to support the new version 7# motor drive board 
+(BM40 Drive & detection board PCBA) 
+6) TN: CL-2600i&CL-2800i 7# motor drive board (BM40 
+Drive & detection board PCBA) is upgraded 
+1. Document No.: TSH-25004; Data: 2025-05 
+2. New version 7# motor drive board (BM40 Drive & detection board PCBA) 
+need to upgrade operation software more than V01.00.07 
+ 
+3. Notice： It need to upgrade operation software more than V01.00.07 for
+
+[Page 17]
+the new version board, otherwise, DMN will alarm“ Driver detect board 
+Update failed", Operation software will show "Motor Drive Board 7 status 
+abnormal" in system status 
+ 
+ 
+4. How to identify the new version 7# motor drive board (BM40 Drive & 
+detection board PCBA)
+
+[Page 18]
+7) TN: CL-2600i&CL-2800i Maintenance Videos are 
+released 
+1. Document No.: TSH-25005; Data: 2025-05 
+2. CL-2600i&CL-2800i Maintenance Videos are released. They contain 25 sub-
+videos and 1 total video, please download them as needed. 
+Download Path: TIS→CL-2600i/CL-2800i→Model Database → Video
+
+[Page 19]
+3. Common tool 
+1) Superstar password 
+June：06673000 
+2) Maintenance Kit list 
+Module 
+Order Number 
+Part Description 
+Applicable Range 
+CL-900i&CL-960i 
+033-000151-00 
+Manipulator Spring 
+This part is applied to After 
+EJK024 version analyzers,SN 
+start with(BK2/BK4) 
+115-087247-00 
+1-year maintenance 
+kit 
+This part is applied to After 
+EJK024 version analyzers,SN 
+start with(BK2/BK4) 
+CL-1000i&CL-1200i 
+115-035778-00 
+CL-1000i&1200i 
+Annual Maintenance 
+Kit 
+Before EHG024(2016.7),Serial 
+number(Before YQ-67000250/YR-
+6A000051) 
+115-040915-00 
+1-year maintenance 
+kit 
+After EHG025,Serial number(After 
+YQ-6A000572/YR-6A000051,W7-) 
+CL-2000i&CL-2200i 
+115-021947-00 
+CL-2000i&2200i 
+Accessory Kits 
+This part is applied to the old and 
+version 1 Machines, Before W5-
+6A000030. 
+115-040854-00 
+BM11 1-year 
+maintenance kit 
+This part is applied to the version 
+2 Machines, after W5-
+6A000030(Inclued); All of the W6 
+machines. 
+CL-2600i&CL-2800i 
+115-102602-00 
+CL-2600i semiyearly 
+Maintenance Kit 
+/ 
+CL-6000i 
+115-052383-00 
+CL-6000i Season 
+Maintenance Kit 
+/ 
+115-052382-01 
+CL-6000i semiyearly 
+Maintenance Kit 
+/ 
+CL-8000i 
+115-090517-00 
+CL-8000i semiyearly 
+Maintenance Kit 
+/
+
+[Page 20]
+3) Machine adjustment fixture kits List 
+Module 
+Order Number 
+Part Description 
+Applicable Range 
+CL-900i&CL-960i 
+115-038415-00 
+BM50 machine 
+adjustment fixture 
+kits 
+This part is applied to After 
+EJK024 version analyzers,SN 
+start with(BK2/BK4) 
+115-087228-00 
+BM51 machine 
+adjustment fixture 
+kits 
+This part is applied to After 
+EJK024 version analyzers,SN 
+start with(BK2/BK4) 
+CL-1000i&CL-1200i 
+115-042852-00 
+BM20 machine 
+adjustment fixture 
+kits 
+/ 
+CL-2000i&CL-2200i 
+115-042852-00 
+BM20 machine 
+adjustment fixture 
+kits 
+/ 
+CL-2600i&CL-2800i 
+115-102042-00 
+BM40 machine 
+adjustment fixture 
+kits 
+/ 
+CL-6000i 
+115-052182-01 
+BM60 machine 
+adjustment fixture 
+kitst 
+/ 
+CL-8000i 
+115-090755-00 
+BM80 machine 
+adjustment fixture 
+kits 
+/ 
+ 
+4) Recommended Spare Parts List  
+The recommended Spare Parts list has been updated. Please refer to it if 
+necessary. The path is as follows： 
+Tis/Model Database/Recommended Inventory List/XX model ecommended 
+Spare Parts List_EN_20250501
+
+[Page 21]
+
+
+[Page 22]
+4. Update history 
+Version Update time 
+Main content 
+Author 
+Remark 
+250402 
+2025-04-02 
+ 
+1. 
+Release the initial version 
+Kolin、Dong、Tony 
+Release 
+250501 
+2025-05-01 
+ 
+ 
+1. 
+Tips for CL-2600i reagent 
+Loading 
+2. 
+Tips for CL-2600i whole 
+machine tubes emptying  
+3. 
+Superstar Password for May 
+4. 
+Release the List of 
+Recommended Spare Parts 
+Dong、Kolin 
+Update 
+250603 
+2025-06-03 
+1. 
+Superstar Password for June 
+2. 
+CL-2600i Wake-On-Lan 
+verify tool 
+3. 
+CL-2600i series Operation 
+Software is upgraded to 
+V01.00.07 
+4. 
+CL-2600i series motor drive 
+board is upgraded 
+5. 
+CL-2600i series Maintenance 
+Videos are released 
+Dong、Kolin 
+Update
+
+## Monthly Technical Notice 20250701
+
+[Page 1]
+Monthly Technical Notice For CLIA
+
+[Page 2]
+Contents 
+1. 
+Field Service prompt.................................................................................................. 4 
+1) Substrate background RLU decreases ......................................................... 4 
+2) CL-2600i&CL-2800i model information updated ................................... 6 
+3) CL-900i & CL-960i Tips for using the upgradetool ................................ 7 
+4) Tips for CL-2600i reagent Loading ............................................................... 9 
+5) Tips for CL-2600i whole machine tubes emptying ................................ 10 
+6) 【Invite open beta】CL-2600i Wake-On-Lan verify tool ................... 10 
+7) 
+Tips for CL-900i & CL-2600i & CL-6000i & CL-8000i Series 
+Peristaltic Pump Tube Replacement ......................................................... 12 
+8) 
+Tips for that materials cannot be ordered .................................. 13 
+3. 
+Technical News ......................................................................................................... 15 
+1) TN download path： ....................................................................................... 15 
+2) TN:CL-900i & CL-960i Material optimization and software upgrade 
+to V08.00.31 ............................................................................................................. 15 
+3) TN:CL-1000i & CL-1200i software upgrade to V01.02.35 .................. 16 
+4) TN:CL-2600i&CL-2800i Operation Software is upgraded to 
+V01.00.06 .................................................................................................................. 16 
+5) TN:CL-2600i&CL-2800i Operation Software is upgraded to 
+V01.00.07 .................................................................................................................. 17 
+6) TN: CL-2600i&CL-2800i 7# motor drive board (BM40 Drive & 
+detection board PCBA) is upgraded ................................................................ 19
+
+[Page 3]
+7) TN: CL-2600i&CL-2800i Maintenance Videos are released ............... 20 
+4. 
+Common tool ............................................................................................................ 22 
+1) Superstar password ......................................................................................... 22 
+2) Maintenance Kit list .......................................................................................... 22 
+3) Machine adjustment fixture kits List ........................................................... 23 
+4) Recommended Spare Parts List ................................................................... 23 
+5. 
+Update history ........................................................................................................... 25
+
+[Page 4]
+1. Field Service prompt 
+1) Substrate background RLU decreases 
+Case: Substrate background test failed. SD meets the requirement. But the 
+average is less than 3000. 
+ 
+Reason: The R&D has added control measures to optimize the consistency 
+between substrate batches and between bottles. Under the new control 
+measures, the substrate background is reduced by about 500 compared with 
+historical batches, and there is no significant difference in signals within the 
+RLU ranges involved in daily tests. 
+New lot: Substrates in batches 20240401/20240402/20240501/20240502 
+and above 20240505
+
+[Page 5]
+Impact Analysis: The substrates are mainly involved in the following scenarios: 
+1、Customer routine tests (sample 、calibration and QC): Except for 
+background test, there is no significant difference in other signals, so there is 
+no significant impact on the reagent performance. There is no sense to 
+switch the substrate batches. 
+2、Installation and alignment: The impact of the installation and calibration 
+report. The background value of some instruments is lower than 3000 
+(about 2100~6000). 
+3、Instrument effect check: Only a few CL-900i series instruments will 
+prompt that the result is lower than 2500. 
+Follow-up measures: Upgrade the software and update the substrate 
+background RLU range to avoid false alarms. At that time, we will release  TN 
+to all engineers.
+
+[Page 6]
+2) CL-2600i&CL-2800i model information updated 
+1. Many countries will have a lot of CL-2600i new installations，new add a 
+installation training PPT which has more step pictures and installation 
+connection diagrams. 
+Download Path: TIS→CL-2600i→Model Database →Training Materials 
+ 
+2. CL-2600i has launched nearly a year and has a lot of work tips from global 
+different countries. These work tips are divided to different service scenarios 
+and can be quickly searched 
+Download Path: TIS→CL-2600i→Model Database →Training Materials
+
+[Page 7]
+3) CL-900i & CL-960i Tips for using the upgradetool 
+Case: The customer uses a new 900i (After EJK024 version). After the engineer 
+upgrades the software, the software pup-up the following error when entering 
+the software:“Model checking failed，please select CL-900i……“That is, model 
+identification error
+
+[Page 8]
+Reason: There is a Bug in CL-900i series upgradetool ： Click [No Select] and 
+then click [Select All] will upgrade the kernel version of the main control board. If 
+you select an incorrect model at this time, The tool will upgrade the main 
+control board to an incorrect version，and then the instrument cannot be 
+correctly verified and cannot be used normally. 
+ 
+Solution：If you encounter problems with misidentification, proceed as follows:
+
+[Page 9]
+a 
+Confirm the software version, only the version before 08.00/01.31 will have 
+this problem; 
+b 
+Keep the original software version and open upgradetool. 
+c 
+Select the correct instrument version; 
+d 
+Click "No select" and then click "select all" 
+e 
+Download and wait for the upgrade to complete 
+Tip1 : CL-900i version distinction 
+ 
+SN：Before EJK024:Start with BB1/BC1; After EJK024: : Start with BK2/BK4/BK7 
+Appearance: 
+ Before EJK024 ：substrate cover is light. After EJK024 :substrate cover is dark. 
+Tip 2：In version 08.00/01.31, software has fixed this bug, no matter how to 
+select and click, upgrade tool will no longer change the kernel version 
+4) Tips for CL-2600i reagent Loading 
+CL-2600i The distance between Reagent Preprocessor and Reagent carousel 
+cover sensor need to >5cm, Otherwise, it will influence the reagent loading 
+function
+
+[Page 10]
+5) Tips for CL-2600i whole machine tubes emptying  
+CL-2600i if machine stopped or power off more than 2 weeks, please empty the 
+whole machine tubes in time 
+ 
+6) 【Invite open beta】CL-2600i Wake-On-Lan verify 
+tool   
+Dear all
+
+[Page 11]
+If CL-2600i/M680/M980/other select an arm monitor, the machine PC need to 
+put in the machine, this means that the machine PC need to power on with the 
+start button.  
+ 
+But it need to set the machine PC WOL(Wake-On-Lan) settings before using the 
+start button, Due to different countries have different brand and model PC, so 
+the WOL settings maybe is a hard work or need spend so much time. 
+ 
+I have found a Wake-On-Lan verify tool which can verify machine PC WOL 
+settings before installation, but I am not very sure it is suitable for your local 
+distributors machine PC, pls help me confirm with your local distributor. 
+ 
+Notice: this is not emergency, pls do it when you have time. After checking, pls 
+return some on-site information, like 
+1) Local PC brand and model picture; 
+2) Local PC windows OS version 
+3) Local PC WOL setting pictures 
+4）Can this special tool wake up your local machine computer？
+
+[Page 12]
+7) Tips for CL-900i & CL-2600i & CL-6000i & CL-
+8000i Series Peristaltic Pump Tube Replacement 
+For CL-900i (EJK024) & CL-2600i & CL-6000i & CL-8000i Series, which has 
+waste probe for draining waste liquid from cuvette via peristaltic pump, the tube 
+of waste probe should be connected following the pictures below: 
+   
+ 
+Reason: Since waste liquid go through the waste probe tube contains high 
+concentration of magnetic beads, and the internal diameter of Y connector is 
+smaller than the tube, the more connectors the waste liquid flow go through,
+
+[Page 13]
+the higher risk of clogging will be there in the tube. 
+Potential Influence: 
+1. Easy to get dispersion aspirating tubes clogged and alarming “Daily clean 
+failed”; 
+2. Slightly clogging will not detected by daily clean, but this kind of random 
+clogging will cause unstable flow of dispersion aspirating, which might have 
+effect on the test result values. 
+Mark: CL-900i (EJK024): SN start with “BK” 
+8) Tips for that materials cannot be ordered 
+The following materials cannot be ordered due to customs export control. 
+Please handle them as reminded: 
+1.For grease, please purchase the recommended materials locally. 
+2.For the maintenance package, ,the R&D is optimizing the configuration of the 
+maintenance kit. The new number is expected to take effect in mid-July. In case 
+of urgent demand, please order the sub-materials in the kit separately. 
+3. For the cushion for conducting heat，Alternative solutions are under 
+discussion and we will update the progress in a timely manner via email 
+The affected materials are as follows： 
+ 
+Order 
+Number 
+Part 
+Description 
+Applicable Range 
+Part Number 
+Part Description 
+Qty 
+099-
+000104-00 
+lubricant 
+brown 40g per 
+bottle 
+All 
+Brand: Japan THK 
+Model: AFB-LF Grease
+
+[Page 14]
+099-
+000341-00 
+Linear motor 
+grease 2g/EA 
+All 
+Contact information for THK Global sales： 
+https://www.thk.com/jp/en/company/overseas_base/ 
+115-
+035778-00 
+CL-
+1000i&1200i  
+Annual 
+Maintenance  
+Kit 
+Before 
+EHG024(2016.7),Serial 
+number(Before YQ-
+67000250/YR-
+6A000051) 
+082-001324-00 
+MS Peristaltic Pump Tubing 
+8 
+115-024096-00 
+MS Aspirating Needle Cleaning 
+Tool 
+1 
+115-033308-00 
+Needles and Tubings for M.D. 
+Aspirating 
+1 
+033-000151-00 
+Manipulator Spring 
+2 
+801-BA80-00047-
+00 
+1ml Sryinge 
+1 
+115-073958-01 
+Substrate pierce needle assembly 
+2 
+0000-10-10916 
+Acupuncture Needle 
+2 
+099-000104-00 
+lubricant brown 40g per bottle 
+1 
+095-002872-00 
+magnet separate pass needle tool 
+2 
+115-
+040915-00 
+CL-
+1000i&1200i  
+Annual 
+Maintenance  
+Kit (BM20) 
+After EHG025,Serial 
+number(After YQ-
+6A000572/YR-
+6A000051,W7-) 
+082-002512-00 
+MS Peristaltic Pump Tubing 
+8 
+115-024096-00 
+MS Aspirating Needle Cleaning 
+Tool 
+1 
+115-042833-00 
+Short Needles and Tubings for 
+M.D. Aspirating 
+1 
+033-000151-00 
+Manipulator Spring 
+2 
+801-BA80-00047-
+00 
+1ml Sryinge 
+1 
+115-073958-01 
+Substrate pierce needle assembly 
+2 
+0000-10-10916 
+Acupuncture Needle 
+2 
+099-000104-00 
+lubricant brown 40g per bottle 
+1 
+095-002872-00 
+magnet separate pass needle tool 
+2 
+115-
+040854-00 
+CL-2000i  
+Annual 
+Maintenance  
+Kit(Ver.B) 
+This part is applied to 
+the version 2 
+Machines, after W5-
+6A000030(Included); 
+All of the W6 
+machines. 
+082-002512-00 
+Pump Tubing ID 1.59mm 
+dist=90mm  
+4 
+115-040892-00 
+needle and tubing for aspirating 
+1 
+095-002872-00 
+magnet separate pass needle tool 
+2 
+033-000151-00 
+Manipulator Spring 
+2 
+115-024096-00 
+MS Aspirating Needle Cleaning 
+Tool 
+1 
+0000-10-10916 
+Acupuncture Needle 
+4 
+099-000104-00 
+lubricant brown 40g per bottle 
+1 
+115-073958-01 
+Substrate pierce needle assembly 
+2 
+047-
+021328-00 
+cushion for 
+conducting 
+heat 
+CL-900i（EJK024） 
+The solution is in progress
+
+[Page 15]
+3. Technical News 
+1) TN download path： 
+Please log in to the TIS platform to download TN， 
+TIS：https://tis.mindray.com/#/home  
+The CL-900i series is used as an example. The path to download TN is as 
+follows：ModelDatabase/Immunoassay/ BM51International(CL-900i)/TN 
+ 
+2) TN:CL-900i & CL-960i Material optimization and 
+software upgrade to V08.00.31 
+1. Document No.:TSH-25004; Data: 2025-02-07 
+2. The liquid detection board is upgraded to improve the detection of the 
+status of the dispersion inlet tubing and reduce the error rate; 
+3. New software added Polish language support 
+4. Fixed the upgradetool usage problem; 
+5. Fixed an issue where some text could not be displayed properly due to
+
+[Page 16]
+untranslated text 
+3) TN:CL-1000i & CL-1200i software upgrade to 
+V01.02.35 
+1. Document No.: TSH-25009; Data: 2025-02-10 
+2. New software added Polish language support 
+3. Fixed an issue where some text could not be displayed properly due to 
+untranslated text 
+4) TN:CL-2600i&CL-2800i Operation Software is 
+upgraded to V01.00.06 
+1. Document No.: TSH-25003; Data: 2025-02-12 
+2. Repair the problem, if machine PC installed some three-part software, when 
+restart the operation software, it maybe can not normally open the 
+operation software with alarm “Unable to position program input point 
+sqlite3_key in dynamic link library” 
+3. Repair the problem, if machine PC set to buddhist calendar, it will auto 
+delete machine log "Datalog" in next day 
+4. Avoid that the sample probe clog or collide with a cuvette when aspirating 
+in dilution position of the pretreatment chemistries, 
+5. : When "Engineer Installation Prime" procedure priming times count to 0, 
+old software willrestore to default value which looks like not start prime, the
+
+[Page 17]
+new software will keep 0. 
+6. Add a procedure "Engineer Maintain Substrate Tubes". When substrate 
+tubes meet contamination, it can use this procedure to wash and re-prime 
+substrate tubes. 
+7. Start to support Polish, Greek, and Romanian language 
+8. DMN support to show system version number which is related to operation 
+software version V01.00.06 
+9. Support to see Alarm Details about Cause and Solution 
+5) TN:CL-2600i&CL-2800i Operation Software is 
+upgraded to V01.00.07 
+1. Document No.: TSH-25004; Data: 2025-05 
+2. Fault Change1: To avoid the first value of dark count greater than 350, it will 
+wait more 1 minute before reading the dark count values 
+3. Fault Change2: Delete non-real FY2 sensor diagnosis in SDM diagnosis 
+4. Fault Change3: To reduce reagent barcode scanner communication error, it 
+will optimize the communication protocol 
+5. Fault Change4: To avoid sample rack move over and put on the convex 
+platforms, which will let the sample rack can not normally trigger the rack 
+channel sensor, it will optimize the transport speed 
+6. Fault Change5: To avoid meeting some abnormal alignment, it will prompt 
+gripper need to home first
+
+[Page 18]
+7. Fault Change6: To avoid cuvette happen gripping collision in incubation 
+module measuring light hole, it will optimize gripper horizontal position 
+calculation formula of the incubation module measuring light hole 
+8. Fault Change7: To avoid cuvette happen gripping empty in dispersion unit 
+IO hole, it will optimize gripper vertical position calculation formula of the 
+dispersion unit IO hole 
+9. Fault Change8: After gripper auto alignment of incubation module, it will 
+auto calculate the manual alignment parameters, so gripper manual 
+alignment of incubation module will not see much deviation in installation 
+for CL-2600i finished auto alignment in factory 
+10. Fault Change9: reek and Romanian language translation errata 
+11. Fault Change10: Solved M980/M680 BS-Model and CLIA Model same 
+name chemistries (like CK-MB, MYO) can not be ordered in panels order 
+method 
+12. New function1: Operation software V01.00.07 + ServiceUser Tool 
+V01.00.19.1980, start to support CL-2600i database and BS-600M/BS-
+1000M database upgrade together to M680/M980 
+13. New function2: Start to support anti-vendor conflict between Mindray 
+machine and OEM machine.Notice: Mindray machine and OEM machine 
+can not cross use operation software, otherwise, it will alarm "999930503 
+incorrect vendor configuration" and need R&D provide the "authorization 
+code“ to unlock
+
+[Page 19]
+14. New function3: Start to support the new version 7# motor drive board 
+(BM40 Drive & detection board PCBA) 
+6) TN: CL-2600i&CL-2800i 7# motor drive board (BM40 
+Drive & detection board PCBA) is upgraded 
+1. Document No.: TSH-25004; Data: 2025-05 
+2. New version 7# motor drive board (BM40 Drive & detection board PCBA) 
+need to upgrade operation software more than V01.00.07 
+ 
+3. Notice： It need to upgrade operation software more than V01.00.07 for 
+the new version board, otherwise, DMN will alarm“ Driver detect board 
+Update failed", Operation software will show "Motor Drive Board 7 status 
+abnormal" in system status
+
+[Page 20]
+4. How to identify the new version 7# motor drive board (BM40 Drive & 
+detection board PCBA) 
+ 
+7) TN: CL-2600i&CL-2800i Maintenance Videos are 
+released 
+1. Document No.: TSH-25005; Data: 2025-05 
+2. CL-2600i&CL-2800i Maintenance Videos are released. They contain 25 sub-
+videos and 1 total video, please download them as needed. 
+Download Path: TIS→CL-2600i/CL-2800i→Model Database → Video
+
+[Page 21]
+
+
+[Page 22]
+4. Common tool 
+1) Superstar password 
+July ：07172550 
+2) Maintenance Kit list 
+Module 
+Order Number 
+Part Description 
+Applicable Range 
+CL-900i&CL-960i 
+033-000151-00 
+Manipulator Spring 
+This part is applied to After 
+EJK024 version analyzers,SN 
+start with(BK2/BK4) 
+115-087247-00 
+1-year maintenance 
+kit 
+This part is applied to After 
+EJK024 version analyzers,SN 
+start with(BK2/BK4) 
+CL-1000i&CL-1200i 
+115-035778-00 
+CL-1000i&1200i 
+Annual Maintenance 
+Kit 
+Before EHG024(2016.7),Serial 
+number(Before YQ-67000250/YR-
+6A000051) 
+115-040915-00 
+1-year maintenance 
+kit 
+After EHG025,Serial number(After 
+YQ-6A000572/YR-6A000051,W7-) 
+CL-2000i&CL-2200i 
+115-021947-00 
+CL-2000i&2200i 
+Accessory Kits 
+This part is applied to the old and 
+version 1 Machines, Before W5-
+6A000030. 
+115-040854-00 
+BM11 1-year 
+maintenance kit 
+This part is applied to the version 
+2 Machines, after W5-
+6A000030(Inclued); All of the W6 
+machines. 
+CL-2600i&CL-2800i 
+115-102602-00 
+CL-2600i semiyearly 
+Maintenance Kit 
+/ 
+CL-6000i 
+115-052383-00 
+CL-6000i Season 
+Maintenance Kit 
+/ 
+115-052382-01 
+CL-6000i semiyearly 
+Maintenance Kit 
+/ 
+CL-8000i 
+115-090517-00 
+CL-8000i semiyearly 
+Maintenance Kit 
+/
+
+[Page 23]
+3) Machine adjustment fixture kits List 
+Module 
+Order Number 
+Part Description 
+Applicable Range 
+CL-900i&CL-960i 
+115-038415-00 
+BM50 machine 
+adjustment fixture 
+kits 
+This part is applied to After 
+EJK024 version analyzers,SN 
+start with(BK2/BK4) 
+115-087228-00 
+BM51 machine 
+adjustment fixture 
+kits 
+This part is applied to After 
+EJK024 version analyzers,SN 
+start with(BK2/BK4) 
+CL-1000i&CL-1200i 
+115-042852-00 
+BM20 machine 
+adjustment fixture 
+kits 
+/ 
+CL-2000i&CL-2200i 
+115-042852-00 
+BM20 machine 
+adjustment fixture 
+kits 
+/ 
+CL-2600i&CL-2800i 
+115-102042-00 
+BM40 machine 
+adjustment fixture 
+kits 
+/ 
+CL-6000i 
+115-052182-01 
+BM60 machine 
+adjustment fixture 
+kitst 
+/ 
+CL-8000i 
+115-090755-00 
+BM80 machine 
+adjustment fixture 
+kits 
+/ 
+ 
+4) Recommended Spare Parts List  
+The recommended Spare Parts list has been updated. Please refer to it if 
+necessary. The path is as follows： 
+Tis/Model Database/Recommended Inventory List/XX model ecommended 
+Spare Parts List_EN_20250501
+
+[Page 24]
+
+
+[Page 25]
+5. Update history 
+Version Update time 
+Main content 
+Author 
+Remark 
+250701 
+2025-07-01 
+1. 
+Tips for CL-
+900i/2600i/6000i/8000i Series 
+Peristaltic Pump Tube 
+Replacement 
+2. 
+Tips for that materials cannot 
+be ordered 
+3. 
+Superstar Password for July 
+Henry、Kolin 
+Update 
+250603 
+2025-06-03 
+1. 
+Superstar Password for June 
+2. 
+CL-2600i Wake-On-Lan 
+verify tool 
+3. 
+CL-2600i series Operation 
+Software is upgraded to 
+V01.00.07 
+4. 
+CL-2600i series motor drive 
+board is upgraded 
+5. 
+CL-2600i series Maintenance 
+Videos are released 
+Dong、Kolin 
+Update 
+250501 
+2025-05-01 
+ 
+ 
+1. 
+Tips for CL-2600i reagent 
+Loading 
+2. 
+Tips for CL-2600i whole 
+machine tubes emptying  
+3. 
+Superstar Password for May 
+4. 
+Release the List of 
+Recommended Spare Parts 
+Dong、Kolin 
+Update 
+250402 
+2025-04-02 
+ 
+1. 
+Release the initial version 
+Kolin、Dong、Tony 
+Release
+
+## Monthly Technical Notice 20250801
+
+[Page 1]
+Monthly Technical Notice For CLIA
+
+[Page 2]
+Contents 
+1. 
+Field Service prompt ................................................................................................................................... 4 
+1) Substrate background RLU decreases ........................................................................................... 4 
+2) CL-2600i&CL-2800i model information updated ..................................................................... 5 
+3) CL-900i & CL-960i Tips for using the upgradetool .................................................................. 7 
+4) Tips for CL-2600i reagent Loading ................................................................................................. 9 
+5) Tips for CL-2600i whole machine tubes emptying .................................................................... 9 
+6) 【Invite open beta】CL-2600i Wake-On-Lan verify tool .................................................... 10 
+7) 
+Tips for CL-900i & CL-2600i & CL-6000i & CL-8000i Series Peristaltic Pump 
+Tube Replacement .............................................................................................................................. 11 
+8) 
+Tips for that materials cannot be ordered ................................................................... 12 
+9) 
+Tips for CL-2600i new Installation and Maintenance ................................................ 13 
+2. 
+Technical News .......................................................................................................................................... 14 
+1) TN download path： ........................................................................................................................ 14 
+2) TN:CL-900i & CL-960i Material optimization and software upgrade to V08.00.31..... 14 
+3) TN:CL-1000i & CL-1200i software upgrade to V01.02.35 ................................................... 15 
+4) TN:CL-2600i&CL-2800i Operation Software is upgraded to V01.00.06 ......................... 15 
+5) TN:CL-2600i&CL-2800i Operation Software is upgraded to V01.00.07 ......................... 16 
+6) TN: CL-2600i&CL-2800i 7# motor drive board (BM40 Drive & detection board PCBA) 
+is upgraded ............................................................................................................................................... 17 
+7) TN: CL-2600i&CL-2800i Maintenance Videos are released ................................................ 19 
+8) TN: CL-2600i&CL-2800i Operation Software is upgraded to V01.00.08 ........................ 19
+
+[Page 3]
+9) TN: CL-2600i&CL-2800i Operation Software is upgraded to V01.00.09 ........................ 20 
+10) TN: CL-2600i&CL-2800i Fluidic Parts and Hardware Parts have been changed ...... 20 
+11) TN：CL-1000i&1200i&2000i&2200iGrease and maintenance kit material changes
+ 
+20 
+12) TN：CL-8000i Series Operation Software upgrade to V01.01.25 ................................. 21 
+3. 
+Common tool ............................................................................................................................................. 22 
+1) Superstar password .......................................................................................................................... 22 
+2) Maintenance Kit list ........................................................................................................................... 22 
+3) Machine adjustment fixture kits List ............................................................................................ 23 
+4) Recommended Spare Parts List .................................................................................................... 23 
+4. 
+Update history ............................................................................................................................................ 25
+
+[Page 4]
+1. Field Service prompt 
+1) Substrate background RLU decreases 
+Case: Substrate background test failed. SD meets the requirement. But the average is less than 
+3000. 
+ 
+Reason: The R&D has added control measures to optimize the consistency between substrate 
+batches and between bottles. Under the new control measures, the substrate background is 
+reduced by about 500 compared with historical batches, and there is no significant difference 
+in signals within the RLU ranges involved in daily tests. 
+New lot: Substrates in batches 20240401/20240402/20240501/20240502 and above 20240505
+
+[Page 5]
+Impact Analysis: The substrates are mainly involved in the following scenarios: 
+1. Customer routine tests (sample 、calibration and QC): Except for background test, there is 
+no significant difference in other signals, so there is no significant impact on the reagent 
+performance. There is no sense to switch the substrate batches. 
+2. Installation and alignment: The impact of the installation and calibration report. The 
+background value of some instruments is lower than 3000 (about 2100~6000). 
+3. Instrument effect check: Only a few CL-900i series instruments will prompt that the result is 
+lower than 2500. 
+Follow-up measures: Upgrade the software and update the substrate background RLU range 
+to avoid false alarms. At that time, we will release  TN to all engineers. 
+2) CL-2600i&CL-2800i model information updated 
+1. Many countries will have a lot of CL-2600i new installations，new add a installation training 
+PPT which has more step pictures and installation connection diagrams.
+
+[Page 6]
+Download Path: TIS→CL-2600i→Model Database →Training Materials 
+ 
+2. CL-2600i has launched nearly a year and has a lot of work tips from global different 
+countries. These work tips are divided to different service scenarios and can be quickly 
+searched 
+Download Path: TIS→CL-2600i→Model Database →Training Materials
+
+[Page 7]
+3) CL-900i & CL-960i Tips for using the upgradetool 
+Case: The customer uses a new 900i (After EJK024 version). After the engineer upgrades the 
+software, the software pup-up the following error when entering the software:“Model checking 
+failed，please select CL-900i……“That is, model identification error 
+ 
+Reason: There is a Bug in CL-900i series upgradetool ： Click [No Select] and then click [Select 
+All] will upgrade the kernel version of the main control board. If you select an incorrect model at 
+this time, The tool will upgrade the main control board to an incorrect version，and then the 
+instrument cannot be correctly verified and cannot be used normally.
+
+[Page 8]
+Solution：If you encounter problems with misidentification, proceed as follows: 
+a 
+Confirm the software version, only the version before 08.00/01.31 will have this problem; 
+b 
+Keep the original software version and open upgradetool. 
+c 
+Select the correct instrument version; 
+d 
+Click "No select" and then click "select all" 
+e 
+Download and wait for the upgrade to complete 
+Tip1 : CL-900i version distinction 
+ 
+SN：Before EJK024:Start with BB1/BC1; After EJK024: : Start with BK2/BK4/BK7 
+Appearance: 
+ Before EJK024 ：substrate cover is light. After EJK024 :substrate cover is dark. 
+Tip 2：In version 08.00/01.31, software has fixed this bug, no matter how to select and click,
+
+[Page 9]
+upgrade tool will no longer change the kernel version 
+4) Tips for CL-2600i reagent Loading 
+CL-2600i The distance between Reagent Preprocessor and Reagent carousel cover sensor need 
+to >5cm, Otherwise, it will influence the reagent loading function 
+ 
+5) Tips for CL-2600i whole machine tubes emptying  
+CL-2600i if machine stopped or power off more than 2 weeks, please empty the whole machine 
+tubes in time
+
+[Page 10]
+6) 【Invite open beta】CL-2600i Wake-On-Lan verify tool  
+If CL-2600i/M680/M980/other select an arm monitor, the machine PC need to put in the 
+machine, this means that the machine PC need to power on with the start button.  
+But it need to set the machine PC WOL(Wake-On-Lan) settings before using the start button, 
+Due to different countries have different brand and model PC, so the WOL settings maybe is a 
+hard work or need spend so much time. 
+I have found a Wake-On-Lan verify tool which can verify machine PC WOL settings before 
+installation, but I am not very sure it is suitable for your local distributors machine PC, pls help me 
+confirm with your local distributor. 
+Notice: this is not emergency, pls do it when you have time. After checking, pls return some on-
+site information, like 
+1) Local PC brand and model picture; 
+2) Local PC windows OS version 
+3) Local PC WOL setting pictures 
+4）Can this special tool wake up your local machine computer？
+
+[Page 11]
+7) Tips for CL-900i & CL-2600i & CL-6000i & CL-8000i Series 
+Peristaltic Pump Tube Replacement 
+For CL-900i (EJK024) & CL-2600i & CL-6000i & CL-8000i Series, which has waste probe for 
+draining waste liquid from cuvette via peristaltic pump, the tube of waste probe should be 
+connected following the pictures below: 
+   
+ 
+Reason: Since waste liquid go through the waste probe tube contains high concentration of 
+magnetic beads, and the internal diameter of Y connector is smaller than the tube, the more 
+connectors the waste liquid flow go through, the higher risk of clogging will be there in the tube. 
+Potential Influence: 
+1. Easy to get dispersion aspirating tubes clogged and alarming “Daily clean failed”; 
+2. Slightly clogging will not detected by daily clean, but this kind of random clogging will cause 
+unstable flow of dispersion aspirating, which might have effect on the test result values. 
+Mark: CL-900i (EJK024): SN start with “BK”
+
+[Page 12]
+8) Tips for that materials cannot be ordered 
+The following materials cannot be ordered due to customs export control. Please handle them as 
+reminded: 
+1.For grease, please purchase the recommended materials locally. 
+2.For the maintenance package, ,the R&D is optimizing the configuration of the maintenance kit. 
+The new number is expected to take effect in mid-July. In case of urgent demand, please order 
+the sub-materials in the kit separately. 
+3. For the cushion for conducting heat，Alternative solutions are under discussion and we will 
+update the progress in a timely manner via email 
+The affected materials are as follows： 
+ 
+Order 
+Number 
+Part 
+Description 
+Applicable Range 
+Part Number 
+Part Description 
+Qty 
+099-
+000104-00 
+lubricant 
+brown 40g per 
+bottle 
+All 
+Brand: Japan THK 
+Model: AFB-LF Grease 
+Contact information for THK Global sales： 
+https://www.thk.com/jp/en/company/overseas_base/ 
+099-
+000341-00 
+Linear motor 
+grease 2g/EA 
+All 
+115-
+035778-00 
+CL-
+1000i&1200i  
+Annual 
+Maintenance  
+Kit 
+Before 
+EHG024(2016.7),Serial 
+number(Before YQ-
+67000250/YR-
+6A000051) 
+082-001324-00 
+MS Peristaltic Pump Tubing 
+8 
+115-024096-00 
+MS Aspirating Needle Cleaning 
+Tool 
+1 
+115-033308-00 
+Needles and Tubings for M.D. 
+Aspirating 
+1 
+033-000151-00 
+Manipulator Spring 
+2 
+801-BA80-00047-
+00 
+1ml Sryinge 
+1 
+115-073958-01 
+Substrate pierce needle assembly 
+2 
+0000-10-10916 
+Acupuncture Needle 
+2 
+099-000104-00 
+lubricant brown 40g per bottle 
+1 
+095-002872-00 
+magnet separate pass needle tool 
+2 
+115-
+040915-00 
+CL-
+1000i&1200i  
+Annual 
+After EHG025,Serial 
+number(After YQ-
+082-002512-00 
+MS Peristaltic Pump Tubing 
+8 
+115-024096-00 
+MS Aspirating Needle Cleaning 
+Tool 
+1
+
+[Page 13]
+Maintenance  
+Kit (BM20) 
+6A000572/YR-
+6A000051,W7-) 
+115-042833-00 
+Short Needles and Tubings for 
+M.D. Aspirating 
+1 
+033-000151-00 
+Manipulator Spring 
+2 
+801-BA80-00047-
+00 
+1ml Sryinge 
+1 
+115-073958-01 
+Substrate pierce needle assembly 
+2 
+0000-10-10916 
+Acupuncture Needle 
+2 
+099-000104-00 
+lubricant brown 40g per bottle 
+1 
+095-002872-00 
+magnet separate pass needle tool 
+2 
+115-
+040854-00 
+CL-2000i  
+Annual 
+Maintenance  
+Kit(Ver.B) 
+This part is applied to 
+the version 2 
+Machines, after W5-
+6A000030(Included); 
+All of the W6 
+machines. 
+082-002512-00 
+Pump Tubing ID 1.59mm 
+dist=90mm  
+4 
+115-040892-00 
+needle and tubing for aspirating 
+1 
+095-002872-00 
+magnet separate pass needle tool 
+2 
+033-000151-00 
+Manipulator Spring 
+2 
+115-024096-00 
+MS Aspirating Needle Cleaning 
+Tool 
+1 
+0000-10-10916 
+Acupuncture Needle 
+4 
+099-000104-00 
+lubricant brown 40g per bottle 
+1 
+115-073958-01 
+Substrate pierce needle assembly 
+2 
+047-
+021328-00 
+cushion for 
+conducting 
+heat 
+CL-900i 
+The solution is in progress 
+9)  Tips for CL-2600i new Installation and Maintenance 
+Please use the latest version operation software V01.00.09
+
+[Page 14]
+2. Technical News 
+1) TN download path： 
+Please log in to the TIS platform to download TN， 
+TIS：https://tis.mindray.com/#/home  
+The CL-900i series is used as an example. The path to download TN is as follows：
+ModelDatabase/Immunoassay/ BM51International(CL-900i)/TN 
+ 
+2) TN:CL-900i & CL-960i Material optimization and software 
+upgrade to V08.00.31 
+1. Document No.:TSH-25004; Data: 2025-02-07 
+2. The liquid detection board is upgraded to improve the detection of the status of the 
+dispersion inlet tubing and reduce the error rate; 
+3. New software added Polish language support 
+4. Fixed the upgradetool usage problem; 
+5. Fixed an issue where some text could not be displayed properly due to untranslated text
+
+[Page 15]
+3) TN:CL-1000i & CL-1200i software upgrade to V01.02.35 
+1. Document No.: TSH-25009; Data: 2025-02-10 
+2. New software added Polish language support 
+3. Fixed an issue where some text could not be displayed properly due to untranslated text 
+4) TN:CL-2600i&CL-2800i Operation Software is upgraded to 
+V01.00.06 
+1. Document No.: TSH-25003; Data: 2025-02-12 
+2. Repair the problem, if machine PC installed some three-part software, when restart the 
+operation software, it maybe can not normally open the operation software with alarm 
+“Unable to position program input point sqlite3_key in dynamic link library” 
+3. Repair the problem, if machine PC set to buddhist calendar, it will auto delete machine log 
+"Datalog" in next day 
+4. Avoid that the sample probe clog or collide with a cuvette when aspirating in dilution 
+position of the pretreatment chemistries, 
+5. : When "Engineer Installation Prime" procedure priming times count to 0, old software 
+willrestore to default value which looks like not start prime, the new software will keep 0. 
+6. Add a procedure "Engineer Maintain Substrate Tubes". When substrate tubes meet 
+contamination, it can use this procedure to wash and re-prime substrate tubes. 
+7. Start to support Polish, Greek, and Romanian language 
+8. DMN support to show system version number which is related to operation software version 
+V01.00.06
+
+[Page 16]
+9. Support to see Alarm Details about Cause and Solution 
+5) TN:CL-2600i&CL-2800i Operation Software is upgraded to 
+V01.00.07 
+1. Document No.: TSH-25004; Data: 2025-05 
+2. Fault Change1: To avoid the first value of dark count greater than 350, it will wait more 1 
+minute before reading the dark count values 
+3. Fault Change2: Delete non-real FY2 sensor diagnosis in SDM diagnosis 
+4. Fault Change3: To reduce reagent barcode scanner communication error, it will optimize the 
+communication protocol 
+5. Fault Change4: To avoid sample rack move over and put on the convex platforms, which will 
+let the sample rack can not normally trigger the rack channel sensor, it will optimize the 
+transport speed 
+6. Fault Change5: To avoid meeting some abnormal alignment, it will prompt gripper need to 
+home first 
+7. Fault Change6: To avoid cuvette happen gripping collision in incubation module measuring 
+light hole, it will optimize gripper horizontal position calculation formula of the incubation 
+module measuring light hole 
+8. Fault Change7: To avoid cuvette happen gripping empty in dispersion unit IO hole, it will 
+optimize gripper vertical position calculation formula of the dispersion unit IO hole 
+9. Fault Change8: After gripper auto alignment of incubation module, it will auto calculate the 
+manual alignment parameters, so gripper manual alignment of incubation module will not
+
+[Page 17]
+see much deviation in installation for CL-2600i finished auto alignment in factory 
+10. Fault Change9: reek and Romanian language translation errata 
+11. Fault Change10: Solved M980/M680 BS-Model and CLIA Model same name chemistries (like 
+CK-MB, MYO) can not be ordered in panels order method 
+12. New function1: Operation software V01.00.07 + ServiceUser Tool V01.00.19.1980, start to 
+support CL-2600i database and BS-600M/BS-1000M database upgrade together to 
+M680/M980 
+13. New function2: Start to support anti-vendor conflict between Mindray machine and OEM 
+machine.Notice: Mindray machine and OEM machine can not cross use operation software, 
+otherwise, it will alarm "999930503 incorrect vendor configuration" and need R&D provide 
+the "authorization code“ to unlock 
+14. New function3: Start to support the new version 7# motor drive board (BM40 Drive & 
+detection board PCBA) 
+6) TN: CL-2600i&CL-2800i 7# motor drive board (BM40 Drive & 
+detection board PCBA) is upgraded 
+1. Document No.: TSH-25004; Data: 2025-05 
+2. New version 7# motor drive board (BM40 Drive & detection board PCBA) need to upgrade 
+operation software more than V01.00.07
+
+[Page 18]
+3. Notice： It need to upgrade operation software more than V01.00.07 for the new version 
+board, otherwise, DMN will alarm“ Driver detect board Update failed", Operation software will 
+show "Motor Drive Board 7 status abnormal" in system status 
+ 
+ 
+4. How to identify the new version 7# motor drive board (BM40 Drive & detection board PCBA)
+
+[Page 19]
+7) TN: CL-2600i&CL-2800i Maintenance Videos are released 
+1. Document No.: TSH-25005; Data: 2025-05 
+2. CL-2600i&CL-2800i Maintenance Videos are released. They contain 25 sub-videos and 1 
+total video, please download them as needed. 
+Download Path: TIS→CL-2600i/CL-2800i→Model Database → Video 
+ 
+8) TN: CL-2600i&CL-2800i Operation Software is upgraded to 
+V01.00.08 
+1. Document No.: A-TSH-25009-CL-2600i&CL-2800i; Data: 2025-07 
+2. There are not any changes for CLIA model in this version operation software. Only change for
+
+[Page 20]
+BS model, please check BS model operation software TN. 
+9) TN: CL-2600i&CL-2800i Operation Software is upgraded to 
+V01.00.09 
+1. Document No.: A-TSH-25014-CL-2600i&CL-2800i; Data: 2025-07 
+2. Support "Dispersion Dispense Tubes Maintenance" new function 
+3. Support "Substrate Background Setup" new function 
+4. Support adding 3 component reagents in the second-step of two step chemistry 
+10) 
+TN: CL-2600i&CL-2800i Fluidic Parts and Hardware Parts have 
+been changed 
+1.  Document No.: A-TSH-25018-CL-2600i&CL-2800i; Data: 2025-08 
+2. Dispersion Unit dispensing valves SV02/SV03/SV04/SV05/SV06 have changed to new 
+version 
+3. Clog sensors PS01/PS02 have changed to new version 
+4. Reagent Refrigeration Board has changed to new version 
+11) 
+TN：CL-1000i&1200i&2000i&2200iGrease and maintenance 
+kit material changes 
+1. Document No.: A-TSH-25013/ A-TSH-25016; Data: 2025-07-23 
+2. Remove the grease. Please refer to the recommended model for local purchase 
+3. Remove the lubricating grease from the maintenance kit and adjust the order number. 
+Pleaseplace the order with the new number.
+
+[Page 21]
+12) 
+TN：CL-8000i Series Operation Software upgrade to V01.01.25 
+1. Document No.: A-TSH-25012; Data: 2025-07-14 
+2. 【Probe Wash Flow and Sensor Test】 function added on Engineer Software, after doing 
+preparation according to the tips mentioned on software, the following test could be done by 
+ONE-KEY click. 
+3. 【Auto Prime Wash Buffer 】function added, after doing preparation according to the tips 
+mentioned on software, the degasser, sample probe/reagent probe washing and dispersion 
+dispensing tube prime could be done by ONE-KEY click. 
+4. Some Function optimization and bug fix，For detailed information, please refer to TN
+
+[Page 22]
+3. Common tool 
+1) Superstar password 
+August ：08830400 
+2) Maintenance Kit list 
+Module 
+Order Number 
+Part Description 
+Applicable Range 
+CL-900i&CL-960i 
+033-000151-00 
+Manipulator Spring 
+This part is applied to After 
+EJK024 version analyzers,SN 
+start with(BK2/BK4) 
+115-087247-00 
+1-year maintenance 
+kit 
+This part is applied to After 
+EJK024 version analyzers,SN 
+start with(BK2/BK4) 
+CL-1000i&CL-1200i 
+115-035778-01 
+CL-1000i&1200i 
+Annual Maintenance 
+Kit 
+Before EHG024(2016.7),Serial 
+number(Before YQ-67000250/YR-
+6A000051) 
+115-040915-01 
+1-year maintenance 
+kit 
+After EHG025,Serial number(After 
+YQ-6A000572/YR-6A000051,W7-) 
+CL-2000i&CL-2200i 
+115-021947-00 
+CL-2000i&2200i 
+Accessory Kits 
+This part is applied to the old and 
+version 1 Machines, Before W5-
+6A000030. 
+115-040854-01 
+BM11 1-year 
+maintenance kit 
+This part is applied to the version 
+2 Machines, after W5-
+6A000030(Inclued); All of the W6 
+machines. 
+CL-2600i&CL-2800i 
+115-102602-00 
+CL-2600i semiyearly 
+Maintenance Kit 
+/ 
+CL-6000i 
+115-052383-00 
+CL-6000i Season 
+Maintenance Kit 
+/ 
+115-052382-01 
+CL-6000i semiyearly 
+Maintenance Kit 
+/ 
+CL-8000i 
+115-090517-00 
+CL-8000i semiyearly 
+Maintenance Kit 
+/
+
+[Page 23]
+3) Machine adjustment fixture kits List 
+Module 
+Order Number 
+Part Description 
+Applicable Range 
+CL-900i&CL-960i 
+115-038415-00 
+BM50 machine 
+adjustment fixture 
+kits 
+This part is applied to After 
+EJK024 version analyzers,SN 
+start with(BK2/BK4) 
+115-087228-00 
+BM51 machine 
+adjustment fixture 
+kits 
+This part is applied to After 
+EJK024 version analyzers,SN 
+start with(BK2/BK4) 
+CL-1000i&CL-1200i 
+115-042852-00 
+BM20 machine 
+adjustment fixture 
+kits 
+/ 
+CL-2000i&CL-2200i 
+115-042852-00 
+BM20 machine 
+adjustment fixture 
+kits 
+/ 
+CL-2600i&CL-2800i 
+115-102042-00 
+BM40 machine 
+adjustment fixture 
+kits 
+/ 
+CL-6000i 
+115-052182-01 
+BM60 machine 
+adjustment fixture 
+kitst 
+/ 
+CL-8000i 
+115-090755-00 
+BM80 machine 
+adjustment fixture 
+kits 
+/ 
+ 
+4) Recommended Spare Parts List  
+The recommended Spare Parts list has been updated. Please refer to it if necessary. The path is as 
+follows： 
+Tis/Model Database/Recommended Inventory List/XX model ecommended Spare Parts 
+List_EN_20250501
+
+[Page 24]
+
+
+[Page 25]
+4. Update history 
+Version Update time 
+Main content 
+Author 
+Remark 
+250801 
+2025-08-01 
+1. 
+TN: CL-2600i&CL-2800i Operation Software is 
+upgraded to V01.00.08 
+2. 
+TN: CL-2600i&CL-2800i Operation Software is 
+upgraded to V01.00.09 
+3. 
+TN: CL-2600i&CL-2800i Fluidic Parts and 
+Hardware Parts have been changed 
+4. 
+TN: CL-1000i&2000i Series Grease and 
+maintenance kit material changes 
+5. 
+TN: CL-8000i Series Operation Software 
+upgrade to V01.01.25 
+6. 
+Tips for CL-2600i new Installation and 
+Maintenance 
+7. 
+Superstar Password Update 
+Dong、
+Kolin 
+Update 
+250701 
+2025-07-01 
+8. 
+Tips for CL-900i/2600i/6000i/8000i Series 
+Peristaltic Pump Tube Replacement 
+9. 
+Tips for that materials cannot be ordered 
+10. Superstar Password for July 
+Henry、
+Kolin 
+Update 
+250603 
+2025-06-03 
+1. 
+Superstar Password for June 
+2. 
+CL-2600i Wake-On-Lan verify tool 
+3. 
+CL-2600i series Operation Software is 
+upgraded to V01.00.07 
+4. 
+CL-2600i series motor drive board is upgraded 
+5. 
+CL-2600i series Maintenance Videos are 
+released 
+Dong、
+Kolin 
+Update 
+250501 
+2025-05-01 
+ 
+ 
+1. 
+Tips for CL-2600i reagent Loading 
+2. 
+Tips for CL-2600i whole machine tubes 
+emptying  
+3. 
+Superstar Password for May 
+4. 
+Release the List of Recommended Spare Parts 
+Dong、
+Kolin 
+Update 
+250402 
+2025-04-02 
+ 
+1. 
+Release the initial version 
+Kolin、
+Dong、
+Tony 
+Release
+
+## Monthly Technical Notice 20251001
+
+[Page 1]
+Monthly Technical Notice For CLIA
+
+[Page 2]
+Contents
+1. Field Service prompt.................................................................................................................................................4
+1) Substrate background RLU decreases.............................................................................................4
+2) CL-2600i&CL-2800i model information updated.......................................................................5
+3) CL-900i & CL-960i Tips for using the upgradetool....................................................................7
+4) Tips for CL-2600i reagent Loading...................................................................................................9
+5) Tips for CL-2600i whole machine tubes emptying.....................................................................9
+6) 【Invite open beta】CL-2600i Wake-On-Lan verify tool.....................................................10
+7) Tips for CL-900i & CL-2600i & CL-6000i & CL-8000i Series Peristaltic Pump
+Tube Replacement.................................................................................................................................11
+8) Tips for that materials cannot be ordered.........................................................................12
+9)
+Tips for CL-2600i new Installation and Maintenance..................................................14
+10) Usage Tips for CL-1000i&2000i Series Maintenance Kits.......................................14
+11) Tips for Immune software version.......................................................................................15
+2. Technical News........................................................................................................................................................ 16
+1) TN download path：...........................................................................................................................16
+2) TN:CL-900i & CL-960i Material optimization and software upgrade to V08.00.31......16
+3) TN:CL-1000i & CL-1200i software upgrade to V01.02.35.....................................................17
+4) TN:CL-2600i&CL-2800i Operation Software is upgraded to V01.00.06...........................17
+5) TN:CL-2600i&CL-2800i Operation Software is upgraded to V01.00.07...........................18
+6) TN: CL-2600i&CL-2800i 7# motor drive board (BM40 Drive & detection board PCBA)
+is upgraded..................................................................................................................................................19
+
+[Page 3]
+7) TN: CL-2600i&CL-2800i Maintenance Videos are released..................................................21
+8) TN: CL-2600i&CL-2800i Operation Software is upgraded to V01.00.08..........................21
+9) TN: CL-2600i&CL-2800i Operation Software is upgraded to V01.00.09..........................22
+10) TN: CL-2600i&CL-2800i Fluidic Parts and Hardware Parts have been changed.........22
+11) TN：CL-1000i&1200i&2000i&2200iGrease and maintenance kit material changes.22
+12) TN：CL-8000i Series Operation Software upgrade to V01.01.25.................................... 23
+13) TN：CL-8000i Operating Software for Russia Only Released............................................23
+3. Common tool........................................................................................................................................................... 24
+1) Superstar password............................................................................................................................. 24
+2) Maintenance Kit list..............................................................................................................................24
+3) Machine adjustment fixture kits List...............................................................................................25
+4) Recommended Spare Parts List.......................................................................................................25
+4. Update history..........................................................................................................................................................27
+
+[Page 4]
+1. Field Service prompt
+1) Substrate background RLU decreases
+Case: Substrate background test failed. SD meets the requirement. But the average is less than
+3000.
+Reason: The R&D has added control measures to optimize the consistency between substrate
+batches and between bottles. Under the new control measures, the substrate background is
+reduced by about 500 compared with historical batches, and there is no significant difference
+in signals within the RLU ranges involved in daily tests.
+New
+lot:
+Substrates
+in
+batches
+20240401/20240402/20240501/20240502
+and
+above
+20240505
+
+[Page 5]
+Impact Analysis: The substrates are mainly involved in the following scenarios:
+1.
+Customer routine tests (sample 、calibration and QC): Except for background test, there is no
+significant difference in other signals, so there is no significant impact on the reagent
+performance. There is no sense to switch the substrate batches.
+2.
+Installation and alignment: The impact of the installation and calibration report. The
+background value of some instruments is lower than 3000 (about 2100~6000).
+3.
+Instrument effect check: Only a few CL-900i series instruments will prompt that the result is
+lower than 2500.
+Follow-up measures: Upgrade the software and update the substrate background RLU range
+to avoid false alarms. At that time, we will release
+TN to all engineers.
+2) CL-2600i&CL-2800i model information updated
+1.
+Many countries will have a lot of CL-2600i new installations，new add a installation training
+PPT which has more step pictures and installation connection diagrams.
+
+[Page 6]
+Download Path: TIS→CL-2600i→Model Database →Training Materials
+2.
+CL-2600i has launched nearly a year and has a lot of work tips from global different countries.
+These work tips are divided to different service scenarios and can be quickly searched
+Download Path: TIS→CL-2600i→Model Database →Training Materials
+
+[Page 7]
+3) CL-900i & CL-960i Tips for using the upgradetool
+Case: The customer uses a new 900i (After EJK024 version). After the engineer upgrades the
+software, the software pup-up the following error when entering the software:“Model checking
+failed，please select CL-900i……“That is, model identification error
+Reason: There is a Bug in CL-900i series upgradetool ：Click [No Select] and then click [Select All]
+will upgrade the kernel version of the main control board. If you select an incorrect model at this
+time, The tool will upgrade the main control board to an incorrect version，and then the
+instrument cannot be correctly verified and cannot be used normally.
+
+[Page 8]
+Solution：If you encounter problems with misidentification, proceed as follows:
+a
+Confirm the software version, only the version before 08.00/01.31 will have this problem;
+b
+Keep the original software version and open upgradetool.
+c
+Select the correct instrument version;
+d
+Click "No select" and then click "select all"
+e
+Download and wait for the upgrade to complete
+Tip1 : CL-900i version distinction
+SN：Before EJK024:Start with BB1/BC1; After EJK024: : Start with BK2/BK4/BK7
+Appearance:
+Before EJK024 ：substrate cover is light. After EJK024 :substrate cover is dark.
+Tip 2：In version 08.00/01.31, software has fixed this bug, no matter how to select and click,
+
+[Page 9]
+upgrade tool will no longer change the kernel version
+4) Tips for CL-2600i reagent Loading
+CL-2600i The distance between Reagent Preprocessor and Reagent carousel cover sensor need
+to >5cm, Otherwise, it will influence the reagent loading function
+5) Tips for CL-2600i whole machine tubes emptying
+CL-2600i if machine stopped or power off more than 2 weeks, please empty the whole machine
+tubes in time
+
+[Page 10]
+6) 【Invite open beta】CL-2600i Wake-On-Lan verify tool
+If CL-2600i/M680/M980/other select an arm monitor, the machine PC need to put in the machine,
+this means that the machine PC need to power on with the start button.
+But it need to set the machine PC WOL(Wake-On-Lan) settings before using the start button, Due
+to different countries have different brand and model PC, so the WOL settings maybe is a hard
+work or need spend so much time.
+I have found a Wake-On-Lan verify tool which can verify machine PC WOL settings before
+installation, but I am not very sure it is suitable for your local distributors machine PC, pls help me
+confirm with your local distributor.
+Notice: this is not emergency, pls do it when you have time. After checking, pls return some
+on-site information, like
+1) Local PC brand and model picture;
+2) Local PC windows OS version
+3) Local PC WOL setting pictures
+4）Can this special tool wake up your local machine computer？
+
+[Page 11]
+7) Tips for CL-900i & CL-2600i & CL-6000i & CL-8000i Series
+Peristaltic Pump Tube Replacement
+For CL-900i (EJK024) & CL-2600i & CL-6000i & CL-8000i Series, which has waste probe for
+draining waste liquid from cuvette via peristaltic pump, the tube of waste probe should be
+connected following the pictures below:
+Reason: Since waste liquid go through the waste probe tube contains high concentration of
+magnetic beads, and the internal diameter of Y connector is smaller than the tube, the more
+connectors the waste liquid flow go through, the higher risk of clogging will be there in the tube.
+Potential Influence:
+1.
+Easy to get dispersion aspirating tubes clogged and alarming “Daily clean failed”;
+2.
+Slightly clogging will not detected by daily clean, but this kind of random clogging will cause
+unstable flow of dispersion aspirating, which might have effect on the test result values.
+Mark: CL-900i (EJK024): SN start with “BK”
+
+[Page 12]
+8) Tips for that materials cannot be ordered
+The following materials cannot be ordered due to customs export control. Please handle them as
+reminded:
+1.For grease, please purchase the recommended materials locally.
+2.For the maintenance package, ,the R&D is optimizing the configuration of the maintenance kit.
+The new number is expected to take effect in mid-July. In case of urgent demand, please order the
+sub-materials in the kit separately.
+3. For the cushion for conducting heat，Alternative solutions are under discussion and we will
+update the progress in a timely manner via email
+The affected materials are as follows：
+Order
+Number
+Part
+Description
+Applicable Range
+Part Number
+Part Description
+Qty
+099-000104-00
+lubricant brown
+40g per bottle
+All
+Brand: Japan THK
+Model: AFB-LF Grease
+Contact information for THK Global sales：
+https://www.thk.com/jp/en/company/overseas_base/
+099-000341-00
+Linear motor
+grease 2g/EA
+All
+115-035778-00
+CL-1000i&1200i
+Annual
+Maintenance
+Kit
+Before EHG024(2016.7),Serial
+number(Before
+YQ-67000250/YR-6A000051)
+082-001324-00
+MS Peristaltic
+Pump Tubing
+8
+115-024096-00
+MS Aspirating
+Needle Cleaning
+Tool
+1
+115-033308-00
+Needles and
+Tubings for M.D.
+Aspirating
+1
+033-000151-00
+Manipulator Spring
+2
+801-BA80-00047-00
+1ml Sryinge
+1
+115-073958-01
+Substrate pierce
+needle assembly
+2
+0000-10-10916
+Acupuncture
+Needle
+2
+099-000104-00
+lubricant brown 40g
+per bottle
+1
+
+[Page 13]
+095-002872-00
+magnet separate
+pass needle tool
+2
+115-040915-00
+CL-1000i&1200i
+Annual
+Maintenance
+Kit (BM20)
+After EHG025,Serial number(After
+YQ-6A000572/YR-6A000051,W7-)
+082-002512-00
+MS Peristaltic
+Pump Tubing
+8
+115-024096-00
+MS Aspirating
+Needle Cleaning
+Tool
+1
+115-042833-00
+Short Needles and
+Tubings for M.D.
+Aspirating
+1
+033-000151-00
+Manipulator Spring
+2
+801-BA80-00047-00
+1ml Sryinge
+1
+115-073958-01
+Substrate pierce
+needle assembly
+2
+0000-10-10916
+Acupuncture
+Needle
+2
+099-000104-00
+lubricant brown 40g
+per bottle
+1
+095-002872-00
+magnet separate
+pass needle tool
+2
+115-040854-00
+CL-2000i
+Annual
+Maintenance
+Kit(Ver.B)
+This part is applied to the version
+2 Machines, after
+W5-6A000030(Included); All of
+the W6 machines.
+082-002512-00
+Pump Tubing ID
+1.59mm dist=90mm
+4
+115-040892-00
+needle and tubing
+for aspirating
+1
+095-002872-00
+magnet separate
+pass needle tool
+2
+033-000151-00
+Manipulator Spring
+2
+115-024096-00
+MS Aspirating
+Needle Cleaning
+Tool
+1
+0000-10-10916
+Acupuncture
+Needle
+4
+099-000104-00
+lubricant brown 40g
+per bottle
+1
+115-073958-01
+Substrate pierce
+needle assembly
+2
+047-021328-00
+cushion for
+conducting
+heat
+CL-900i
+The solution is in progress
+
+[Page 14]
+9)
+Tips for CL-2600i new Installation and Maintenance
+Please use the latest version operation software V01.00.09
+10)
+Usage Tips for CL-1000i&2000i Series Maintenance Kits
+The CL-1000i and 2000i series each have two types of maintenance kits. The key difference is the
+peristaltic pump tube. If used incorrectly, it will lead to a mismatch between the pump and the
+tube, which will affect the accuracy of the magnetic dispersion aspirate flow and cause negative
+maintenance effects.
+The old version has gray limit blocks, while the new version has blue limit blocks, and the tube
+diameter is relatively thick
+Please be sure to check the instrument serial number to ensure that the model of the maintenance
+
+[Page 15]
+kits matches. The range of application of the maintenance kits is shown in the table below：
+Order Number
+Part Description
+Applicable Range
+115-035778-01
+CL-1000i&1200i Annual Maintenance Kit
+CL-1000i&CL-1200i
+SN：(Before YQ-6A000572/YR-6A000051)
+115-040915-01
+CL-1000i&1200i Annual Maintenance Kit (BM20)
+CL-1000i&CL-1200i
+SN：After YQ-6A000572/YR-6A000051,
+start with W7- and BG-)
+115-021947-00
+CL-2000i&2200i Annual Maintenance Kit
+CL-2000i&CL-2200i
+SN：(start with YB- and YD-)
+115-040854-01
+CL-2000i Annual Maintenance Kit(Ver.B)
+CL-2000i&CL-2200i
+SN：(start with W5- and W6-)
+11)
+Tips for Immune software version
+Due to regulatory requirements, some software has Russian-specific versions.Please note to select
+the correct version
+For the Russian region, please use Russian-specifc operating software.
+For other regions（non-Russian ）, please use operation software.
+
+[Page 16]
+2. Technical News
+1) TN download path：
+Please log in to the TIS platform to download TN，
+TIS：https://tis.mindray.com/#/home
+The CL-900i series is used as an example. The path to download TN is as follows：
+ModelDatabase/Immunoassay/ BM51International(CL-900i)/TN
+2) TN:CL-900i & CL-960i Material optimization and software
+upgrade to V08.00.31
+1.
+Document No.:TSH-25004; Data: 2025-02-07
+2.
+The liquid detection board is upgraded to improve the detection of the status of the
+dispersion inlet tubing and reduce the error rate;
+3.
+New software added Polish language support
+4.
+Fixed the upgradetool usage problem;
+5.
+Fixed an issue where some text could not be displayed properly due to untranslated text
+
+[Page 17]
+3) TN:CL-1000i & CL-1200i software upgrade to V01.02.35
+1.
+Document No.: TSH-25009; Data: 2025-02-10
+2.
+New software added Polish language support
+3.
+Fixed an issue where some text could not be displayed properly due to untranslated text
+4) TN:CL-2600i&CL-2800i Operation Software is upgraded to
+V01.00.06
+1.
+Document No.: TSH-25003; Data: 2025-02-12
+2.
+Repair the problem, if machine PC installed some three-part software, when restart the
+operation software, it maybe can not normally open the operation software with alarm
+“Unable to position program input point sqlite3_key in dynamic link library”
+3.
+Repair the problem, if machine PC set to buddhist calendar, it will auto delete machine log
+"Datalog" in next day
+4.
+Avoid that the sample probe clog or collide with a cuvette when aspirating in dilution position
+of the pretreatment chemistries,
+5.
+: When "Engineer Installation Prime" procedure priming times count to 0, old software will
+restore to default value which looks like not start prime, the new software will keep 0.
+6.
+Add a procedure "Engineer Maintain Substrate Tubes". When substrate tubes meet
+contamination, it can use this procedure to wash and re-prime substrate tubes.
+7.
+Start to support Polish, Greek, and Romanian language
+8.
+DMN support to show system version number which is related to operation software version
+V01.00.06
+
+[Page 18]
+9.
+Support to see Alarm Details about Cause and Solution
+5) TN:CL-2600i&CL-2800i Operation Software is upgraded to
+V01.00.07
+1.
+Document No.: TSH-25004; Data: 2025-05
+2.
+Fault Change1: To avoid the first value of dark count greater than 350, it will wait more 1
+minute before reading the dark count values
+3.
+Fault Change2: Delete non-real FY2 sensor diagnosis in SDM diagnosis
+4.
+Fault Change3: To reduce reagent barcode scanner communication error, it will optimize the
+communication protocol
+5.
+Fault Change4: To avoid sample rack move over and put on the convex platforms, which will
+let the sample rack can not normally trigger the rack channel sensor, it will optimize the
+transport speed
+6.
+Fault Change5: To avoid meeting some abnormal alignment, it will prompt gripper need to
+home first
+7.
+Fault Change6: To avoid cuvette happen gripping collision in incubation module measuring
+light hole, it will optimize gripper horizontal position calculation formula of the incubation
+module measuring light hole
+8.
+Fault Change7: To avoid cuvette happen gripping empty in dispersion unit IO hole, it will
+optimize gripper vertical position calculation formula of the dispersion unit IO hole
+9.
+Fault Change8: After gripper auto alignment of incubation module, it will auto calculate the
+manual alignment parameters, so gripper manual alignment of incubation module will not see
+
+[Page 19]
+much deviation in installation for CL-2600i finished auto alignment in factory
+10. Fault Change9: reek and Romanian language translation errata
+11. Fault Change10: Solved M980/M680 BS-Model and CLIA Model same name chemistries (like
+CK-MB, MYO) can not be ordered in panels order method
+12. New function1: Operation software V01.00.07 + ServiceUser Tool V01.00.19.1980, start to
+support CL-2600i database and BS-600M/BS-1000M database upgrade together to
+M680/M980
+13. New function2: Start to support anti-vendor conflict between Mindray machine and OEM
+machine.Notice: Mindray machine and OEM machine can not cross use operation software,
+otherwise, it will alarm "999930503 incorrect vendor configuration" and need R&D provide the
+"authorization code“ to unlock
+14. New function3: Start to support the new version 7# motor drive board (BM40 Drive &
+detection board PCBA)
+6) TN: CL-2600i&CL-2800i 7# motor drive board (BM40 Drive &
+detection board PCBA) is upgraded
+1.
+Document No.: TSH-25004; Data: 2025-05
+2.
+New version 7# motor drive board (BM40 Drive & detection board PCBA) need to upgrade
+operation software more than V01.00.07
+
+[Page 20]
+3.
+Notice：It need to upgrade operation software more than V01.00.07 for the new version
+board, otherwise, DMN will alarm“ Driver detect board Update failed", Operation software will
+show "Motor Drive Board 7 status abnormal" in system status
+4.
+How to identify the new version 7# motor drive board (BM40 Drive & detection board PCBA)
+
+[Page 21]
+7) TN: CL-2600i&CL-2800i Maintenance Videos are released
+1.
+Document No.: TSH-25005; Data: 2025-05
+2.
+CL-2600i&CL-2800i Maintenance Videos are released. They contain 25 sub-videos and 1 total
+video, please download them as needed.
+Download Path: TIS→CL-2600i/CL-2800i→Model Database →Video
+8) TN: CL-2600i&CL-2800i Operation Software is upgraded to
+V01.00.08
+1.
+Document No.: A-TSH-25009-CL-2600i&CL-2800i; Data: 2025-07
+2.
+There are not any changes for CLIA model in this version operation software. Only change for
+
+[Page 22]
+BS model, please check BS model operation software TN.
+9) TN: CL-2600i&CL-2800i Operation Software is upgraded to
+V01.00.09
+1.
+Document No.: A-TSH-25014-CL-2600i&CL-2800i; Data: 2025-07
+2.
+Support "Dispersion Dispense Tubes Maintenance" new function
+3.
+Support "Substrate Background Setup" new function
+4.
+Support adding 3 component reagents in the second-step of two step chemistry
+10)
+TN: CL-2600i&CL-2800i Fluidic Parts and Hardware Parts have
+been changed
+1.
+Document No.: A-TSH-25018-CL-2600i&CL-2800i; Data: 2025-08
+2.
+Dispersion Unit dispensing valves SV02/SV03/SV04/SV05/SV06 have changed to new
+version
+3.
+Clog sensors PS01/PS02 have changed to new version
+4.
+Reagent Refrigeration Board has changed to new version
+11)
+TN：CL-1000i&1200i&2000i&2200iGrease and maintenance kit
+material changes
+1.
+Document No.: A-TSH-25013/ A-TSH-25017; Data: 2025-07-23
+2.
+Remove the grease. Please refer to the recommended model for local purchase
+3.
+Remove the lubricating grease from the maintenance kit and adjust the order number.
+Pleaseplace the order with the new number.
+
+[Page 23]
+12)
+TN：CL-8000i Series Operation Software upgrade to V01.01.25
+1.
+Document No.: A-TSH-25012; Data: 2025-07-14
+2.
+【Probe Wash Flow and Sensor Test】function added on Engineer Software, after doing
+preparation according to the tips mentioned on software, the following test could be done by
+ONE-KEY click.
+3.
+【Auto Prime Wash Buffer 】function added, after doing preparation according to the tips
+mentioned on software, the degasser, sample probe/reagent probe washing and dispersion
+dispensing tube prime could be done by ONE-KEY click.
+4.
+Some Function optimization and bug fix，For detailed information, please refer to TN
+13)
+TN：CL-8000i Operating Software for Russia Only Released
+1.
+Document No.: A-TSH-25022; Data: 2025-08-18
+2.
+The CL-8000i operating software specifically for Russia has been released because of
+optimizationof software interface interaction and function improvement.
+3.
+The detailed information is as below:
+4.
+Please note: This software is only available for use in the Russian region. Do not use it in other
+regions
+
+[Page 24]
+3. Common tool
+1) Superstar password
+October ：10431500
+2) Maintenance Kit list
+Module
+Order Number
+Part Description
+Applicable Range
+CL-900i&CL-960i
+033-000151-00
+Manipulator Spring
+This part is applied to After
+EJK024 version analyzers,SN start
+with(BK2/BK4)
+115-087247-00
+1-year maintenance
+kit
+This part is applied to After
+EJK024 version analyzers,SN start
+with(BK2/BK4)
+CL-1000i&CL-1200i
+115-035778-01
+CL-1000i&1200i
+Annual Maintenance
+Kit
+Before EHG024(2016.7),Serial
+number(Before
+YQ-67000250/YR-6A000051)
+115-040915-01
+1-year maintenance
+kit
+After EHG025,Serial number(After
+YQ-6A000572/YR-6A000051,W7-)
+CL-2000i&CL-2200i
+115-021947-00
+CL-2000i&2200i
+Accessory Kits
+This part is applied to the old and
+version 1 Machines, Before
+W5-6A000030.
+115-040854-01
+BM11 1-year
+maintenance kit
+This part is applied to the version 2
+Machines, after
+W5-6A000030(Inclued); All of the
+W6 machines.
+CL-2600i&CL-2800i
+115-102602-00
+CL-2600i semiyearly
+Maintenance Kit
+/
+CL-6000i
+115-052383-00
+CL-6000i Season
+Maintenance Kit
+/
+115-052382-01
+CL-6000i semiyearly
+Maintenance Kit
+/
+CL-8000i
+115-090517-00
+CL-8000i semiyearly
+Maintenance Kit
+/
+
+[Page 25]
+3) Machine adjustment fixture kits List
+Module
+Order Number
+Part Description
+Applicable Range
+CL-900i&CL-960i
+115-038415-00
+BM50 machine
+adjustment fixture
+kits
+This part is applied to After
+EJK024 version analyzers,SN start
+with(BK2/BK4)
+115-087228-00
+BM51 machine
+adjustment fixture
+kits
+This part is applied to After
+EJK024 version analyzers,SN start
+with(BK2/BK4)
+CL-1000i&CL-1200i
+115-042852-00
+BM20 machine
+adjustment fixture
+kits
+/
+CL-2000i&CL-2200i
+115-042852-00
+BM20 machine
+adjustment fixture
+kits
+/
+CL-2600i&CL-2800i
+115-102042-00
+BM40 machine
+adjustment fixture
+kits
+/
+CL-6000i
+115-052182-01
+BM60 machine
+adjustment fixture
+kits
+/
+CL-8000i
+115-090755-00
+BM80 machine
+adjustment fixture
+kits
+/
+4) Recommended Spare Parts List
+The recommended Spare Parts list has been updated. Please refer to it if necessary. The path is as
+follows：
+Tis/Model Database/Recommended Inventory List/XX model Recommended Spare Parts
+List_EN_20250501
+
+[Page 26]
+
+
+[Page 27]
+4. Update history
+Version
+Update time
+Main content
+Author
+Remark
+251001
+2025-10-09
+1.
+Superstar Password Update
+2.
+Usage Tips for CL-1000i&2000i Series
+Maintenance Kits
+3.
+Tips for Immune software version;
+4.
+TN：CL-8000i Operating Software for Russia
+Only Released
+Kolin、
+Henry
+Update
+250901
+2025-09-01
+5.
+Superstar Password Update
+Kolin
+Update
+250801
+2025-08-01
+6.
+TN: CL-2600i&CL-2800i Operation Software is
+upgraded to V01.00.08
+7.
+TN: CL-2600i&CL-2800i Operation Software is
+upgraded to V01.00.09
+8.
+TN: CL-2600i&CL-2800i Fluidic Parts and
+Hardware Parts have been changed
+9.
+TN: CL-1000i&2000i Series Grease and
+maintenance kit material changes
+10. TN: CL-8000i Series Operation Software
+upgrade to V01.01.25
+11. Tips for CL-2600i new Installation and
+Maintenance
+12. Superstar Password Update
+Dong、
+Kolin
+Update
+250701
+2025-07-01
+13. Tips for CL-900i/2600i/6000i/8000i Series
+Peristaltic Pump Tube Replacement
+14. Tips for that materials cannot be ordered
+15. Superstar Password for July
+Henry、
+Kolin
+Update
+250603
+2025-06-03
+1.
+Superstar Password for June
+2.
+CL-2600i Wake-On-Lan verify tool
+3.
+CL-2600i series Operation Software is
+upgraded to V01.00.07
+4.
+CL-2600i series motor drive board is upgraded
+5.
+CL-2600i series Maintenance Videos are
+released
+Dong、
+Kolin
+Update
+250501
+2025-05-01
+1.
+Tips for CL-2600i reagent Loading
+2.
+Tips for CL-2600i whole machine tubes
+emptying
+3.
+Superstar Password for May
+4.
+Release the List of Recommended Spare Parts
+Dong、
+Kolin
+Update
+
+[Page 28]
+250402
+2025-04-02
+1.
+Release the initial version
+Kolin、
+Dong、
+Tony
+Release
+
+## Monthly Technical Notice 20251101
+
+[Page 1]
+Monthly Technical Notice For CLIA
+
+[Page 2]
+Contents
+1. Field Service prompt.................................................................................................................................................4
+1) Substrate background RLU decreases.............................................................................................4
+2) CL-2600i&CL-2800i model information updated.......................................................................5
+3) CL-900i & CL-960i Tips for using the upgradetool....................................................................7
+4) Tips for CL-2600i reagent Loading...................................................................................................9
+5) Tips for CL-2600i whole machine tubes emptying.....................................................................9
+6) 【Invite open beta】CL-2600i Wake-On-Lan verify tool.....................................................10
+7) Tips for CL-900i & CL-2600i & CL-6000i & CL-8000i Series Peristaltic Pump
+Tube Replacement.................................................................................................................................11
+8) Tips for that materials cannot be ordered.........................................................................12
+9)
+Tips for CL-2600i new Installation and Maintenance..................................................14
+10) Usage Tips for CL-1000i&2000i Series Maintenance Kits.......................................14
+11) Tips for CL-8000i Immune software version..................................................................15
+12) CL-2600i How to identify Normal Operation Software and Russian-specific
+Operation Software..............................................................................................................................16
+13) CL-2600i please tear off the aluminum film before loading substrate，otherwise
+substrate spikes will bent or broken................................................................................................... 16
+14) CL-2600i need to really and timely replace Waste Bin, otherwise Gripper and Auto
+Discarding Cuvette Module will get movement error.................................................................. 17
+15) The Demo of the CL900i、CL-2600i operation software has been released............... 17
+2. Technical News........................................................................................................................................................ 18
+
+[Page 3]
+1) TN download path：...........................................................................................................................18
+2) TN:CL-900i & CL-960i Material optimization and software upgrade to V08.00.31......18
+3) TN:CL-1000i & CL-1200i software upgrade to V01.02.35.....................................................19
+4) TN:CL-2600i&CL-2800i Operation Software is upgraded to V01.00.06...........................19
+5) TN:CL-2600i&CL-2800i Operation Software is upgraded to V01.00.07...........................20
+6) TN: CL-2600i&CL-2800i 7# motor drive board (BM40 Drive & detection board PCBA)
+is upgraded..................................................................................................................................................21
+7) TN: CL-2600i&CL-2800i Maintenance Videos are released..................................................23
+8) TN: CL-2600i&CL-2800i Operation Software is upgraded to V01.00.08..........................23
+9) TN: CL-2600i&CL-2800i Operation Software is upgraded to V01.00.09..........................24
+10) TN: CL-2600i&CL-2800i Fluidic Parts and Hardware Parts have been changed.........24
+11) TN：CL-1000i&1200i&2000i&2200iGrease and maintenance kit material changes.24
+12) TN：CL-8000i Series Operation Software upgrade to V01.01.25.................................... 25
+13) TN：CL-8000i Operating Software for Russia Only Released............................................25
+14) TN：CL-2600i&CL-2800i Operation Software is upgraded to V01.00.10.....................26
+3. Common tool........................................................................................................................................................... 27
+1) Superstar password............................................................................................................................. 27
+2) Maintenance Kit list..............................................................................................................................27
+3) Machine adjustment fixture kits List...............................................................................................28
+4) Recommended Spare Parts List.......................................................................................................28
+4. Update history..........................................................................................................................................................30
+
+[Page 4]
+1. Field Service prompt
+1) Substrate background RLU decreases
+Case: Substrate background test failed. SD meets the requirement. But the average is less than
+3000.
+Reason: The R&D has added control measures to optimize the consistency between substrate
+batches and between bottles. Under the new control measures, the substrate background is
+reduced by about 500 compared with historical batches, and there is no significant difference
+in signals within the RLU ranges involved in daily tests.
+New
+lot:
+Substrates
+in
+batches
+20240401/20240402/20240501/20240502
+and
+above
+20240505
+
+[Page 5]
+Impact Analysis: The substrates are mainly involved in the following scenarios:
+1.
+Customer routine tests (sample 、calibration and QC): Except for background test, there is no
+significant difference in other signals, so there is no significant impact on the reagent
+performance. There is no sense to switch the substrate batches.
+2.
+Installation and alignment: The impact of the installation and calibration report. The
+background value of some instruments is lower than 3000 (about 2100~6000).
+3.
+Instrument effect check: Only a few CL-900i series instruments will prompt that the result is
+lower than 2500.
+Follow-up measures: Upgrade the software and update the substrate background RLU range
+to avoid false alarms. At that time, we will release
+TN to all engineers.
+2) CL-2600i&CL-2800i model information updated
+1.
+Many countries will have a lot of CL-2600i new installations，new add a installation training
+PPT which has more step pictures and installation connection diagrams.
+
+[Page 6]
+Download Path: TIS→CL-2600i→Model Database →Training Materials
+2.
+CL-2600i has launched nearly a year and has a lot of work tips from global different countries.
+These work tips are divided to different service scenarios and can be quickly searched
+Download Path: TIS→CL-2600i→Model Database →Training Materials
+
+[Page 7]
+3) CL-900i & CL-960i Tips for using the upgradetool
+Case: The customer uses a new 900i (After EJK024 version). After the engineer upgrades the
+software, the software pup-up the following error when entering the software:“Model checking
+failed，please select CL-900i……“That is, model identification error
+Reason: There is a Bug in CL-900i series upgradetool ：Click [No Select] and then click [Select All]
+will upgrade the kernel version of the main control board. If you select an incorrect model at this
+time, The tool will upgrade the main control board to an incorrect version，and then the
+instrument cannot be correctly verified and cannot be used normally.
+
+[Page 8]
+Solution：If you encounter problems with misidentification, proceed as follows:
+a
+Confirm the software version, only the version before 08.00/01.31 will have this problem;
+b
+Keep the original software version and open upgradetool.
+c
+Select the correct instrument version;
+d
+Click "No select" and then click "select all"
+e
+Download and wait for the upgrade to complete
+Tip1 : CL-900i version distinction
+SN：Before EJK024:Start with BB1/BC1; After EJK024: : Start with BK2/BK4/BK7
+Appearance:
+Before EJK024 ：substrate cover is light. After EJK024 :substrate cover is dark.
+Tip 2：In version 08.00/01.31, software has fixed this bug, no matter how to select and click,
+
+[Page 9]
+upgrade tool will no longer change the kernel version
+4) Tips for CL-2600i reagent Loading
+CL-2600i The distance between Reagent Preprocessor and Reagent carousel cover sensor need
+to >5cm, Otherwise, it will influence the reagent loading function
+5) Tips for CL-2600i whole machine tubes emptying
+CL-2600i if machine stopped or power off more than 2 weeks, please empty the whole machine
+tubes in time
+
+[Page 10]
+6) 【Invite open beta】CL-2600i Wake-On-Lan verify tool
+If CL-2600i/M680/M980/other select an arm monitor, the machine PC need to put in the machine,
+this means that the machine PC need to power on with the start button.
+But it need to set the machine PC WOL(Wake-On-Lan) settings before using the start button, Due
+to different countries have different brand and model PC, so the WOL settings maybe is a hard
+work or need spend so much time.
+I have found a Wake-On-Lan verify tool which can verify machine PC WOL settings before
+installation, but I am not very sure it is suitable for your local distributors machine PC, pls help me
+confirm with your local distributor.
+Notice: this is not emergency, pls do it when you have time. After checking, pls return some
+on-site information, like
+1) Local PC brand and model picture;
+2) Local PC windows OS version
+3) Local PC WOL setting pictures
+4）Can this special tool wake up your local machine computer？
+
+[Page 11]
+7) Tips for CL-900i & CL-2600i & CL-6000i & CL-8000i Series
+Peristaltic Pump Tube Replacement
+For CL-900i (EJK024) & CL-2600i & CL-6000i & CL-8000i Series, which has waste probe for
+draining waste liquid from cuvette via peristaltic pump, the tube of waste probe should be
+connected following the pictures below:
+Reason: Since waste liquid go through the waste probe tube contains high concentration of
+magnetic beads, and the internal diameter of Y connector is smaller than the tube, the more
+connectors the waste liquid flow go through, the higher risk of clogging will be there in the tube.
+Potential Influence:
+1.
+Easy to get dispersion aspirating tubes clogged and alarming “Daily clean failed”;
+2.
+Slightly clogging will not detected by daily clean, but this kind of random clogging will cause
+unstable flow of dispersion aspirating, which might have effect on the test result values.
+Mark: CL-900i (EJK024): SN start with “BK”
+
+[Page 12]
+8) Tips for that materials cannot be ordered
+The following materials cannot be ordered due to customs export control. Please handle them as
+reminded:
+1.For grease, please purchase the recommended materials locally.
+2.For the maintenance package, ,the R&D is optimizing the configuration of the maintenance kit.
+The new number is expected to take effect in mid-July. In case of urgent demand, please order the
+sub-materials in the kit separately.
+3. For the cushion for conducting heat，Alternative solutions are under discussion and we will
+update the progress in a timely manner via email
+The affected materials are as follows：
+Order
+Number
+Part
+Description
+Applicable Range
+Part Number
+Part Description
+Qty
+099-000104-00
+lubricant brown
+40g per bottle
+All
+Brand: Japan THK
+Model: AFB-LF Grease
+Contact information for THK Global sales：
+https://www.thk.com/jp/en/company/overseas_base/
+099-000341-00
+Linear motor
+grease 2g/EA
+All
+115-035778-00
+CL-1000i&1200i
+Annual
+Maintenance
+Kit
+Before EHG024(2016.7),Serial
+number(Before
+YQ-67000250/YR-6A000051)
+082-001324-00
+MS Peristaltic
+Pump Tubing
+8
+115-024096-00
+MS Aspirating
+Needle Cleaning
+Tool
+1
+115-033308-00
+Needles and
+Tubings for M.D.
+Aspirating
+1
+033-000151-00
+Manipulator Spring
+2
+801-BA80-00047-00
+1ml Sryinge
+1
+115-073958-01
+Substrate pierce
+needle assembly
+2
+0000-10-10916
+Acupuncture
+Needle
+2
+099-000104-00
+lubricant brown 40g
+per bottle
+1
+
+[Page 13]
+095-002872-00
+magnet separate
+pass needle tool
+2
+115-040915-00
+CL-1000i&1200i
+Annual
+Maintenance
+Kit (BM20)
+After EHG025,Serial number(After
+YQ-6A000572/YR-6A000051,W7-)
+082-002512-00
+MS Peristaltic
+Pump Tubing
+8
+115-024096-00
+MS Aspirating
+Needle Cleaning
+Tool
+1
+115-042833-00
+Short Needles and
+Tubings for M.D.
+Aspirating
+1
+033-000151-00
+Manipulator Spring
+2
+801-BA80-00047-00
+1ml Sryinge
+1
+115-073958-01
+Substrate pierce
+needle assembly
+2
+0000-10-10916
+Acupuncture
+Needle
+2
+099-000104-00
+lubricant brown 40g
+per bottle
+1
+095-002872-00
+magnet separate
+pass needle tool
+2
+115-040854-00
+CL-2000i
+Annual
+Maintenance
+Kit(Ver.B)
+This part is applied to the version
+2 Machines, after
+W5-6A000030(Included); All of
+the W6 machines.
+082-002512-00
+Pump Tubing ID
+1.59mm dist=90mm
+4
+115-040892-00
+needle and tubing
+for aspirating
+1
+095-002872-00
+magnet separate
+pass needle tool
+2
+033-000151-00
+Manipulator Spring
+2
+115-024096-00
+MS Aspirating
+Needle Cleaning
+Tool
+1
+0000-10-10916
+Acupuncture
+Needle
+4
+099-000104-00
+lubricant brown 40g
+per bottle
+1
+115-073958-01
+Substrate pierce
+needle assembly
+2
+047-021328-00
+cushion for
+conducting
+heat
+CL-900i
+The solution is in progress
+
+[Page 14]
+9)
+Tips for CL-2600i new Installation and Maintenance
+Please use the latest version operation software V01.00.09
+10)
+Usage Tips for CL-1000i&2000i Series Maintenance Kits
+The CL-1000i and 2000i series each have two types of maintenance kits. The key difference is the
+peristaltic pump tube. If used incorrectly, it will lead to a mismatch between the pump and the
+tube, which will affect the accuracy of the magnetic dispersion aspirate flow and cause negative
+maintenance effects.
+The old version has gray limit blocks, while the new version has blue limit blocks, and the tube
+diameter is relatively thick
+Please be sure to check the instrument serial number to ensure that the model of the maintenance
+
+[Page 15]
+kits matches. The range of application of the maintenance kits is shown in the table below：
+Order Number
+Part Description
+Applicable Range
+115-035778-01
+CL-1000i&1200i Annual Maintenance Kit
+CL-1000i&CL-1200i
+SN：(Before YQ-6A000572/YR-6A000051)
+115-040915-01
+CL-1000i&1200i Annual Maintenance Kit (BM20)
+CL-1000i&CL-1200i
+SN：After YQ-6A000572/YR-6A000051,
+start with W7- and BG-)
+115-021947-00
+CL-2000i&2200i Annual Maintenance Kit
+CL-2000i&CL-2200i
+SN：(start with YB- and YD-)
+115-040854-01
+CL-2000i Annual Maintenance Kit(Ver.B)
+CL-2000i&CL-2200i
+SN：(start with W5- and W6-)
+11)
+Tips for CL-8000i Immune software version
+Due to regulatory requirements, CL-8000i software has Russian-specific versions.Please note to
+select the correct version
+For the Russian region, please use Russian-specifc operating software.
+For other regions（non-Russian ）, please use operation software.
+
+[Page 16]
+12)
+CL-2600i How to identify Normal Operation Software and
+Russian-specific Operation Software
+13)
+CL-2600i please tear off the aluminum film before loading
+substrate，otherwise substrate spikes will bent or broken
+
+[Page 17]
+14)
+CL-2600i need to really and timely replace Waste Bin, otherwise
+Gripper and Auto Discarding Cuvette Module will get movement
+error
+15)
+The Demo of the CL900i、CL-2600i operation software has been
+released
+CL-900i：http://101.34.47.241/CL-900i/
+CL-2600i：http://101.34.47.241/CL-2600i_for_engineer
+
+[Page 18]
+2. Technical News
+1) TN download path：
+Please log in to the TIS platform to download TN，
+TIS：https://tis.mindray.com/#/home
+The CL-900i series is used as an example. The path to download TN is as follows：
+ModelDatabase/Immunoassay/ BM51International(CL-900i)/TN
+2) TN:CL-900i & CL-960i Material optimization and software
+upgrade to V08.00.31
+1.
+Document No.:TSH-25004; Data: 2025-02-07
+2.
+The liquid detection board is upgraded to improve the detection of the status of the
+dispersion inlet tubing and reduce the error rate;
+3.
+New software added Polish language support
+4.
+Fixed the upgradetool usage problem;
+
+[Page 19]
+5.
+Fixed an issue where some text could not be displayed properly due to untranslated text
+3) TN:CL-1000i & CL-1200i software upgrade to V01.02.35
+1.
+Document No.: TSH-25009; Data: 2025-02-10
+2.
+New software added Polish language support
+3.
+Fixed an issue where some text could not be displayed properly due to untranslated text
+4) TN:CL-2600i&CL-2800i Operation Software is upgraded to
+V01.00.06
+1.
+Document No.: TSH-25003; Data: 2025-02-12
+2.
+Repair the problem, if machine PC installed some three-part software, when restart the
+operation software, it maybe can not normally open the operation software with alarm
+“Unable to position program input point sqlite3_key in dynamic link library”
+3.
+Repair the problem, if machine PC set to buddhist calendar, it will auto delete machine log
+"Datalog" in next day
+4.
+Avoid that the sample probe clog or collide with a cuvette when aspirating in dilution position
+of the pretreatment chemistries,
+5.
+: When "Engineer Installation Prime" procedure priming times count to 0, old software will
+restore to default value which looks like not start prime, the new software will keep 0.
+6.
+Add a procedure "Engineer Maintain Substrate Tubes". When substrate tubes meet
+contamination, it can use this procedure to wash and re-prime substrate tubes.
+7.
+Start to support Polish, Greek, and Romanian language
+
+[Page 20]
+8.
+DMN support to show system version number which is related to operation software version
+V01.00.06
+9.
+Support to see Alarm Details about Cause and Solution
+5) TN:CL-2600i&CL-2800i Operation Software is upgraded to
+V01.00.07
+1.
+Document No.: TSH-25004; Data: 2025-05
+2.
+Fault Change1: To avoid the first value of dark count greater than 350, it will wait more 1
+minute before reading the dark count values
+3.
+Fault Change2: Delete non-real FY2 sensor diagnosis in SDM diagnosis
+4.
+Fault Change3: To reduce reagent barcode scanner communication error, it will optimize the
+communication protocol
+5.
+Fault Change4: To avoid sample rack move over and put on the convex platforms, which will
+let the sample rack can not normally trigger the rack channel sensor, it will optimize the
+transport speed
+6.
+Fault Change5: To avoid meeting some abnormal alignment, it will prompt gripper need to
+home first
+7.
+Fault Change6: To avoid cuvette happen gripping collision in incubation module measuring
+light hole, it will optimize gripper horizontal position calculation formula of the incubation
+module measuring light hole
+8.
+Fault Change7: To avoid cuvette happen gripping empty in dispersion unit IO hole, it will
+optimize gripper vertical position calculation formula of the dispersion unit IO hole
+
+[Page 21]
+9.
+Fault Change8: After gripper auto alignment of incubation module, it will auto calculate the
+manual alignment parameters, so gripper manual alignment of incubation module will not see
+much deviation in installation for CL-2600i finished auto alignment in factory
+10. Fault Change9: reek and Romanian language translation errata
+11. Fault Change10: Solved M980/M680 BS-Model and CLIA Model same name chemistries (like
+CK-MB, MYO) can not be ordered in panels order method
+12. New function1: Operation software V01.00.07 + ServiceUser Tool V01.00.19.1980, start to
+support CL-2600i database and BS-600M/BS-1000M database upgrade together to
+M680/M980
+13. New function2: Start to support anti-vendor conflict between Mindray machine and OEM
+machine.Notice: Mindray machine and OEM machine can not cross use operation software,
+otherwise, it will alarm "999930503 incorrect vendor configuration" and need R&D provide the
+"authorization code“ to unlock
+14. New function3: Start to support the new version 7# motor drive board (BM40 Drive &
+detection board PCBA)
+6) TN: CL-2600i&CL-2800i 7# motor drive board (BM40 Drive &
+detection board PCBA) is upgraded
+1.
+Document No.: TSH-25004; Data: 2025-05
+2.
+New version 7# motor drive board (BM40 Drive & detection board PCBA) need to upgrade
+operation software more than V01.00.07
+
+[Page 22]
+3.
+Notice：It need to upgrade operation software more than V01.00.07 for the new version
+board, otherwise, DMN will alarm“ Driver detect board Update failed", Operation software will
+show "Motor Drive Board 7 status abnormal" in system status
+4.
+How to identify the new version 7# motor drive board (BM40 Drive & detection board PCBA)
+
+[Page 23]
+7) TN: CL-2600i&CL-2800i Maintenance Videos are released
+1.
+Document No.: TSH-25005; Data: 2025-05
+2.
+CL-2600i&CL-2800i Maintenance Videos are released. They contain 25 sub-videos and 1 total
+video, please download them as needed.
+Download Path: TIS→CL-2600i/CL-2800i→Model Database →Video
+8) TN: CL-2600i&CL-2800i Operation Software is upgraded to
+V01.00.08
+1.
+Document No.: A-TSH-25009-CL-2600i&CL-2800i; Data: 2025-07
+2.
+There are not any changes for CLIA model in this version operation software. Only change for
+
+[Page 24]
+BS model, please check BS model operation software TN.
+9) TN: CL-2600i&CL-2800i Operation Software is upgraded to
+V01.00.09
+1.
+Document No.: A-TSH-25014-CL-2600i&CL-2800i; Data: 2025-07
+2.
+Support "Dispersion Dispense Tubes Maintenance" new function
+3.
+Support "Substrate Background Setup" new function
+4.
+Support adding 3 component reagents in the second-step of two step chemistry
+10)
+TN: CL-2600i&CL-2800i Fluidic Parts and Hardware Parts have
+been changed
+1.
+Document No.: A-TSH-25018-CL-2600i&CL-2800i; Data: 2025-08
+2.
+Dispersion Unit dispensing valves SV02/SV03/SV04/SV05/SV06 have changed to new
+version
+3.
+Clog sensors PS01/PS02 have changed to new version
+4.
+Reagent Refrigeration Board has changed to new version
+11)
+TN：CL-1000i&1200i&2000i&2200iGrease and maintenance kit
+material changes
+1.
+Document No.: A-TSH-25013/ A-TSH-25017; Data: 2025-07-23
+2.
+Remove the grease. Please refer to the recommended model for local purchase
+3.
+Remove the lubricating grease from the maintenance kit and adjust the order number.
+Pleaseplace the order with the new number.
+
+[Page 25]
+12)
+TN：CL-8000i Series Operation Software upgrade to V01.01.25
+1.
+Document No.: A-TSH-25012; Data: 2025-07-14
+2.
+【Probe Wash Flow and Sensor Test】function added on Engineer Software, after doing
+preparation according to the tips mentioned on software, the following test could be done by
+ONE-KEY click.
+3.
+【Auto Prime Wash Buffer 】function added, after doing preparation according to the tips
+mentioned on software, the degasser, sample probe/reagent probe washing and dispersion
+dispensing tube prime could be done by ONE-KEY click.
+4.
+Some Function optimization and bug fix，For detailed information, please refer to TN
+13)
+TN：CL-8000i Operating Software for Russia Only Released
+1.
+Document No.: A-TSH-25022; Data: 2025-08-18
+2.
+The CL-8000i operating software specifically for Russia has been released because of
+optimizationof software interface interaction and function improvement.
+3.
+The detailed information is as below:
+4.
+Please note: This software is only available for use in the Russian region. Do not use it in other
+regions
+
+[Page 26]
+14)
+TN：CL-2600i&CL-2800i Operation Software is upgraded to
+V01.00.10
+
+[Page 27]
+3. Common tool
+1) Superstar password
+November ：11310950
+2) Maintenance Kit list
+Module
+Order Number
+Part Description
+Applicable Range
+CL-900i&CL-960i
+033-000151-00
+Manipulator Spring
+This part is applied to After
+EJK024 version analyzers,SN start
+with(BK2/BK4)
+115-087247-00
+1-year maintenance
+kit
+This part is applied to After
+EJK024 version analyzers,SN start
+with(BK2/BK4)
+CL-1000i&CL-1200i
+115-035778-01
+CL-1000i&1200i
+Annual Maintenance
+Kit
+Before EHG024(2016.7),Serial
+number(Before
+YQ-67000250/YR-6A000051)
+115-040915-01
+1-year maintenance
+kit
+After EHG025,Serial number(After
+YQ-6A000572/YR-6A000051,W7-)
+CL-2000i&CL-2200i
+115-021947-00
+CL-2000i&2200i
+Accessory Kits
+This part is applied to the old and
+version 1 Machines, Before
+W5-6A000030.
+115-040854-01
+BM11 1-year
+maintenance kit
+This part is applied to the version 2
+Machines, after
+W5-6A000030(Inclued); All of the
+W6 machines.
+CL-2600i&CL-2800i
+115-102602-00
+CL-2600i semiyearly
+Maintenance Kit
+/
+CL-6000i
+115-052383-00
+CL-6000i Season
+Maintenance Kit
+/
+115-052382-01
+CL-6000i semiyearly
+Maintenance Kit
+/
+CL-8000i
+115-090517-00
+CL-8000i semiyearly
+Maintenance Kit
+/
+
+[Page 28]
+3) Machine adjustment fixture kits List
+Module
+Order Number
+Part Description
+Applicable Range
+CL-900i&CL-960i
+115-038415-00
+BM50 machine
+adjustment fixture
+kits
+This part is applied to After
+EJK024 version analyzers,SN start
+with(BK2/BK4)
+115-087228-00
+BM51 machine
+adjustment fixture
+kits
+This part is applied to After
+EJK024 version analyzers,SN start
+with(BK2/BK4)
+CL-1000i&CL-1200i
+115-042852-00
+BM20 machine
+adjustment fixture
+kits
+/
+CL-2000i&CL-2200i
+115-042852-00
+BM20 machine
+adjustment fixture
+kits
+/
+CL-2600i&CL-2800i
+115-102042-00
+BM40 machine
+adjustment fixture
+kits
+/
+CL-6000i
+115-052182-01
+BM60 machine
+adjustment fixture
+kits
+/
+CL-8000i
+115-090755-00
+BM80 machine
+adjustment fixture
+kits
+/
+4) Recommended Spare Parts List
+The recommended Spare Parts list has been updated. Please refer to it if necessary. The path is as
+follows：
+Tis/Model Database/Recommended Inventory List/XX model Recommended Spare Parts
+List_EN_20250601
+
+[Page 29]
+
+
+[Page 30]
+4. Update history
+Version
+Update time
+Main content
+Author
+Remark
+251101
+2025-11-03
+1.
+CL-2600i How to identify Normal Operation
+Software and Russian-specific Operation
+Software
+2.
+CL-2600i please tear off the aluminum film
+before loading substrate，otherwise substrate
+spikes will bent or broken
+3.
+CL-2600i need to really and timely replace
+Waste Bin, otherwise Gripper and Auto
+Discarding Cuvette Module will get movement
+error
+4.
+The Demo of the CL900i、CL-2600i operation
+software has been
+releasedA-TSH-25024-CL-2600i&CL-2800i
+Operation Software is upgraded to V01.00.10
+5.
+Super Password Update
+Dong、
+Kolin
+Update
+251001
+2025-10-09
+1.
+Superstar Password Update
+2.
+Usage Tips for CL-1000i&2000i Series
+Maintenance Kits
+3.
+Tips for Immune software version;
+4.
+TN：CL-8000i Operating Software for Russia
+Only Released
+Kolin、
+Henry
+Update
+250901
+2025-09-01
+1.
+Superstar Password Update
+Kolin
+Update
+250801
+2025-08-01
+1.
+TN: CL-2600i&CL-2800i Operation Software is
+upgraded to V01.00.08
+2.
+TN: CL-2600i&CL-2800i Operation Software is
+upgraded to V01.00.09
+3.
+TN: CL-2600i&CL-2800i Fluidic Parts and
+Hardware Parts have been changed
+4.
+TN: CL-1000i&2000i Series Grease and
+maintenance kit material changes
+5.
+TN: CL-8000i Series Operation Software
+upgrade to V01.01.25
+6.
+Tips for CL-2600i new Installation and
+Maintenance
+7.
+Superstar Password Update
+Dong、
+Kolin
+Update
+250701
+2025-07-01
+1.
+Tips for CL-900i/2600i/6000i/8000i Series
+Peristaltic Pump Tube Replacement
+Henry、
+Kolin
+Update
+
+[Page 31]
+2.
+Tips for that materials cannot be ordered
+3.
+Superstar Password for July
+250603
+2025-06-03
+1.
+Superstar Password for June
+2.
+CL-2600i Wake-On-Lan verify tool
+3.
+CL-2600i series Operation Software is
+upgraded to V01.00.07
+4.
+CL-2600i series motor drive board is upgraded
+5.
+CL-2600i series Maintenance Videos are
+released
+Dong、
+Kolin
+Update
+250501
+2025-05-01
+1.
+Tips for CL-2600i reagent Loading
+2.
+Tips for CL-2600i whole machine tubes
+emptying
+3.
+Superstar Password for May
+4.
+Release the List of Recommended Spare Parts
+Dong、
+Kolin
+Update
+250402
+2025-04-02
+1.
+Release the initial version
+Kolin、
+Dong、
+Tony
+Release
+
+## Monthly Technical Notice 20251201
+
+[Page 1]
+Monthly Technical Notice For CLIA
+
+[Page 2]
+Contents
+1. Field Service prompt.................................................................................................................................................5
+1) Substrate background RLU decreases.............................................................................................5
+2) CL-2600i&CL-2800i model information updated.......................................................................6
+3) CL-900i & CL-960i Tips for using the upgradetool....................................................................8
+4) Tips for CL-2600i reagent Loading................................................................................................ 10
+5) Tips for CL-2600i whole machine tubes emptying...................................................................10
+6) 【Invite open beta】CL-2600i Wake-On-Lan verify tool.....................................................11
+7) Tips for CL-900i & CL-2600i & CL-6000i & CL-8000i Series Peristaltic Pump
+Tube Replacement.................................................................................................................................12
+8) Tips for that materials cannot be ordered.........................................................................13
+9)
+Tips for CL-2600i new Installation and Maintenance..................................................15
+10) Usage Tips for CL-1000i&2000i Series Maintenance Kits.......................................15
+11) Tips for CL-8000i Immune software version..................................................................16
+12) CL-2600i How to identify Normal Operation Software and Russian-specific
+Operation Software..............................................................................................................................17
+13) CL-2600i please tear off the aluminum film before loading substrate，otherwise
+substrate spikes will bent or broken................................................................................................... 17
+14) CL-2600i need to really and timely replace Waste Bin, otherwise Gripper and Auto
+Discarding Cuvette Module will get movement error.................................................................. 18
+15) The Demo of the CL900i、CL-2600i operation software has been released............... 18
+16) CL-2600i operation software has been upgraded to V01.00.11，but please do not
+
+[Page 3]
+select “Concentrated Wash Buffer Module” setting for Standard Version CL-2600i.........19
+2. Technical News........................................................................................................................................................ 20
+1) TN download path：...........................................................................................................................20
+2) TN:CL-900i & CL-960i Material optimization and software upgrade to V08.00.31......20
+3) TN:CL-1000i & CL-1200i software upgrade to V01.02.35.....................................................21
+4) TN:CL-2600i&CL-2800i Operation Software is upgraded to V01.00.06...........................21
+5) TN:CL-2600i&CL-2800i Operation Software is upgraded to V01.00.07...........................22
+6) TN: CL-2600i&CL-2800i 7# motor drive board (BM40 Drive & detection board PCBA)
+is upgraded..................................................................................................................................................23
+7) TN: CL-2600i&CL-2800i Maintenance Videos are released..................................................25
+8) TN: CL-2600i&CL-2800i Operation Software is upgraded to V01.00.08..........................25
+9) TN: CL-2600i&CL-2800i Operation Software is upgraded to V01.00.09..........................26
+10) TN: CL-2600i&CL-2800i Fluidic Parts and Hardware Parts have been changed.........26
+11) TN：CL-1000i&1200i&2000i&2200iGrease and maintenance kit material changes.26
+12) TN：CL-8000i Series Operation Software upgrade to V01.01.25.................................... 27
+13) TN：CL-8000i Operating Software for Russia Only Released............................................27
+14) TN：CL-2600i&CL-2800i Operation Software is upgraded to V01.00.10.....................28
+3. Common tool........................................................................................................................................................... 29
+1) Superstar password............................................................................................................................. 29
+2) CLIA Software Demo...........................................................................................................................29
+3) Maintenance Kit list..............................................................................................................................29
+4) Machine adjustment fixture kits List...............................................................................................30
+
+[Page 4]
+5) Recommended Spare Parts List.......................................................................................................30
+4. Update history..........................................................................................................................................................32
+
+[Page 5]
+1. Field Service prompt
+1) Substrate background RLU decreases
+Case: Substrate background test failed. SD meets the requirement. But the average is less than
+3000.
+Reason: The R&D has added control measures to optimize the consistency between substrate
+batches and between bottles. Under the new control measures, the substrate background is
+reduced by about 500 compared with historical batches, and there is no significant difference
+in signals within the RLU ranges involved in daily tests.
+New lot: Substrates in batches 20240401 to 20250202
+
+[Page 6]
+Impact Analysis: The substrates are mainly involved in the following scenarios:
+1.
+Customer routine tests (sample 、calibration and QC): Except for background test, there is no
+significant difference in other signals, so there is no significant impact on the reagent
+performance. There is no sense to switch the substrate batches.
+2.
+Installation and alignment: The impact of the installation and calibration report. The
+background value of some instruments is lower than 3000 (about 2100~6000).
+3.
+Instrument effect check: Only a few CL-900i series instruments will prompt that the result is
+lower than 2500.
+Follow-up measures: Upgrade the software and update the substrate background RLU range
+to avoid false alarms. At that time, we will release
+TN to all engineers.
+2) CL-2600i&CL-2800i model information updated
+1.
+Many countries will have a lot of CL-2600i new installations，new add a installation training
+PPT which has more step pictures and installation connection diagrams.
+
+[Page 7]
+Download Path: TIS→CL-2600i→Model Database →Training Materials
+2.
+CL-2600i has launched nearly a year and has a lot of work tips from global different countries.
+These work tips are divided to different service scenarios and can be quickly searched
+Download Path: TIS→CL-2600i→Model Database →Training Materials
+
+[Page 8]
+3) CL-900i & CL-960i Tips for using the upgradetool
+Case: The customer uses a new 900i (After EJK024 version). After the engineer upgrades the
+software, the software pup-up the following error when entering the software:“Model checking
+failed，please select CL-900i……“That is, model identification error
+Reason: There is a Bug in CL-900i series upgradetool ：Click [No Select] and then click [Select All]
+will upgrade the kernel version of the main control board. If you select an incorrect model at this
+time, The tool will upgrade the main control board to an incorrect version，and then the
+instrument cannot be correctly verified and cannot be used normally.
+
+[Page 9]
+Solution：If you encounter problems with misidentification, proceed as follows:
+a
+Confirm the software version, only the version before 08.00/01.31 will have this problem;
+b
+Keep the original software version and open upgradetool.
+c
+Select the correct instrument version;
+d
+Click "No select" and then click "select all"
+e
+Download and wait for the upgrade to complete
+Tip1 : CL-900i version distinction
+SN：Before EJK024:Start with BB1/BC1; After EJK024: : Start with BK2/BK4/BK7
+Appearance:
+Before EJK024 ：substrate cover is light. After EJK024 :substrate cover is dark.
+Tip 2：In version 08.00/01.31, software has fixed this bug, no matter how to select and click,
+
+[Page 10]
+upgrade tool will no longer change the kernel version
+4) Tips for CL-2600i reagent Loading
+CL-2600i The distance between Reagent Preprocessor and Reagent carousel cover sensor need
+to >5cm, Otherwise, it will influence the reagent loading function
+5) Tips for CL-2600i whole machine tubes emptying
+CL-2600i if machine stopped or power off more than 2 weeks, please empty the whole machine
+tubes in time
+
+[Page 11]
+6) 【Invite open beta】CL-2600i Wake-On-Lan verify tool
+If CL-2600i/M680/M980/other select an arm monitor, the machine PC need to put in the machine,
+this means that the machine PC need to power on with the start button.
+But it need to set the machine PC WOL(Wake-On-Lan) settings before using the start button, Due
+to different countries have different brand and model PC, so the WOL settings maybe is a hard
+work or need spend so much time.
+I have found a Wake-On-Lan verify tool which can verify machine PC WOL settings before
+installation, but I am not very sure it is suitable for your local distributors machine PC, pls help me
+confirm with your local distributor.
+Notice: this is not emergency, pls do it when you have time. After checking, pls return some
+on-site information, like
+1) Local PC brand and model picture;
+2) Local PC windows OS version
+3) Local PC WOL setting pictures
+4）Can this special tool wake up your local machine computer？
+
+[Page 12]
+7) Tips for CL-900i & CL-2600i & CL-6000i & CL-8000i Series
+Peristaltic Pump Tube Replacement
+For CL-900i (EJK024) & CL-2600i & CL-6000i & CL-8000i Series, which has waste probe for
+draining waste liquid from cuvette via peristaltic pump, the tube of waste probe should be
+connected following the pictures below:
+Reason: Since waste liquid go through the waste probe tube contains high concentration of
+magnetic beads, and the internal diameter of Y connector is smaller than the tube, the more
+connectors the waste liquid flow go through, the higher risk of clogging will be there in the tube.
+Potential Influence:
+1.
+Easy to get dispersion aspirating tubes clogged and alarming “Daily clean failed”;
+2.
+Slightly clogging will not detected by daily clean, but this kind of random clogging will cause
+unstable flow of dispersion aspirating, which might have effect on the test result values.
+Mark: CL-900i (EJK024): SN start with “BK”
+
+[Page 13]
+8) Tips for that materials cannot be ordered
+The following materials cannot be ordered due to customs export control. Please handle them as
+reminded:
+1.For grease, please purchase the recommended materials locally.
+2.For the maintenance package, ,the R&D is optimizing the configuration of the maintenance kit.
+The new number is expected to take effect in mid-July. In case of urgent demand, please order the
+sub-materials in the kit separately.
+3. For the cushion for conducting heat，Alternative solutions are under discussion and we will
+update the progress in a timely manner via email
+The affected materials are as follows：
+Order
+Number
+Part
+Description
+Applicable Range
+Part Number
+Part Description
+Qty
+099-000104-00
+lubricant brown
+40g per bottle
+All
+Brand: Japan THK
+Model: AFB-LF Grease
+Contact information for THK Global sales：
+https://www.thk.com/jp/en/company/overseas_base/
+099-000341-00
+Linear motor
+grease 2g/EA
+All
+115-035778-00
+CL-1000i&1200i
+Annual
+Maintenance
+Kit
+Before EHG024(2016.7),Serial
+number(Before
+YQ-67000250/YR-6A000051)
+082-001324-00
+MS Peristaltic
+Pump Tubing
+8
+115-024096-00
+MS Aspirating
+Needle Cleaning
+Tool
+1
+115-033308-00
+Needles and
+Tubings for M.D.
+Aspirating
+1
+033-000151-00
+Manipulator Spring
+2
+801-BA80-00047-00
+1ml Sryinge
+1
+115-073958-01
+Substrate pierce
+needle assembly
+2
+0000-10-10916
+Acupuncture
+Needle
+2
+099-000104-00
+lubricant brown 40g
+per bottle
+1
+
+[Page 14]
+095-002872-00
+magnet separate
+pass needle tool
+2
+115-040915-00
+CL-1000i&1200i
+Annual
+Maintenance
+Kit (BM20)
+After EHG025,Serial number(After
+YQ-6A000572/YR-6A000051,W7-)
+082-002512-00
+MS Peristaltic
+Pump Tubing
+8
+115-024096-00
+MS Aspirating
+Needle Cleaning
+Tool
+1
+115-042833-00
+Short Needles and
+Tubings for M.D.
+Aspirating
+1
+033-000151-00
+Manipulator Spring
+2
+801-BA80-00047-00
+1ml Sryinge
+1
+115-073958-01
+Substrate pierce
+needle assembly
+2
+0000-10-10916
+Acupuncture
+Needle
+2
+099-000104-00
+lubricant brown 40g
+per bottle
+1
+095-002872-00
+magnet separate
+pass needle tool
+2
+115-040854-00
+CL-2000i
+Annual
+Maintenance
+Kit(Ver.B)
+This part is applied to the version
+2 Machines, after
+W5-6A000030(Included); All of
+the W6 machines.
+082-002512-00
+Pump Tubing ID
+1.59mm dist=90mm
+4
+115-040892-00
+needle and tubing
+for aspirating
+1
+095-002872-00
+magnet separate
+pass needle tool
+2
+033-000151-00
+Manipulator Spring
+2
+115-024096-00
+MS Aspirating
+Needle Cleaning
+Tool
+1
+0000-10-10916
+Acupuncture
+Needle
+4
+099-000104-00
+lubricant brown 40g
+per bottle
+1
+115-073958-01
+Substrate pierce
+needle assembly
+2
+047-021328-00
+cushion for
+conducting
+heat
+CL-900i
+The solution is in progress
+
+[Page 15]
+9)
+Tips for CL-2600i new Installation and Maintenance
+Please use the latest version operation software V01.00.09
+10)
+Usage Tips for CL-1000i&2000i Series Maintenance Kits
+The CL-1000i and 2000i series each have two types of maintenance kits. The key difference is the
+peristaltic pump tube. If used incorrectly, it will lead to a mismatch between the pump and the
+tube, which will affect the accuracy of the magnetic dispersion aspirate flow and cause negative
+maintenance effects.
+The old version has gray limit blocks, while the new version has blue limit blocks, and the tube
+diameter is relatively thick
+Please be sure to check the instrument serial number to ensure that the model of the maintenance
+
+[Page 16]
+kits matches. The range of application of the maintenance kits is shown in the table below：
+Order Number
+Part Description
+Applicable Range
+115-035778-01
+CL-1000i&1200i Annual Maintenance Kit
+CL-1000i&CL-1200i
+SN：(Before YQ-6A000572/YR-6A000051)
+115-040915-01
+CL-1000i&1200i Annual Maintenance Kit (BM20)
+CL-1000i&CL-1200i
+SN：After YQ-6A000572/YR-6A000051,
+start with W7- and BG-)
+115-021947-00
+CL-2000i&2200i Annual Maintenance Kit
+CL-2000i&CL-2200i
+SN：(start with YB- and YD-)
+115-040854-01
+CL-2000i Annual Maintenance Kit(Ver.B)
+CL-2000i&CL-2200i
+SN：(start with W5- and W6-)
+11)
+Tips for CL-8000i Immune software version
+Due to regulatory requirements, CL-8000i software has Russian-specific versions.Please note to
+select the correct version
+For the Russian region, please use Russian-specifc operating software.
+For other regions（non-Russian ）, please use operation software.
+
+[Page 17]
+12)
+CL-2600i How to identify Normal Operation Software and
+Russian-specific Operation Software
+13)
+CL-2600i please tear off the aluminum film before loading
+substrate，otherwise substrate spikes will bent or broken
+
+[Page 18]
+14)
+CL-2600i need to really and timely replace Waste Bin, otherwise
+Gripper and Auto Discarding Cuvette Module will get movement
+error
+15)
+The Demo of the CL900i、CL-2600i operation software has been
+released
+CL-900i：http://101.34.47.241/CL-900i/
+CL-2600i：http://101.34.47.241/CL-2600i_for_engineer
+
+[Page 19]
+16)
+CL-2600i operation software has been upgraded to V01.00.11，
+but please do not select “Concentrated Wash Buffer Module”
+setting for Standard Version CL-2600i
+
+[Page 20]
+2. Technical News
+1) TN download path：
+Please log in to the TIS platform to download TN，
+TIS：https://tis.mindray.com/#/home
+The CL-900i series is used as an example. The path to download TN is as follows：
+ModelDatabase/Immunoassay/ BM51International(CL-900i)/TN
+2) TN:CL-900i & CL-960i Material optimization and software
+upgrade to V08.00.31
+1.
+Document No.:TSH-25004; Data: 2025-02-07
+2.
+The liquid detection board is upgraded to improve the detection of the status of the
+dispersion inlet tubing and reduce the error rate;
+3.
+New software added Polish language support
+4.
+Fixed the upgradetool usage problem;
+
+[Page 21]
+5.
+Fixed an issue where some text could not be displayed properly due to untranslated text
+3) TN:CL-1000i & CL-1200i software upgrade to V01.02.35
+1.
+Document No.: TSH-25009; Data: 2025-02-10
+2.
+New software added Polish language support
+3.
+Fixed an issue where some text could not be displayed properly due to untranslated text
+4) TN:CL-2600i&CL-2800i Operation Software is upgraded to
+V01.00.06
+1.
+Document No.: TSH-25003; Data: 2025-02-12
+2.
+Repair the problem, if machine PC installed some three-part software, when restart the
+operation software, it maybe can not normally open the operation software with alarm
+“Unable to position program input point sqlite3_key in dynamic link library”
+3.
+Repair the problem, if machine PC set to buddhist calendar, it will auto delete machine log
+"Datalog" in next day
+4.
+Avoid that the sample probe clog or collide with a cuvette when aspirating in dilution position
+of the pretreatment chemistries,
+5.
+: When "Engineer Installation Prime" procedure priming times count to 0, old software will
+restore to default value which looks like not start prime, the new software will keep 0.
+6.
+Add a procedure "Engineer Maintain Substrate Tubes". When substrate tubes meet
+contamination, it can use this procedure to wash and re-prime substrate tubes.
+7.
+Start to support Polish, Greek, and Romanian language
+
+[Page 22]
+8.
+DMN support to show system version number which is related to operation software version
+V01.00.06
+9.
+Support to see Alarm Details about Cause and Solution
+5) TN:CL-2600i&CL-2800i Operation Software is upgraded to
+V01.00.07
+1.
+Document No.: TSH-25004; Data: 2025-05
+2.
+Fault Change1: To avoid the first value of dark count greater than 350, it will wait more 1
+minute before reading the dark count values
+3.
+Fault Change2: Delete non-real FY2 sensor diagnosis in SDM diagnosis
+4.
+Fault Change3: To reduce reagent barcode scanner communication error, it will optimize the
+communication protocol
+5.
+Fault Change4: To avoid sample rack move over and put on the convex platforms, which will
+let the sample rack can not normally trigger the rack channel sensor, it will optimize the
+transport speed
+6.
+Fault Change5: To avoid meeting some abnormal alignment, it will prompt gripper need to
+home first
+7.
+Fault Change6: To avoid cuvette happen gripping collision in incubation module measuring
+light hole, it will optimize gripper horizontal position calculation formula of the incubation
+module measuring light hole
+8.
+Fault Change7: To avoid cuvette happen gripping empty in dispersion unit IO hole, it will
+optimize gripper vertical position calculation formula of the dispersion unit IO hole
+
+[Page 23]
+9.
+Fault Change8: After gripper auto alignment of incubation module, it will auto calculate the
+manual alignment parameters, so gripper manual alignment of incubation module will not see
+much deviation in installation for CL-2600i finished auto alignment in factory
+10. Fault Change9: reek and Romanian language translation errata
+11. Fault Change10: Solved M980/M680 BS-Model and CLIA Model same name chemistries (like
+CK-MB, MYO) can not be ordered in panels order method
+12. New function1: Operation software V01.00.07 + ServiceUser Tool V01.00.19.1980, start to
+support CL-2600i database and BS-600M/BS-1000M database upgrade together to
+M680/M980
+13. New function2: Start to support anti-vendor conflict between Mindray machine and OEM
+machine.Notice: Mindray machine and OEM machine can not cross use operation software,
+otherwise, it will alarm "999930503 incorrect vendor configuration" and need R&D provide the
+"authorization code“ to unlock
+14. New function3: Start to support the new version 7# motor drive board (BM40 Drive &
+detection board PCBA)
+6) TN: CL-2600i&CL-2800i 7# motor drive board (BM40 Drive &
+detection board PCBA) is upgraded
+1.
+Document No.: TSH-25004; Data: 2025-05
+2.
+New version 7# motor drive board (BM40 Drive & detection board PCBA) need to upgrade
+operation software more than V01.00.07
+
+[Page 24]
+3.
+Notice：It need to upgrade operation software more than V01.00.07 for the new version
+board, otherwise, DMN will alarm“ Driver detect board Update failed", Operation software will
+show "Motor Drive Board 7 status abnormal" in system status
+4.
+How to identify the new version 7# motor drive board (BM40 Drive & detection board PCBA)
+
+[Page 25]
+7) TN: CL-2600i&CL-2800i Maintenance Videos are released
+1.
+Document No.: TSH-25005; Data: 2025-05
+2.
+CL-2600i&CL-2800i Maintenance Videos are released. They contain 25 sub-videos and 1 total
+video, please download them as needed.
+Download Path: TIS→CL-2600i/CL-2800i→Model Database →Video
+8) TN: CL-2600i&CL-2800i Operation Software is upgraded to
+V01.00.08
+1.
+Document No.: A-TSH-25009-CL-2600i&CL-2800i; Data: 2025-07
+2.
+There are not any changes for CLIA model in this version operation software. Only change for
+
+[Page 26]
+BS model, please check BS model operation software TN.
+9) TN: CL-2600i&CL-2800i Operation Software is upgraded to
+V01.00.09
+1.
+Document No.: A-TSH-25014-CL-2600i&CL-2800i; Data: 2025-07
+2.
+Support "Dispersion Dispense Tubes Maintenance" new function
+3.
+Support "Substrate Background Setup" new function
+4.
+Support adding 3 component reagents in the second-step of two step chemistry
+10)
+TN: CL-2600i&CL-2800i Fluidic Parts and Hardware Parts have
+been changed
+1.
+Document No.: A-TSH-25018-CL-2600i&CL-2800i; Data: 2025-08
+2.
+Dispersion Unit dispensing valves SV02/SV03/SV04/SV05/SV06 have changed to new
+version
+3.
+Clog sensors PS01/PS02 have changed to new version
+4.
+Reagent Refrigeration Board has changed to new version
+11)
+TN：CL-1000i&1200i&2000i&2200iGrease and maintenance kit
+material changes
+1.
+Document No.: A-TSH-25013/ A-TSH-25017; Data: 2025-07-23
+2.
+Remove the grease. Please refer to the recommended model for local purchase
+3.
+Remove the lubricating grease from the maintenance kit and adjust the order number.
+Pleaseplace the order with the new number.
+
+[Page 27]
+12)
+TN：CL-8000i Series Operation Software upgrade to V01.01.25
+1.
+Document No.: A-TSH-25012; Data: 2025-07-14
+2.
+【Probe Wash Flow and Sensor Test】function added on Engineer Software, after doing
+preparation according to the tips mentioned on software, the following test could be done by
+ONE-KEY click.
+3.
+【Auto Prime Wash Buffer 】function added, after doing preparation according to the tips
+mentioned on software, the degasser, sample probe/reagent probe washing and dispersion
+dispensing tube prime could be done by ONE-KEY click.
+4.
+Some Function optimization and bug fix，For detailed information, please refer to TN
+13)
+TN：CL-8000i Operating Software for Russia Only Released
+1.
+Document No.: A-TSH-25022; Data: 2025-08-18
+2.
+The CL-8000i operating software specifically for Russia has been released because of
+optimizationof software interface interaction and function improvement.
+3.
+The detailed information is as below:
+4.
+Please note: This software is only available for use in the Russian region. Do not use it in other
+regions
+
+[Page 28]
+14)
+TN：CL-2600i&CL-2800i Operation Software is upgraded to
+V01.00.10
+
+[Page 29]
+3. Common tool
+1) Superstar password
+December ：12157400
+2) CLIA Software Demo
+CL-900i：http://101.34.47.241/CL-900i/
+CL-2600i：http://101.34.47.241/CL-2600i_for_engineer
+3) Maintenance Kit list
+Module
+Order Number
+Part Description
+Applicable Range
+CL-900i&CL-960i
+033-000151-00
+Manipulator Spring
+This part is applied to After
+EJK024 version analyzers,SN start
+with(BK2/BK4)
+115-087247-00
+1-year maintenance
+kit
+This part is applied to After
+EJK024 version analyzers,SN start
+with(BK2/BK4)
+CL-1000i&CL-1200i
+115-035778-01
+CL-1000i&1200i
+Annual Maintenance
+Kit
+Before EHG024(2016.7),Serial
+number(Before
+YQ-67000250/YR-6A000051)
+115-040915-01
+1-year maintenance
+kit
+After EHG025,Serial number(After
+YQ-6A000572/YR-6A000051,W7-)
+CL-2000i&CL-2200i
+115-021947-00
+CL-2000i&2200i
+Accessory Kits
+This part is applied to the old and
+version 1 Machines, Before
+W5-6A000030.
+115-040854-01
+BM11 1-year
+maintenance kit
+This part is applied to the version 2
+Machines, after
+W5-6A000030(Inclued); All of the
+W6 machines.
+CL-2600i&CL-2800i
+115-102602-00
+CL-2600i semiyearly
+Maintenance Kit
+/
+CL-6000i
+115-052383-00
+CL-6000i Season
+Maintenance Kit
+/
+115-052382-01
+CL-6000i semiyearly
+/
+
+[Page 30]
+Maintenance Kit
+CL-8000i
+115-090517-00
+CL-8000i semiyearly
+Maintenance Kit
+/
+4) Machine adjustment fixture kits List
+Module
+Order Number
+Part Description
+Applicable Range
+CL-900i&CL-960i
+115-038415-00
+BM50 machine
+adjustment fixture
+kits
+This part is applied to After
+EJK024 version analyzers,SN start
+with(BK2/BK4)
+115-087228-00
+BM51 machine
+adjustment fixture
+kits
+This part is applied to After
+EJK024 version analyzers,SN start
+with(BK2/BK4)
+CL-1000i&CL-1200i
+115-042852-00
+BM20 machine
+adjustment fixture
+kits
+/
+CL-2000i&CL-2200i
+115-042852-00
+BM20 machine
+adjustment fixture
+kits
+/
+CL-2600i&CL-2800i
+115-102042-00
+BM40 machine
+adjustment fixture
+kits
+/
+CL-6000i
+115-052182-01
+BM60 machine
+adjustment fixture
+kits
+/
+CL-8000i
+115-090755-00
+BM80 machine
+adjustment fixture
+kits
+/
+5) Recommended Spare Parts List
+The recommended Spare Parts list has been updated. Please refer to it if necessary. The path is as
+follows：
+Tis/Model Database/Recommended Inventory List/XX model Recommended Spare Parts
+List_EN_20250601
+
+[Page 31]
+
+
+[Page 32]
+4. Update history
+Version
+Update time
+Main content
+Author
+Remark
+251201
+2025-12-03
+1.
+CL-2600i operation software has been
+upgraded to V01.00.11，but please do not
+select “Concentrated Wash Buffer Module”
+setting for Standard Version CL-2600i
+2.
+Super Password Update
+Dong、
+Kolin
+Update
+251101
+2025-11-03
+3.
+CL-2600i How to identify Normal Operation
+Software and Russian-specific Operation
+Software
+4.
+CL-2600i please tear off the aluminum film
+before loading substrate，otherwise substrate
+spikes will bent or broken
+5.
+CL-2600i need to really and timely replace
+Waste Bin, otherwise Gripper and Auto
+Discarding Cuvette Module will get movement
+error
+6.
+The Demo of the CL900i、CL-2600i operation
+software has been
+releasedA-TSH-25024-CL-2600i&CL-2800i
+Operation Software is upgraded to V01.00.10
+7.
+Super Password Update
+Dong、
+Kolin
+Update
+251001
+2025-10-09
+1.
+Superstar Password Update
+2.
+Usage Tips for CL-1000i&2000i Series
+Maintenance Kits
+3.
+Tips for Immune software version;
+4.
+TN：CL-8000i Operating Software for Russia
+Only Released
+Kolin、
+Henry
+Update
+250901
+2025-09-01
+1.
+Superstar Password Update
+Kolin
+Update
+250801
+2025-08-01
+1.
+TN: CL-2600i&CL-2800i Operation Software is
+upgraded to V01.00.08
+2.
+TN: CL-2600i&CL-2800i Operation Software is
+upgraded to V01.00.09
+3.
+TN: CL-2600i&CL-2800i Fluidic Parts and
+Hardware Parts have been changed
+4.
+TN: CL-1000i&2000i Series Grease and
+maintenance kit material changes
+5.
+TN: CL-8000i Series Operation Software
+upgrade to V01.01.25
+Dong、
+Kolin
+Update
+
+[Page 33]
+6.
+Tips for CL-2600i new Installation and
+Maintenance
+7.
+Superstar Password Update
+250701
+2025-07-01
+1.
+Tips for CL-900i/2600i/6000i/8000i Series
+Peristaltic Pump Tube Replacement
+2.
+Tips for that materials cannot be ordered
+3.
+Superstar Password for July
+Henry、
+Kolin
+Update
+250603
+2025-06-03
+1.
+Superstar Password for June
+2.
+CL-2600i Wake-On-Lan verify tool
+3.
+CL-2600i series Operation Software is
+upgraded to V01.00.07
+4.
+CL-2600i series motor drive board is upgraded
+5.
+CL-2600i series Maintenance Videos are
+released
+Dong、
+Kolin
+Update
+250501
+2025-05-01
+1.
+Tips for CL-2600i reagent Loading
+2.
+Tips for CL-2600i whole machine tubes
+emptying
+3.
+Superstar Password for May
+4.
+Release the List of Recommended Spare Parts
+Dong、
+Kolin
+Update
+250402
+2025-04-02
+1.
+Release the initial version
+Kolin、
+Dong、
+Tony
+Release

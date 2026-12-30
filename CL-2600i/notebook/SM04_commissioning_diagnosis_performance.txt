@@ -1,0 +1,4125 @@
+# CL-2600i Service Manual (BM40B International, Rev 2.0) — Ch.5 Commissioning, Ch.6 Diagnosis, Ch.7 Basic Performance
+(Page numbers below are page numbers in the CL-2600i service manual PDF)
+
+
+[Service manual page 527]
+527
+5 Commissioning
+5.1 Overview
+5.1.1 Intended Use
+This process is suitable for commissioning of BM40 CL-2600i and CL-2800i series full-automatic
+auto chemiluminescence immunoanalyzers.
+5.1.2 Tool List
+No.
+PN
+Name
+Precision
+Quanti-
+ty
+1
+/
+Computer
+/
+1
+2
+/
+Digital multimeter
+Voltage 0.01 V
+1
+3
+/
+Thermometer
+0.01°C
+1
+4
+/
+Electronic Balance
+0.01mg
+1
+5
+/
+Cylinder
+≤5 mL
+1
+6
+/
+Vernier caliper
+/
+1
+7
+/
+Clearance gauge
+0.02~1.0 mm
+1 set
+8
+/
+Pipette 10–100 μL, 20–200 μL,
+1–5 mL
+Not less than
+10 μL
+1 set
+9
+/
+Open container
+/
+Several
+10
+/
+Hexagon wrench, cross head
+screwdriver and flathead
+screwdriver
+/
+1 set
+11
+/
+Adjustable wrench, sharp nose
+pliers and tweezers
+/
+1 set
+12
+/
+Sample tube with barcode
+/
+50
+13
+/
+Sample rack with barcode (2
+piece for routine/STAT/manual
+retest/QC/calibration)
+/
+10
+14
+/
+Empty sample rack (with no
+adapter or spring plate)
+/
+1
+15
+/
+About 40–50 mL reagent bottles
+/
+Several
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 528]
+528
+No.
+PN
+Name
+Precision
+Quanti-
+ty
+16
+043-000642-00
+62 mL reagent bottle (brown)
+/
+1
+17
+042-007191-00
+Base of reagent bottle
+/
+1
+18
+/
+Reagent bottle with barcode
+(bottle with magnetic bead)
+/
+25
+19
+115-017432-00
+Substrate bottle assembly
+6
+20
+043-001582-00
+Immune cuvette
+/
+Several
+21
+043-002143-00
+Cuvette tray
+/
+5
+22
+A21-000013—
+Centrifuge tube (1.5 mL)
+/
+Several
+23
+/
+Mark pen
+/
+1
+24
+BM10-J05-001
+Reaction carousel pseudo
+cuvette fixture (with R)
+/
+1 or 2
+25
+BM10-J05-002
+Pseudo cuvette fixture for
+dispensing position (with S)
+/
+1 or 2
+26
+BM10-J05-009
+Fixture for vertical position of
+dispensing position
+/
+1
+27
+BM10-J49-001
+Reagent probe aspirate vertical
+position commissioning fixture
+/
+1
+28
+BM10-J05-004
+Wash well positioning fixture
+/
+1
+29
+BM10-J05-005
+BM10 pseudo probe
+/
+1
+30
+BM10-J08-007
+Finger adjustment fixture
+/
+1
+31
+BM10-J09
+Reagent probe horizontal
+position fixture
+/
+1
+32
+BM10-J01-002
+Gripping hole alignment fixture
+/
+2
+33
+898-003312-00
+Pseudo sample rack BM80
+/
+1
+34
+BA30-10-06563
+Plastic tank, 15 L, square, white
+/
+2
+35
+BM20-J09
+Probe height commissioning
+fixture
+/
+1
+36
+898-000603-00
+Cuvette arraying carousel
+position alignment fixture
+/
+1
+37
+898-004936-00
+Reagent probe auto alignment
+fixture
+/
+1
+38
+898-001810-00
+Teflon tube cutting fixture
+/
+1
+39
+898-001305-00
+Magnetic separation dispensing
+probe dispensing fixture
+/
+1
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 529]
+529
+No.
+PN
+Name
+Precision
+Quanti-
+ty
+40
+898-001036-00
+Fixture for sample rack side
+clearance in retrieval area
+SDM Fixture
+1
+41
+BM20-J02
+Rack position alignment tool
+/
+1
+42
+898-007730-00
+Substrate bottle fixture
+/
+2
+43
+898-007731-00
+Deionized water bottle fixture
+/
+1
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 530]
+530
+Figure5–1 Alignment tools
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 531]
+531
+5.1.3 Commissioning Workflow
+Figure5–2
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 532]
+532
+5.1.4 Preparations
+For all the operations involving various reagents and chemical solutions, you must wear
+disposable PVC gloves to prevent chemical substances from contacting the skin. If any injury like
+puncture wound, incised wound or bruise occurs, take off the lab coat and clean your hands and
+the injured area. Use proper disinfectant, and if necessary, seek medical treatment. Record the
+injury causes and related microbe and keep the complete medical record. Pay attention to
+electrostatic protection. If the live components on the board need to be touched during
+commissioning, the commissioning personnel must wear anti-static wrist straps or gloves to avoid
+damaging the IC and live components on the board due to static electricity. Before plugging/
+unplugging connectors or adjusting cables, cut off the power to avoid electric shock or PCBA
+damage. When aspirating the substrate with the pipettor, take caution to prevent contamination;
+you can pour out small amount of substrate and then aspirate it. It is allowed to start a
+commissioning sequence only if the corresponding prerequisites (Step 1 on the sequence screen)
+are met. When the alignment is complete, remove fixtures from the host to avoid collision. When
+the axis of the alignment tools (pseudo probe or positioning axis) align with the center of the hole
+(pseudo cuvette), let them align with each other automatically and do not hold them up with your
+hands. During the horizontal position commissioning, the fixture axis end face is preferred to be 3
+to 10 micro-steps higher than the fixture hole. Adjust the horizontal position with the left, right,
+front and back arrows to protect the fixture from collision, which is good for observing the
+alignment of axis and hole. During the vertical position commissioning and the measurement of
+gap between pseudo probe and arm, gently press the pseudo probe with hand to make sure that it
+reaches the bottom of cuvette hole.
+When checking if the alignment tool axis aligns with the hole, observe them from different angles
+with a difference of at least 90°. When operating with the sample probe and aspirate probe, wear
+disposable gloves and handle them gently to avoid deformation. The water inlet filter for
+commissioning
+and
+testing
+should
+be
+replaced
+every
+6
+months.
+The
+water
+used
+for
+commissioning must be fresh pure water. During the operation involving assembly and
+disassembly of the substrate pipeline system, note to ensure cleanness of the pump, valve,
+pipeline, and connector to prevent pollution. Wear disposable gloves during the operation, and
+clean the work surface to ensure there is no dirt. When commissioning a process under
+maintenance or special circumstance, it is required to confirm the prerequisites of such process
+after entering the corresponding commissioning screen. The commissioning is allowed only if the
+prerequisites are met. Before loading a large number of reaction cuvettes in the hopper, it is
+required to clean the hopper interior and pickup block with a dust-free cloth and alcohol. After
+loading, a clean A4 cardboard should be used to shield the hopper top to protect the reaction
+cuvettes from being contaminated by dust. Pure water(purified water ) can replace DI water but DI
+water cannot replace pure water.
+1. Remove the adhesive tape covering the operation hole on the wash well and magnetic
+separation carousel. No residual adhesive is allowed.
+2. Use a network cable to connect the PC to the SDM network port and connect the power cord.
+Connect the network cable to network port 1 of the PC (usually the network port on the PC
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 533]
+533
+main board). Otherwise, the PC will not be connected to the analyzer after the software is
+installed.
+Figure5–3 Connecting the network cable
+1
+Network card 1 (LAN1)
+3. Power on the main unit.
+4. After checking the mechanical parts work normally, move to the next alignment procedures.
+5.2 Screen Description
+5.2.1 Launch engineering maintenance software
+The operating software and the engineering maintenance software have their own operation
+interfaces. With ServiceUser or above permission, you can access the engineering maintenance
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 534]
+534
+software interface through Operating Software -> >System -> >Maintenance -> >Installation
+Maintenance -> >Engineering Maintenance Software.
+Figure5–4
+Figure5–5
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 535]
+535
+5.2.2 Description of Operating Software Screens
+Figure5–6 Operating Software - Main Screen
+Table 5–1 Description of Main Screen Functions and Related Controls
+Label
+Functions
+1.
+Sample: sample request test, sample position, sample ID, sample type, and clinical
+test results viewing.
+2.
+Reagent: load, unload reagent, wash buffer, set calibrator parameters, and reagent
+calibration information settings.
+3.
+QC: not involved in production.
+4.
+Calibration: calibration test settings, calibration result viewing, etc.
+5.
+System: alarm and fault information query, instrument status viewing and recovery.
+6.
+Settings: chemistry settings, test settings, system settings.
+7.
+Instrument control buttons: start test, pause, stop, exit.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 536]
+536
+5.2.3 Engineering Maintenance Software Screens
+Figure5–7 Main Screen of Engineering Maintenance Software
+5.2.4 Unit Commissioning Screen
+Figure5–8 Engineering Maintenance -> >Commissioning -> >Analyzer Commissioning
+-> >XX Unit
+Unit screen description:
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 537]
+537
+1. The alignment sequence between the units needs to be carried out according to the sequence
+of process requirement.
+2. Perform the alignment sequence in each unit according to the software sequence and in order.
+3. After the alignment process is completed, click the left mouse button on the blank part of the
+unit alignment screen to display the blue frame in the process.
+5.2.5 Process Commissioning Screen
+Figure5–9 Engineering Maintenance -> >Commissioning -> >Analyzer Commissioning
+-> >XX Unit -> >Work Sequence XX
+Screen description:
+1. The software enters the first step. The current step is highlighted in dark color.
+2. Parameter query and configuration: The related parameters of the current work sequence are
+displayed, and manual configuration is supported.
+3. The steps are set as 5 by default. Set the range to 1-500. The interval for modifying should be 2
+s.
+4. For interfaces requiring repeated commissioning, it is allowed to input the commissioning steps
+by mouse wheel and selecting drop-down options.
+5. When the operator is facing the analyzer, the indications of the arrows are as follows:
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 538]
+538
+——Vertical up corresponding to ↑key
+——Vertical down corresponding to↓key.
+—— clockwise or horizontally left corresponding to ←key;
+——
+counterclockwise or horizontally right corresponding to →key
+——horizontally forward or clamp corresponding to PageDown key;
+——horizontally backward or unclamp corresponding to PageUp key.
+—Clockwise rotation, corresponding to the Q key;
+—
+Counterclockwise rotation, corresponding to the E key.
+6. After each step is completed, click Continue or Enter to perform the next step. Click Exit or
+press Exit to exit the alignment screen.
+5.3 Magnetic Separation Unit Alignment
+5.3.1 Magnetic Separation Unit Alignment
+Go to Engineering Maintenance Screen -> >Commissioning -> >Commissioning>>Magnetic
+Separation Unit.
+Note: When resetting a magnetic separation carousel, follow the aspirating assembly-dispensing
+assembly order to avoid collision.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 539]
+539
+5.3.2 Avoidance Reset Alignment
+After entering the Alignment screen, you must execute the alignment avoidance reset before
+activating other processes. If the subsequent alignment fails due to collision and other failures,
+and the alignment cannot be continued, re-execute the process before alignment.
+5.3.3 Carousel Reaction Cuvette Position Offset
+Alignment criteria: Align the gripping hole with the BM10-J01-002 alignment tool and insert it
+into the gripping position on the magnetic separation carousel. Turn the tool gently, and it can turn
+smoothly.
+Alignment method and procedure:
+1. Select Carousel Reaction Cuvette Position Offset and then select Continue to go to the
+next step.
+2. Follow the software prompts and steps. Use the alignment fixture of the gripping hole to finish
+the carousel position offset alignment. If the alignment failed, change the magnetic separation
+module. Before selecting the left or right arrow, and take out the fixture; otherwise, the plate
+may be jammed.
+Figure5–10 Carousel Reaction Cuvette Position Offset
+1
+Turn the tool gently in the reaction cuvette, and it can turn smoothly. Select the left or
+right arrow to take out the alignment fixture.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 540]
+540
+5.3.4 Vertical Position Adjustment of Injection Mechanism
+Alignment criteria: On the D1 dispensing probe position, use a clearance gauge to measure
+the gap between the bottom face of the dispensing plate and the dispensing vertical position
+fixture BM20-J09. The gap shall be between 0 and 0.05mm.
+Alignment method and procedure:
+1. Select Injection Mechanism Vertical Position Adjustment and select Continue. The
+magnetic separation elements are mechanically reset. Go to the next step.
+2. While referring to the screen prompts, use the up and down arrows to adjust the injection
+mechanism position. Place the fixture on the magnetic separation carousel cover and its top
+surface under the injection plate. Use a clearance gauge to measure the gap between the
+injection plate and fixture. The gap should be between 0 and 0.05mm. The fixture should be
+placed in the position facing the D1 injection probe.
+3. Take out the fixture, and when the injection plate is at a low position, lift up the four injection
+probes and let go, the probes fall freely and reset smoothly. If there is a stuck or reset failure,
+check the probes and the magnetic separation unit.
+4. Then follow the software prompts to complete the process and complete the alignment.
+Figure5–11 Injection Mechanism Vertical Position
+1
+The fixture is at the position aligned with the injection probe, and remove the fixture after
+the clearance between the injection plate and the fixture meets the requirements.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 541]
+541
+5.3.5 Aspirating Mechanism Vertical Position Adjustment
+Alignment criteria: The aspirating probes reach the bottom of the cuvette, the A1 probe lifts up
+1–1.5mm, and the height differences between the four aspirating probes are less than 0.5mm.
+Alignment method and procedure:
+1. Prepare four clean empty reaction cuvettes.
+2. Click Aspirating Mechanism Vertical Position Adjustment and then click Continue. When
+all components of the magnetic separation unit finish mechanical resetting and a message box
+reminding you to place cuvettes pops up, use a marker to draw a line on the four aspirating
+probes while aligning them with the top of the retaining nut. Place the four cuvettes on the
+magnetic separation carousel and click OK. The aspirating mechanism descends, and lifts the
+aspirating probes after they contact the bottom of the cuvettes.
+3. Use a clearance gauge to contact the top of the retaining nut, measure the distance between
+the lower edge of the marking line on the probes and the top of the clearance gauge, and check
+that probe A1 lifts up 1–1.5mm and the height differences between the four aspirating probes
+are less than 0.5mm. If the requirements are not met, adjust the aspirate/dispense plate using
+the up and down arrows.
+4. Take out the four reaction cuvettes according to the screen prompts and complete the
+alignment procedure.
+Figure5–12 Aspirating Mechanism Vertical Position
+1
+Probe A1 lifts up for 1–1.5mm and the height differences between the four aspirate
+probes are less than 0.5mm.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 542]
+542
+5.3.6 Magnetic Separation Mixing Speed Alignment
+Alignment criteria: Adjust magnetic separation mixing speed to 42±5r/s (37~47r/s, PWM ≤74).
+Alignment method and procedure:
+1. Click the Magnetic Separation Mixing Speed Alignment button to pop up the Magnetic
+Separation Mixing Speed Alignment screen. Click Start. The software automatically
+completes the magnetic separation mixing speed alignment. If no error is reported, the
+alignment is successful. It is required that the rotational speed is within the index range, while
+the PWM (i.e., parameters mixing speed parameters 1 to 4) ≤74.
+Figure5–13 Magnetic Separation Mixing Speed Alignment Screen
+2. Then click Exit to return to the magnetic separation unit screen.
+3. If the alignment fails, re-measure the tension frequency of the mixing belt with a tension meter
+according to D-115-071353-00 Magnetic Separation Matrix Assembly Production Process, re-
+adjust the tension (the average value cannot be less than the lower limit frequency) according
+to the lower limit frequency, and perform speed alignment again. If the PWM still does not meet
+the requirements, handle according to the processing flow of defective products.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 543]
+543
+5.4 Photometric Cuvette Discarding Unit
+Alignment
+5.4.1 Photometric Cuvette Discarding Unit Alignment
+Go to Engineering Maintenance Screen -> >Commissioning -> >Analyzer Commissioning ->
+>Photometric Cuvette Discarding Unit.
+Note: The mechanical home position alignment is completed before using the sample probe and
+waste probe.
+5.4.2 Mechanical Home Position Alignment
+Alignment criteria:
+1. After the sample probe arm is fixed, the pseudo probe (BM10-J05-005) on the probe arm is
+aligned with the center of the hole of the reaction carousel pseudo cuvette fixture (BM10-J05-
+001) in the dilution position. The probe goes to the extreme position and does not interfere with
+the magnetic separation.
+2. The pseudo probe (BM10-J05-005) on the probe arm is aligned with the center of the hole of
+the wash well positioning fixture (BM10-J05-004) in the sample probe wash well at the same
+time to fix the probe wash well.
+Precautions:
+Note: Do not move the three screws on the sample probe guide base!
+1. When the axis of the fixture nearly aligns with the hole, visually check the clearance.
+2. After the screws at each position are tightened, there will be a slight deviation, and confirm the
+mechanical position of each component again according to the alignment index.
+Alignment method and procedure:
+1. Click the Mechanical Home Position Alignment button. The gripper, SDM, and sample
+dispensing carousel reset to prevent collision. Select Continue to proceed to the next step.
+2. Do not tighten the probe arm: Place the reaction carousel pseudo cuvette (BM10-J05-001) in
+the sample dispensing dilution position, install the pseudo probe BM10 on the probe arm, and
+manually rotate the probe arm. The probe arm goes to the extreme position to ensure that the
+probe does not interfere with magnetic separation. Select Continue to proceed to the next step.
+3. Rotate the probe arm to the sample dispensing carousel. Manually rotate the sample
+dispensing carousel to align the pseudo probe fixture on the sample probe arm with the center
+of the hole of the reaction carousel pseudo cuvette fixture (BM10-J05-001), and then fix the two
+M4 arm retaining screws (tightening torque: 18–22 kgf.cm). The arm and spline sections
+should be marked. Select Continue to proceed to the next step.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 544]
+544
+Figure5–14 Fixing Probe Arm
+1
+Arm and spline end face should be marked
+2
+Mark on the head after tightening the screws
+4. Adjust and fix the sample probe wash well position: Place the wash well positioning fixture in
+the sample probe wash well. Adjust the position of the wash well to ensure the pseudo probe
+on the sample probe arm is also aligned with the center of the sample probe wash well
+alignment tool. Then tighten the screw retaining the wash well (tightening torque: 10–12 kgf.
+cm). Manually check again whether it meets the standard, otherwise loosen the screw and re-
+align it. Select Continue to proceed to the next step.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 545]
+545
+Figure5–15 Wash Well Position Alignment
+1
+Three screws on the guide base are not movable
+5. Take out all fixtures and click Continue to complete the procedures.
+5.4.3 Automatic cuvette discarding mechanism clearance
+adjustment
+Alignment criteria:
+1. Alignment criteria of cuvette placement position: Place fixture BM10-J05-002 in the center of
+the waste level hole, and the fixture is just clamped.
+2. Cuvette discarding position alignment criteria: The clearance between the cuvette discarding
+slide and the tip of the tube limiting bracket is 0–0.01 mm.
+Alignment prerequisites: Mechanical home position adjustment is completed
+Alignment method and procedure:
+Click the Automatic cuvette discarding mechanism clearance adjustment alignment process.
+Refer to the software prompt for the specific operation process.
+1. Adjust the cuvette placement position, set the micro-steps, and click the front and rear arrow
+buttons to adjust the slide position so that the lever on the discarding position can just clamp
+the reaction carousel pseudo cuvette fixture. The cuvette is slightly rubbed during placement.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 546]
+546
+Figure5–16 Cuvette Placement Position Alignment
+2. Discarding position adjustment. \ The clearance between the cuvette discarding slide and the
+tip of the tube limiting bracket is 0–0.01 mm. If the clearance between the cuvette discarding
+slide and the tube limiting bracket is incorrect, adjust the clearance of the automatic discarding
+mechanism with the up and down arrow buttons until the requirements are met.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 547]
+547
+Figure5–17 Cuvette Discarding Position Alignment
+1
+Three points and one line in the same plane
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 548]
+548
+The tip of the tube limiting bracket can be pressed against any plane. No gap between the cuvette
+discarding slide and the plane by visual inspection (i.e., the slide can be just pressed against the
+plane).
+5.4.4 Shading Cover Vertical Position Alignment
+Alignment criteria: When the shading cover moves to the bottom, the distance between the
+lower surface of the shading cover and the upper surface of the incubation module is 1 mm.
+That is, the 1 mm clearance gauge can be inserted between the shading cover and the upper
+surface of the incubation module, and the 1.1 mm clearance gauge cannot be inserted.
+Prerequisites: Mechanical home position alignment is completed.
+Alignment method and procedure:
+Click the Shading Cover Vertical Position Alignment alignment process. See the following
+figure for the specific clearance gauge alignment position.
+Refer to the software prompt for the specific operation process.
+Figure5–18 Shading Vertical Position Commissioning
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 549]
+549
+5.4.5 Configuring Photometer Parameters
+Alignment criteria: Configure the following parameters: High voltage parameter DA (HV),
+photon counting linear calibration parameter 1 (τ1), photon counting linear calibration parameter 2
+(τ2), photon counting consistency compensation coefficient K, and LED initial DA.
+Alignment method and procedure:
+1. Click the Photometer Parameters Configuration button to pop up the photometer parameter
+configuration dialog box. Manually configure the high voltage parameter, calibration parameter,
+calibration coefficient K (note: The calibration coefficient K is multiplied by 1000) and LED initial
+DA (which can reduce initialization time). Click Config to save the entered parameters. Note:
+The assembly data are matched in pair and should not be confused. The LED initial DA values
+are in the photometer component record sheet.
+2. Enter the Engineering Maintenance screen, click the Parameter and Version Query button,
+enter the Parameter and Version Query screen, select Reaction Carousel Unit, click Query,
+and compare the parameter values in the photometric assembly test record table, which should
+be completely consistent without error.
+Figure5–19 Photometer Configuration Window
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 550]
+550
+5.4.6 Initializing Photometer
+Alignment criteria:
+1. The initial DA value of the LED is in the range of 32767 to 65535.
+2. Saved Count should be within the range of 2.70M to 3.30M.
+3. Dark count ≤550CPS.
+Precautions: After the photometer is powered on and stable for 15 minutes
+Alignment method and procedure:
+1. Select Photometer Initialization. The Photometer Initialization screen pops up. Select
+Initialize, the alignment starts automatically, and the alignment results are displayed.
+Figure5–20 Photometer initialization screen
+1
+If Saved Count does not meet the requirements, use the initial DA value here for
+calculation.
+2. Check that the SavedCount is within the range of 2.70 M–3.30 M. If not, perform the following:
+1)If SaveCount is less than 2.70 M, calculate the initial DA value plus 500 on the Photometer
+Initialization screen.
+2)If SaveCount is greater than 3.30 M, calculate the initial DA value minus 500 on the
+Photometer Initialization screen.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 551]
+551
+3)Exit the initialization, perform the photometer parameter configuration process in 6.4 again,
+and input the calculation result above as the initial LED DA value. Note: The other four
+parameters need not be changed.
+4)Re-perform the photometer initialization process.
+5)Perform the above operations until the initialized SavedCount meets the requirements, and
+then perform subsequent alignment.
+5.5 SDM Unit
+5.5.1 SDM Unit
+Go
+to
+Engineering
+Maintenance
+Screen>>Commissioning>>Analyzer
+Commissioning>>SDM Unit. The screen is as shown below:
+Prepare sample rack:
+1. Two complete racks: Sample tubes are not loaded at certain positions. One rack is loaded in
+the even sample position. One rack is loaded in the odd sample position.
+2. Five complete sample racks with barcodes are full of tubes with barcodes.
+Figure5–21
+5.5.2 SDM Reset Avoidance
+After entering the Alignment screen, you must execute the alignment avoidance reset before
+activating other processes. If the subsequent alignment fails due to collision and other failures,
+and the alignment cannot be continued, re-execute the process before alignment.
+Perform the steps:
+1. Probe vertical reset
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 552]
+552
+2. SDM motor enable valid
+3. SDM mechanical reset
+4. Scanner initialization
+5.5.3 Mechanical Installation and Alignment of Scanner
+Alignment criteria:
+1. Scanner position adjustment: Loosen the scanner mounting screws (move, rotate), adjust the
+light of the scanner through the transparent slot of the scanning notch (visual inspection), and
+then tighten the screws after confirming that the requirements are met (tightening torque: 10–
+12 kgf.cm).
+2. Tube brush position adjustment: Visually check that electrostatic brush can brush the 12 mm
+tube by 2 to 3 mm.
+Refer to the software prompt for the specific operation process:
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 553]
+553
+Figure5–22 Scanner Position Adjustment
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 554]
+554
+Figure5–23 Tube Brush Position Adjustment
+5.5.4 X-axis Reverse Rotation Offset Alignment
+1. Alignment objective:
+Adjust the X-axis reverse rotation offset to ensure accurate movement in the X direction.
+2. Alignment prerequisite: reset avoidance successful; X/Y/Z are in the initial position
+3. Description of alignment procedure
+Access the screen and click X-axis Reverse Rotation Offset Alignment to complete the
+alignment process automatically.
+Refer to the software prompt for the specific operation process
+5.5.5 Delivery Mechanism X-axis Parameter Alignment
+1. Alignment objective: Move the delivery mechanism guide slot to align the SDM storage
+channel and sample scanning channel so that the sample rack can smoothly enter and exit the
+mechanism guide slot and the storage channel and scanning channel driven by the pusher of
+the delivery mechanism when moving the guide slot to any storage channel.
+2. Alignment criteria
+X-axis 1# and 7# storage channels: The left side face of the 898-001036-00 retrieval area
+sample rack side gap alignment fixture is flat against the left side wall of the movable guide slot
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 555]
+555
+or storage channel. It is required that 0.05 mm clearance gauge can pass through and 0.2 mm
+clearance gauge shall not pass through the gap between the other end and the left side wall of
+the other channel (movable guide slot or storage channel).
+Figure5–24
+1
+Clearance is allowed, but the 0.2 mm clearance gauge cannot pass through
+2
+Two sides are tightly closed
+X-axis alignment scanning channel: The left side face of the 898-001036-00 retrieval area
+sample rack side gap alignment fixture is flat against the left side wall of the scanning channel.
+It is required that 0.05 mm clearance gauge can pass through and 0.2 mm clearance gauge
+shall not pass through the gap between the other end and the left side wall of the other channel
+(movable guide slot or scanning channel).
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 556]
+556
+Figure5–25
+1
+Two sides are tightly closed
+2
+Clearance is allowed, but the 0.2 mm clearance gauge cannot pass through
+3. Description of alignment procedure
+Click Delivery Mechanism X-axis Parameter Commissioning to access the screen.
+Refer to the software prompt for the specific operation process
+5.5.6 Z-axis Pusher Height 3
+Alignment criteria: The pusher plane is flush with the guide slot plane of the carriage. Place
+the BM20-J02 sample rack position alignment fixture in the middle of the carriage. The clearance
+between the fixture and the carriage plane should be 0 < δ< 0.1 mm.
+Alignment method and procedure:
+Click the 5Z-axis Pusher Height 3 button, follow the software prompts and steps, and use BM20-
+J02 and clearance gauge to complete the alignment.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 557]
+557
+Figure5–26 Axis Pusher Height Position Adjustment (the fixture in the picture is
+replaced with BM20-J02)
+1
+Gap between fixture and carriage plane: 0 < δ < 0.1 mm
+5.5.7 Y-axis Coded Teeth Calibration Boundary Alignment
+1. Alignment objective:
+The position of coded teeth calibration valid boundary is automatically queried to ensure
+accurate movement in the Y direction.
+2. Alignment prerequisite: reset avoidance successful; X/Y/Z are in the initial position
+3. Description of alignment procedure
+Access the screen and click Y-axis Coded Teeth Calibration Boundary Alignment to
+complete the alignment process automatically.
+Refer to the software prompt for the specific operation process
+5.5.8 Y-axis Position for Feeding and Retrieving Rack
+Alignment criteria: The inner side of the rear hook of the pusher is aligned with the inner rear
+end surface of the storage channel grid. Fixture BM20-J02 sample rack position alignment: When
+the fixture contacts the rear side of the lane, the clearance between the fixture and the inner side
+of the rear claw of the pusher is within the range of 0 < δ < 0.1 mm.
+Alignment method and procedure:
+1. Click Y-axis position for feeding and retrieving rack and click Continue. The sample probe
+and rack delivery mechanism reset. Proceed to the next step.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 558]
+558
+2. Put the fixture BM20-J02 in the storage channel 4, stick to the rear end face in the grid, set the
+number of micro-steps, and adjust the Y-direction position of the pusher with the arrows in the
+front and back directions, so that the gap between the inner side of the rear claw of the pusher
+and the fixture is 0 < δ < 0.1 mm. If necessary, you can also use the up and down arrows to
+adjust the Z position of the pusher. During the process, the sample rack moves smoothly
+without jamming, tilting, or abnormal sound.
+3. Remove the sample rack, and click Continue to complete the alignment.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 559]
+559
+Figure5–27 Z-axis Position for Feeding and Retrieving Rack (the fixture in the picture
+is replaced with BM20-J02)
+5.5.9 Y-axis Static Scanning Position 10# and Sample Rack
+Scanning Position Alignment
+Alignment criteria:
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 560]
+560
+1. Static scanning position 10# alignment: When the sample position 10# is in the scanning
+position, the barcode notch in position 10# of the sample rack is centered in the concave notch
+on the side panel of the scanning channel.
+2. Sample rack scanning position alignment: The scanner light is on the sample rack barcode
+centerline (visual inspection).
+Alignment method and procedure:
+1. Prepare a complete empty sample rack. Paste the barcode on the position 10# sample tube.
+Positions 8# and 9# are empty sample racks and labeled with the sample rack number.
+2. Click Y-axis Static Scanning Position 10# and Sample Rack Scanning Position
+Alignment. Click Continue. Follow the software prompts and steps. If the requirement is not
+met, adjust the static scanning position 10# as follows: Click the left (instrument rear) and right
+(instrument front) arrows to fine adjust the scanning position 10#, and the notch in sample rack
+position 10# is centered in the concave notch on the side plate of the scanning channel.
+Figure5–28 Y-axis Static Scanning Position 10#
+1
+The notch in sample rack position 10# is centered in the concave notch on the side
+plate of the scanning channel, and the gaps on both sides are visually consistent.
+3. Click Continue. The scanner ROI performs alignment automatically and the sample tube
+barcode is aligned with the scanning window.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 561]
+561
+4. Click Continue to adjust the scanning position of the sample rack and make sure the light of
+the scanner is at the center line of the sample rack barcode.
+Figure5–29 Y-Axis Sample Rack Scanning Position
+5. Click Continue. After auto alignment and scanning, check the start position in reverse
+direction.
+6. Finally, click Continue to save the parameters, complete the alignment, and remove the fixture
+sample rack.
+Refer to the software prompt for the specific operation process
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 562]
+562
+5.5.10 Sample Container Presence Detection Position
+Alignment criteria: Use sample tubes with barcodes in position 10# of the sample rack and
+empty positions 8# and 9#. The start and end positions of the first sample container notch of the
+sample rack are automatically detected.
+Alignment method and procedure:
+1. Prepare a sample rack: sample tubes with barcodes in position 10# and empty positions 8#
+and 9#.
+2. Click Sample Container Presence Detection Position. Place the sample rack according to
+the software prompt, and click Continue. The software finishes the sample container detection
+automatically.
+3. Click Continue and remove the vacant sample rack.
+Refer to the software prompt for the specific operation process.
+5.5.11 Y-axis Aspiration Position 1
+Alignment criteria: In the home position, adjust the Y-axis position of the pusher to align the
+sample rack sample position 1# with the BM10 pseudo probe BM10-J05-005 (the pseudo probe is
+aligned with the 898-003312-00 pseudo rack BM80 fixture).
+Alignment method and procedure:
+1. Click Y-axis Aspiration Position 1# and click Continue. The gripper, sample probe, and
+sample rack delivery mechanism reset. Proceed to the next step.
+2. Manually rotate the pulley to move the pseudo probe. Use the front and rear arrow buttons to
+adjust the pusher Y to the front and rear positions to align the sample rack sample posotion 1#
+with the BM10 pseudo probe BM10-J05-005 (the pseudo probe is aligned with the 898-
+003312-00 pseudo sample rack BM80 fixture).
+3. Insert the fixture according to the software prompts, and check if the pseudo probe is aligned
+with the fixture hole. Click the front and rear arrows. Remove the alignment tool and click
+Continue to finish alignment.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 563]
+563
+Figure5–30 Y-axis Aspiration Position 1# Alignment
+5.6 Reagent Carousel Unit Alignment
+5.6.1 Reagent Carousel Unit Alignment
+Go to Engineering Maintenance Screen -> >Commissioning -> >Analyzer Commissioning ->
+>Reagent Carousel Unit.
+Note: The compensation of the reverse rotation stop position is aligned after those of the
+operating position Ra/Rb/Rc/Rd horizontal position of the trial carousel and the reagent aspirating
+position of probe Ra/Rb/Rc/Rd are completed. The barcode unit is aligned after the compensation
+of the reverse rotation stop position of the reagent carousel is completed.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 564]
+564
+5.6.2 Avoidance Reset Alignment
+After entering the Alignment screen, you must execute the alignment avoidance reset before
+activating other processes. If the subsequent alignment fails due to collision and other failures,
+and the alignment cannot be continued, re-execute the process before alignment.
+5.6.3 Reagent Carousel Operating Position Offset Ra_Rb_Rc_Rd
+Alignment criteria: The pseudo probe BM10 (BM10-J05-005) on the sample probe arm is
+aligned with the Ra/Rb/Rc/Rd center of the hole of the reagent probe horizontal alignment fixture
+(BM10-J09) (manually rotate the reagent probe arm).
+Precautions: First place the reagent probe horizontal position fixture against the small convex
+ring on the inner side of the reagent carousel, and then lay it flat to clamp the outer large convex
+ring.
+Figure5–31 Reagent Carousel Large and Small Rings
+Alignment method and procedure:
+1. Install the horizontal position alignment fixture for reagent probe in the reagent position 1# and
+install the pseudo probe on the reagent probe arm. The fixture should be placed in the slot on
+the left of the reagent-position silkscreen.
+2. Click the Reagent Carousel Operating Position Offset (Ra/Rb/Rc/Rd) button. Follow the
+software prompts and steps to manually move the reagent probe arm to position Ra/Rb/Rc/Rd
+of the fixture. Use the forward and reverse arrows to adjust the reagent carousel position so
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 565]
+565
+that the reagent carousel operating position offset is completed if the pseudo probe is aligned
+with the Ra/Rb/Rc/Rd hole of the fixture.
+Figure5–32 Reagent carousel aspiration port offset
+1
+The horizontal position alignment fixture is placed in the 1# reagent position from inner
+to outer is Ra, Rb, Rc and Rd. The pseudo probe aligns with the hole and the clearance
+is even.
+5.6.4 Reagent Carousel Reversed Rotary Stop Position
+Compensation
+Alignment criteria: The BM10 pseudo probe (BM10-J05-005) on the probe arm is aligned with
+the Rd center of the hole of the reagent probe horizontal alignment fixture (BM10-J09).
+Precautions:
+1. The probe reagent horizontal position alignment fixture should be placed in the left slot of the
+1# reagent position silkscreen.
+2. First place the reagent probe horizontal position fixture against the small convex ring on the
+inner side of the reagent carousel, and then lay it flat to clamp the outer large convex ring.
+Alignment method and procedure:
+1. Go to Engineering Maintenance Screen -> >Commissioning -> >Analyzer
+Commissioning -> >Reagent Carousel Unit.
+2. Click Reverse Rotary Stop Position Compensation. Follow the software prompts and steps,
+and refer to 8.1. Use the BM10 pseudo probe and reagent probe horizontal alignment fixture to
+complete the alignment.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 566]
+566
+5.6.5 Initializing the barcode reader
+Alignment criteria: Barcode reader initializes successfully.
+Alignment method and procedure:
+1. Tap the Barcode reader initialization button to complete the initialization automatically.
+5.6.6 Barcode Scanning Offset of the Reagent Carousel–Stop
+Position
+Alignment criteria: When the reagent position 1# is at the scanning position, the scanning light
+passes through the light-transmitting slit of the reagent probe horizontal position fixture BM10-
+J09, and the barcode identification is correct, and the identification rate is ≥80%.
+Precautions:
+1. Align the reagent bottles of Ra gear with the fixed big gear, and then lay flat the end of the
+reagent bottle to hear a click sound.
+2. When the CR100 scanner identifies barcode data, the LED on the back of the scanner will
+flash: if the data is identified normally, it flashes in yellow and green; if the data is not identified,
+it flashes in red and yellow.
+Alignment method and procedure:
+1. Place the probe reagent horizontal position alignment fixture in the left slot of the silkscreen in
+position reagent on carousel 1#.
+2. Click Reagent Carousel Barcode Scanning Position Adjustment and click Continue.
+Reagent Carousel 1# Position reagent rotates to the static scanning position and the barcode
+reader illuminates. At this point, the light passing through the slit of the fixture forms a thick
+straight line of uniform width on the background paper (if possible, the light-transmitting slit of
+the fixture is centered on the bright side of the light). If the requirement is not met, follow the
+steps below.
+1)Loosen the screws that fix the scanner or bracket: Adjust the angle of the incident light to make
+the light meet the requirements. After adjustment, tighten the retaining screws and confirm
+again that the light meets the requirements. Screw torque: M3 = 4–6 kgf.cm. The barcode
+reader should contact with the sponge of the antifogging heating assembly of reagent
+carousel.
+2)If the initial static scanning position of the 1# reagent position deviates obviously from the
+circumferential position of the scanning window, set the micro-steps and click the clockwise
+and counter clockwise arrow to rotate the reagent carousel. Adjust the position of the barcode
+reader to make the scanning light beam meet the requirements (generally there is no need to
+adjust the position of the barcode reader).
+3. Click OK to close the Data Display screen, take out the reagent bottle, and click Continue to
+complete the alignment.
+4. After the scanner is aligned, apply a circle of Armaflex cotton around it to cover the gap
+between the scanner and the defogging heater.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 567]
+567
+5. Remove the alignment fixture. Place a bar-coded reagent bottle at digit 1# reagent and click
+Barcode identification. The software automatically scans the reagent bottles at digit 1#
+reagent. The barcode scanned by the software is the same as the actual one, and the
+identification rate is ≥80%. If you can't hear the clip sound of the reagent bottle being stuck in
+place after repeatedly placing the reagent bottle in the correct way, and at the same time the
+components are assembled correctly, the material of the reagent carousel is poor, and the
+carousel needs to be replaced.
+6. Click OK to close the Data Display screen, take out the reagent bottle, and click Continue to
+complete the alignment.
+Figure5–33 Barcode Scanning Position of Reagent Carousel
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 568]
+568
+Figure5–34 Reagent bottle with barcode
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 569]
+569
+Figure5–35
+5.7 Dispensing Carousel Unit
+5.7.1 Dispensing Carousel Position Parameter Alignment
+Alignment criteria: The BM10 pseudo probe (BM10-J05-005) on the sample probe arm is
+aligned with the center of the hole of the reaction carousel pseudo cuvette fixture (BM10-J05-001)
+in the two dilution wells of the dispensing dilution carousel.
+Alignment method and procedure:
+1. Click Dispensing Carousel Stop Offset. Follow the software prompts and steps to complete
+the alignment of the parameters of dilution positions 1# (the lower hole of the dilution carousel
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 570]
+570
+is close to the probe after resetting) and 2#. Use the BM10 pseudo probe and reaction carousel
+pseudo cuvette fixture to complete the alignment. After each click of the arrow and the sample
+probe completes the calibration action, manually press the sample probe to the alignment
+position for confirmation.
+Notes: There are two dilution positions on the dilution carousel, and their numbers are defined
+as: after the dilution carousel is reset, the cuvette position that is closest to the gripper is
+position 2, and the cuvette position that is close to the sample probe is position 1.
+Figure5–36
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 571]
+571
+5.8 Sample Probe Unit Alignment
+5.8.1 Sample Probe Unit Alignment
+Go to Engineering Maintenance Screen -> >Maintenance -> >Alignment -> > Sample Probe
+Unit. The screen is as shown below:
+Note: Alignment of reagent carousel unit in 8.1 must be completed before alignment in this
+chapter.
+Note: The Wash Vertical Position (with real probe) of the probe unit is not required. This
+process is used for on-site alignment by cusomter service.
+5.8.2 Avoidance Reset Alignment
+After entering the Alignment screen, you must execute the alignment avoidance reset before
+activating other processes. If the subsequent alignment fails due to collision and other failures,
+and the alignment cannot be continued, re-execute the process before alignment.
+5.8.3 Sample Probe Washing Horizontal Position
+Alignment criteria: The BM10 pseudo probe (BM10-J05-005) is aligned with the center of the
+hole of the wash well positioning fixture (BM10-J05-004).
+Alignment method and procedure:
+1. Click Washing Horizontal Position. Follow the software steps and prompts, and use the left
+and right arrows to adjust the arm position of the sample probe. Manually move the sample
+probe vertically, so that the pseudo probe fixture is aligned with the center of the hole of the
+fixture in the washing assembly. The locating shaft shall be aligned with the hole of the pseudo
+cuvette fixture, and the clearance shall be even.
+2. If there is a deviation in the radial direction, align the mechanical home position again.
+5.8.4 Sample Probe Horizontal Reverse Compensation
+Alignment criteria: The BM10 pseudo probe (BM10-J05-005) is aligned with the center of the
+hole of the wash well positioning fixture (BM10-J05-004).
+Alignment method and procedure:
+1. Click Sample probe horizontal reverse compensation. Follow the software prompts and
+steps. Use the BM10 pseudo probe and wash well positioning fixture to complete the
+alignment.
+5.8.5 Probe Dispensing Dilution Horizontal Positions 1# and 2#
+Alignment criteria: BM10 pseudo probe (BM10-J05-005) is aligned with the center of the hole
+of the reaction carousel pseudo cuvette (BM10-J05-001) in the dispensing dilution level positions
+1# and 2#.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 572]
+572
+Alignment method and procedure:
+1. Click Dilution Dispensing Horizontal Positions 1# and 2#. Follow the software prompts and
+steps to complete the alignment using the BM10 pseudo probe and the reaction carousel
+pseudo cuvette fixture (BM10-J05-001).
+Figure5–37 Probe Dispensing Dilution Position 1# and 2# Horizontal
+5.8.6 Ra_Rb_Rc_Rd Aspirating Position Horizontal
+Alignment criteria: The BM10 pseudo probe (BM10-J05-005) is aligned to center of the hole of
+the reagent probe horizontal position fixture (BM10-J09).
+Precautions:
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 573]
+573
+1. The probe reagent horizontal position alignment fixture should be placed in the left slot of the
+1# reagent position silkscreen.
+2. First place the reagent probe horizontal position fixture against the small convex ring on the
+inner side of the reagent carousel, and then lay it flat to clamp the outer large convex ring.
+Alignment method and procedure:
+1. Click Ra/Rb/Rc/Rd Aspirate Position Horizontal. Follow the software prompts and steps.
+Refer to 10.1 and adjust the reagent probe arm’s position using the clockwise and
+counterclockwise arrows until the pseudo probe aligns with the four holes in the horizontal
+position alignment tool for reagent probe. The clearance should be even.
+Figure5–38 Reagent Aspirate Horizontal Position
+1
+The horizontal position fixture is placed in the 1# reagent position from inner to outer is
+Ra, Rb, Rc and Rd. The pseudo probe is aligned with the hole and the clearance is
+even.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 574]
+574
+Figure5–39 Reagent Probe Horizontal Reversed Compensations
+1
+Rd position
+5.8.7 Horizontal Position of Probe Aspirating Position
+Alignment criteria: When the sample rack delivery mechanism is in the aspirating position,
+BM10 pseudo probe BM10-J05-005 (or sample probe) is aligned with the hole of 898-003312-00
+pseudo rack BM80 fixture 1# sample hole.
+Alignment method and procedure:
+1. Click the Probe Aspirating Horizontal Position button, and click Continue. After the sample
+probe and sample rack delivery mechanism are reset, proceed to the next step.
+2. Place the 898-003312-00 pseudo sample rack BM80 fixture into the movable guide slot, move
+the fixture along the guide slot, set the micro-steps, and use the up, down, left, and right arrows
+to move the pseudo probe or sample probe, so that the pseudo probe or sample probe is
+aligned with the center of the hole of the fixture and the gap is even.
+3. Click Continue to confirm that the pseudo probe or sample probe is aligned with the center of
+the hole of the fixture.
+4. Remove the alignment tool and click Continue to finish the procedure.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 575]
+575
+Figure5–40 Horizontal Position of Probe Aspirating Position
+5.8.8 Vertical Wash Position (with pseudo probe)
+Alignment criteria: The pseudo probe (BM10-J05-005) is lifted up by the boss of the wash
+assembly. Use the feeler to measure the clearance between the pseudo probe and the guide
+holder as 0.15mm.
+Alignment method and procedure:
+1. Click Vertical Wash Position (with pseudo probe). Follow the software prompts and steps
+and use 0.1 mm/0.2 mm clearance gauge and BM10 pseudo probe to perform the alignment
+until the requirements are met.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 576]
+576
+Figure5–41 Sample Probe Washing Vertical Position (with pseudo probe)
+1
+Use the clearance gauge to measure the clearance between the pseudo probe flange
+and guide base, which shall be 0.1 to 0.2 mm
+2
+The pseudo probe is against the boss of the wash assembly.
+5.8.9 Probe Dispensing Dilution Positions 1# and 2# Vertical
+Extreme Position
+Alignment criteria: In the dispensing dilution positions 1# and 2#, insert the BM10 pseudo
+probe (BM10-J05-005) into the vertical alignment tool (BM10-J05-009) in the dispensing position
+and lift it. Use a clearance gauge to measure the clearance between the pseudo probe and the
+guide base.
+Precautions: When the pseudo probe is inserted into the hole of the fixture, lift the pseudo
+probe and drop down manually to check if it reaches the bottom of the hole.
+Alignment method and procedure:
+1. Click Diluting Vertical Extreme Position. Follow the software prompts and steps and use 0.1
+mm/0.20 mm clearance gauge, BM10 pseudo probe, and sample loading vertical alignment
+fixture to perform the alignment until the requirements are met.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 577]
+577
+Figure5–42 Probe Diluting Position Vertical Extreme Position
+1
+Use the clearance gauge to measure the clearance between the pseudo probe flange
+and guide base, which shall be 0.1–0.2 mm
+2
+The pseudo probe is pushed up by the fixture.
+5.8.10 Reagent Carousel Vertical Extreme Position
+Alignment criteria: In position Ra of positions 1#, 9# and 17# of the reagent carousel, the
+BM10 pseudo probe (BM10-J05-005) inserted into the aspirate vertical alignment fixture (BM10-
+J49-001) for reagent is pushed up. Use the clearance gauge to measure the clearance between
+the pseudo probe and the guide base. The clearance should be 0.15 mm.
+Precautions:
+1. Place the reagent probe vertical aspirating position fixture in the groove on the left side of the
+silkscreen printing of the reagent position, and do not misplace it.
+2. First place the reagent probe horizontal position fixture against the small convex ring on the
+inner side of the reagent carousel, and then lay it flat to clamp the outer large convex ring.
+3. When the pseudo probe is inserted into the hole of the fixture, lift the pseudo probe and drop
+down manually to check if it reaches the bottom of the hole.
+Alignment method and procedure:
+1. Click Reagent carousel vertical extreme position . Follow the software prompts and steps
+and use 0.1/0.20 mm clearance gauge, BM10 pseudo probe and reagent probe vertical
+aspirating position fixture to complete the alignment until the requirements are met.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 578]
+578
+Figure5–43 Reagent carousel vertical extreme position (Ra)
+1
+Use the clearance gauge to measure the clearance between the pseudo probe flange
+and guide base, which shall be 0.1–0.2 mm
+2
+In the reagent positions 1#, 9# and 17#, the pseudo probe is inserted into the Ra hole
+bottom and is pushed up.
+5.9 Cuvette Loader Unit Commissioning
+5.9.1 Cleaning Hopper and Pickup Block
+1. Wear PVC gloves to empty the cuvettes in the hopper.
+2. Wipe the inner wall of the hopper and the pickup block with a dust-free cloth and alcohol, and
+load new cuvettes.
+Precautions: Before placing a large number of cuvettes in the hopper, wipe the inner wall and
+pickup block of the hopper with a dust-free cloth and alcohol. After loading the cuvettes into the
+hopper, shield the top of the hopper with PE film to prevent dust from falling into the hopper and
+contaminating the cuvettes.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 579]
+579
+5.9.2 Cuvette Loader Sensor Status Check
+Alignment criteria: The sensors function normally in the unblocked or blocked state.
+Alignment method and procedure:
+1. Go to Engineering Maintenance Screen -> >Maintenance -> >Alignment -> >Main Unit,
+and select Indicator/Sensor Check.
+2. Use opaque paper to block and unblock the hopper sensor, and check whether the results
+displayed on the screen are consistent with those on the screen.
+3. Place 14 clean cuvettes on the cuvette arraying carousel and 11 on the slideway.
+Figure5–44
+1
+Place 14 clean cuvettes on the cuvette arraying carousel.
+2
+Place 11 clean cuvettes on the slideway.
+4. Click 1 Position on Cuvette Arraying Carousel. When the cuvettes on the arraying carousel
+overlap with those on the slideway, observe if the cuvette counting sensor, buffer track
+occupancy detection sensor, and cuvette arraying carousel sensor on the check screen
+are blocked. If not, check the 14 positions on the cuvette arraying carousel. If the sensor status
+is incorrect, replace it according to the D-115-044469-00BM60 Auto Loading Assembly
+Manufacturing Process of Cuvettes.
+5.9.3 Cuvette Arraying Carousel Cuvette Feeding Position
+Alignment
+Alignment criteria: The cuvette arraying carousel position alignment fixture (898-000603-00)
+can smoothly enter the cuvette arraying carousel cuvette position from the buffer channel without
+interference or jam; the cuvettes can smoothly slide into the cuvette arraying carousel from the
+buffer track.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 580]
+580
+Alignment method and procedure:
+1. Click Cuvette arraying carousel feeding position offset alignment. Follow the software
+steps and prompts to complete the alignment. Align the assembly through the clockwise and
+counterclockwise arrows. Before clicking the arrow each time, take out the fixture, and confirm
+the reaction cuvette distributing assembly after it advances one cuvette position.
+2. After adjusting the cuvette feeding position offset of the cuvette arraying carousel, check if the
+upper surface of the fixture is level with that of the cuvette arraying carousel. If not, readjust it
+according to the Production Process of D-115-044469-00BM60 Cuvette Auto Loader
+Assembly. After adjusting, align the offset again.
+3. Manually put at least 16 empty reaction cuvettes in the buffer channel. If there are any cuvettes
+in the channel, skip this step. Click Continue, and the reaction cuvette distributing assembly
+will load 14 cuvettes automatically. Confirm that the cuvette feeding action of the distributing
+assembly is correct, without errors such as being stuck.
+Figure5–45 Cuvette Arraying Carousel Cuvette Feeding Position Alignment
+1
+The two surfaces are flush.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 581]
+581
+5.10 Gripper Unit Alignment
+5.10.1 Gripper Unit Alignment
+Go to Engineering Maintenance Screen -> >Commissioning -> >Analyzer Commissioning ->
+>Cuvette Gripper Unit.
+Notes:
+1. After the alignment of the dispensing carousel unit in Chapter 5 and the cuvette loading unit in
+Chapter 12 are completed, the alignment in this chapter can be performed.
+2. When pressing the Z axis of the cuvette gripper with your hand, the pressing site should be
+close to the slide side of the Z axis.
+Figure5–46
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 582]
+582
+5.10.2 Avoidance Reset Alignment
+After entering the Alignment screen, you must execute the alignment avoidance reset before
+activating other processes. If the subsequent alignment fails due to collision and other failures,
+and the alignment cannot be continued, re-execute the process before alignment.
+5.10.3 Finger Initial Position
+Alignment criteria: When the finger moves to the initial position, pinch the finger with an
+appropriate force (do not deform or damage the finger), and the finger cannot be closed.
+Alignment method and procedure:
+1. Click Finger Home Position and select Continue to move to the next step.
+2. Slightly squeeze the middle of the finger. The finger cannot be closed. If it does, check the big
+and small cams and click the clockwise and counter-clockwise arrows to adjust them. In case
+that the small cam is in front of the big one, click clockwise to increase the opening parameter;
+otherwise, click counter-clockwise to decrease it, until the requirement is met.
+3. Click Continue, and after confirming that the finger meets the alignment requirements again,
+click Continue continuously to complete the alignment.
+Figure5–47 Cam diagram
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 583]
+583
+1
+Large cam
+2
+Small cam
+3
+Squeezing the middle of the finger
+5.10.4 Alignment of Gripper to Incubation Carousel Horizontal
+Position and Horizontal Reverse Compensation
+Alignment criteria: Finger adjustment fixture BM10-J08-007 is aligned with the center of the
+hole of the pseudo cuvette fixture (BM10-J05-001) or (BM10-J05-002) in the incubation module
+coordinates (10,1: 1st row, 1st column) (10,1: 10th row, 1st column) (1,16: 1st row, 16th column).
+Alignment method and procedure:
+1. Click Incubation carousel horizontal position and horizontal reverse compensation
+alignment. Follow the software prompts and steps to complete the alignment. Use the finger
+adjustment fixture and fixture to complete the alignment. Use the left, right, front, and rear
+arrow buttons to adjust the gripper position. The positioning axis should be aligned with the
+hole of the pseudo cuvette and the clearance should be even. Each time you click an arrow,
+wait for the gripper to respond, then manually press the gripper z-axis assembly down to the
+alignment position for checking.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 584]
+584
+Figure5–48 Incubation Carousel Horizontal Position and Horizontal Reverse
+Compensation Alignment
+5.10.5 Gripper to Horizontal Gripping Position in Cuvette Arraying
+Carousel
+Alignment criteria: The finger adjustment fixture (BM10-J08-007) is aligned with the center of
+the hole of the reaction carousel pseudo cuvette fixture (BM10-J05-001) of the cuvette arraying
+carousel.
+Alignment method and procedure:
+1. Click Horizontal position of the cuvette arraying carousel. Refer to the similar method in
+13.3 and follow the software steps and prompts to finish the commissioning. The locating shaft
+should align with the hole of the cuvette fixture, and the clearance should be even.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 585]
+585
+Figure5–49 Cuvette Arraying Carousel Gripping Position Horizontal
+1
+The alignment tool aligns with the center of the hole of the new cuvette position and the
+clearance is even.
+5.10.6 Gripper to Horizontal Position of Waste Cuvette Discarding
+Position
+Alignment criteria: The finger adjustment fixture (BM10-J08-007) is aligned with the center of
+the hole of the reaction carousel pseudo cuvette fixture (BM10-J05-001) in the discarding position
+of the automatic cuvette discarding mechanism.
+Alignment method and procedure:
+1. Click Horizontal position of waste cuvette discarding position, follow the software prompts
+and steps, and refer to the similar method in 13.3. Use the finger adjustment fixture and the
+reaction carousel pseudo cuvette fixture to complete the alignment. The positioning axis should
+be aligned with the hole of the cuvette fixture, and the clearance should be even.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 586]
+586
+Figure5–50 Cuvette Arraying Carousel Gripping Position Horizontal
+5.10.7 Gripper to 1#/2# Dispensing Dilution Position Horizontal
+Alignment criteria: The finger adjustment fixture (BM10-J08-007) is aligned with the center of
+the hole in the cuvette fixture (BM10-J05-001) in the diluting positions 1# and 2#.
+Alignment method and procedure:
+1. Click Diluting Position 1/2 Horizontal. Refer to 13.3 and follow the software prompts and
+steps to complete the alignment using the finger alignment fixture and the reaction carousel
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 587]
+587
+pseudo cuvette fixture (BM10-J05-001). The locating shaft should align with the hole of the
+cuvette fixture and the clearance should be even. Do not confuse the dispensing dilution
+position 1# with the dispensing dilution position 2#. The fixture position is correct. In the
+software process, first adjust the dispensing dilution position 1#, and then the system
+automatically enters the dispensing dilution position 2#, which is different from the dispensing
+dilution position 1#. Refer to the next step.
+Figure5–51 1#/2# Diluting Position Cuvette Arraying Carousel Horizontal
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 588]
+588
+5.10.8 Gripper Mixing Position Horizontal
+Alignment criteria: The finger adjustment fixture (BM10-J08-007) is aligned with the center of
+the hole of the reaction carousel pseudo cuvette fixture (BM10-J05-001) or (BM10-J05-002) in the
+mixing position.
+Alignment method and procedure:
+1. Click Mixing Position Horizontal, insert the reaction carousel pseudo cuvette fixture (BM10-
+J05-001) into the blending assembly and lay it flat, insert the finger fixture into the finger and
+grasp it, and follow the software prompts and steps to complete the alignment. The positioning
+axis shall be aligned with the hole of the reaction carousel pseudo cuvette fixture (BM10-J05-
+001) and the clearance shall be even. After each click of the arrow, after the gripper completes
+the calibration action, manually press the gripper assembly to the alignment position for
+confirmation.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 589]
+589
+Figure5–52 Gripping Horizontal Position of Mixing Position
+5.10.9 Gripper to Magnetic Separation Carousel IO Port Horizontal
+Position
+Alignment criteria: The finger fixture BM10-J08-007 can align with the center of the gripping
+hole alignment tool BM10-J01-002.
+Alignment method and procedure:
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 590]
+590
+1. Click Magnetic separation IO port horizontal position and put the fixture in the magnetic
+separation operation position and gripper finger.
+2. Refer to the similar method in 13.3 and follow the software steps and prompts to complete the
+alignment of magnetic separate plate horizontal position. The positioning axis shall be aligned
+with the hole of the reaction carousel pseudo cuvette fixture (BM10-J05-001) and the clearance
+shall be even.
+Figure5–53 Gripping Horizontal Position of Magnetic Separation Carousel IO Port
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 591]
+591
+5.10.10 Gripper to Vertical Position of Incubation Carousel
+Alignment criteria: After gripping the cuvette, the distance between the lower end of the finger
+and the flange surface of the reaction cuvette is 0.6±0.9 mm.
+Alignment method and procedure:
+1. Click Vertical gripping position of incubation carousel and follow the software prompts to
+place the three cuvettes in position (1,1), (10,6), and (1,16) of the incubation carousel.
+2. Use the up and down arrows to adjust the gripping position of the finger. The bottom edge of
+the finger is 0.6–0.9 mm away from the flange of the cuvette. Use 0.6 and 0.9 mm clearance
+gauges for measurement.
+Figure5–54 Vertical Position of Gripper to Each Position
+1
+Distance between the lower side of the finger and the flange of the cuvette
+5.10.11 Gripper to Vertical Gripping Position of Cuvette Arraying
+Carousel
+Alignment criteria: After gripping the cuvette, the distance between the lower end of the finger
+and the flange surface of the reaction cuvette is 0.6±0.9 mm.
+Alignment method and procedure:
+1. Place one cuvette on the cuvette arraying carousel.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 592]
+592
+2. Click Vertical gripping position of new cuvette position. Refer to 13.9. Follow the software
+prompts and steps to complete the alignment.
+5.10.12 Gripper to Vertical Position of Waste Discarding Position
+Alignment criteria: After gripping the cuvette, the distance between the lower end of the finger
+and the flange surface of the reaction cuvette is 0.6±0.9 mm.
+Alignment method and procedure: Click Vertical position of waste cuvette discarding
+position. Follow the software prompts and steps and refer to 13.9. Use a clearance gauge to
+complete the alignment.
+5.10.13 Gripper to Vertical Gripping Position of Dispensing
+Dilution Position
+Alignment criteria: After gripping the cuvette, the distance between the lower end of the finger
+and the flange surface of the reaction cuvette is 0.6±0.9 mm.
+Alignment method and procedure:
+1. Place one cuvette in the 1#/2# diluting position.
+2. Click Vertical gripping position of dilution position. Refer to 13.3 and follow the software
+steps and prompts to complete the alignment with a clearance gauge.
+5.10.14 Gripper to Vertical Position of Mixing Position
+Alignment criteria: After gripping the cuvette, the distance between the lower end of the finger
+and the flange surface of the reaction cuvette is 0.6±0.9 mm.
+Alignment method and procedure: Click Mixing vertical gripping position. Follow the
+software prompts and steps and refer to 13.9. Use a clearance gauge to complete the alignment.
+5.10.15 Gripper to Vertical Position of Magnetic Separation
+Carousel IO Port
+Alignment criteria: After gripping the cuvette, the distance between the lower end of the finger
+and the flange surface of the reaction cuvette is 0.6±0.9 mm.
+Alignment method and procedure: Click Vertical position of magnetic separation
+carousel IO port. Follow the software prompts and steps and refer to 13.9. Use a clearance
+gauge to complete the alignment.
+5.10.16 Ion Fan Status Detection
+Note: It is better to perform a mechanical reset after the mechanical position alignment of the
+analyzer is completed, and the light shielding mechanism covers the photometer holes.
+Alignment criteria:
+1. When the pickup mechanism moves, the two indicators of the ion fan stay green.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 593]
+593
+2. After the pickup mechanism stops moving, the two indicators of the ion fan will go off after 3
+seconds.
+Figure5–55
+Alignment method and procedure:
+1. Go to Engineering Maintenance Screen -> >Commissioning -> >Main Control Unit and
+click Mechanical reset of analyzer.
+2. Observe whether the two indicator lights of the ion fan stay green when the hopper pickup
+mechanism moves, and whether the ion fan stops after the pickup mechanism stops.
+Notes:
+1. When the pickup mechanism moves normally, the ion fan indicator does not light up:
+1)Check if the ion fan has normal configuration parameters. See Section 3.7 for detailed
+operations.
+2)Check if the ion fan wiring is normal.
+2. The two indicators of the ion fan are as follows: The upper indicator stays green, and the lower
+indicator stays red, indicating that the internal circuit of the ion fan is abnormal. Replace an ion
+fan and check it again.
+5.11 Fluidic Unit Commissioning
+5.11.1 Introduction
+Go to Engineering Maintenance Screen -> >Commissioning -> >Analyzer Commissioning ->
+>Fluidic Unit Commissioning.
+1. Before commissioning, the mechanical position of the main unit has been aligned.
+2. Before commissioning, check the connection of each tubing.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 594]
+594
+3. First perform the immersion of the substrate tubes through 4 Substrate Tube Immersion and
+then perform the 5 to 9 fluidics detection items followed by 113 fluidic priming items; then enter
+the flow test unit; finally preform the commissioning of fluidics sensor detection unit.
+4. To check and confirm the status of each syringe, click the Common Functions, and select the
+Syringe Detection to reset each syringe.
+5. The water used for commissioning must be fresh pure water.
+6. In case of any chemical solution (e.g. wash buffer or substrate) leakage or dropping from the
+fluidics, it is required to wear gloves to tighten the connectors, and clear the leakage with tissue
+or cloth.
+5.11.2 Connecting External Tube
+1. Waste tube: Connect the two waste connectors in the middle of the fluidic inlet/outlet assembly
+to the waste container (it is recommended to use a large container to reduce the number of
+water pouring) or the waste discharge tube. The waste tube should be connected separately
+and should not be connected in parallel with the waste tube of other analyzers (unless other
+anti-backflow measures are taken) to prevent the waste from backflowing. If necessary,
+connect the liquid sensor assembly 115-021466-00 to the terminal of the assembly.
+Figure5–56 Connection demonstration
+2. Inlet tube: Prepare a clean empty container. Connect the wash buffer tank cover assembly 115-
+028673-00 to the inlet port of the fluidic inlet/outlet assembly with a hose and place it into the
+clean container.
+Note: The waste tube and the waste aspirating tube cannot be connected in parallel with other
+analyzers. The time of discharging waste is different between the analyzers that are connected
+to the same waste tube. When the pressure inside the waste tube is too high, the waste liquid
+inside the waste tube will not flow out or flow backwards naturally with gravity.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 595]
+595
+3. If it is not in the magnetic separation carousel, the magnetic separation dispensing and aspirate
+probes should be installed in a clean container to prevent the liquid in the probe from throwing
+to the board and causing damage. Keep the substrate probe in the container. Note that the
+tube outlet position of the preheating block cannot be folded (the substrate tube can be fixed
+properly). Do not dispense liquid in the sealing bag. Otherwise, the bag may leak.
+5.11.3 Installing Sample Probe
+First, check if the sample probe is calibrated as per the requirements in D-115-012013-00 Sample
+Probe Assembly Production Process and if the probe has a barcode label for tracing. Then, install
+the probe onto the probe arm according to the following method.
+1. Power off the instrument, wear an anti-static bracelet, and wear clean anti-static gloves.
+2. Loosen the two screws on the probe arm to fix the level detection board and make the board
+movable.
+3. First, insert the probe into the guide base of the probe arm. At the same time, the light shield
+plate of the probe is inserted into the optocoupler of the liquid level detection board. Then, use
+two spring guide posts with an anti-collision spring to fix the probe on the arm and tighten it with
+a slot-headed screwdriver.
+4. Adjust the position of the liquid level detection board so that the outer wall of the optocoupler is
+in the middle of the opening between the light shieldplate of the probe and the flange. Tighten
+the two M3 screws on the fixing board. Tightening torque: 4–5 kgf.cm.
+5. Check the installation of the grounding connector. The two screws should be tightened, and
+there should be no change in the installation position. To adjust the position of the grounding
+connector, tighten the fixing screws again, and the position of the screws shall be consistent
+with the previous marked position in the drawing.
+Figure5–57 Wiring Check
+1
+The wiring harness is not tightly connected to the board connection terminal
+2
+Grounding connector and its fixing screws
+6. Check repeatedly three times: Manually lift the sample probe slowly to make the light shield
+plate higher than the board optocoupler, and the probe can fall back automatically after
+releasing the hand. During the process, the optocoupler does not interfere with the light shield
+plate or the probe flange.Connect the probe cable to the level detection board.
+7. Connect the probe cable to the level detection board.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 596]
+596
+8. Tighten the connection between the probe and the tube connector (note: When tightening the
+connector, manually fix the black connector on the tube, rotate the PEEK connector on the
+sample probe, and tighten it to prevent the hose from twisting; avoid damaging the trace label
+on the probe during operation).
+Figure5–58 Two screws on level detection board
+1
+Loosen the two screws and fix the probe. Adjust the position of the board and tighten
+it.
+Figure5–59 Installing Sample Probe
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 597]
+597
+1
+Two spring guide posts with the anti-collision springs
+2
+Sampe probe
+Figure5–60 Position of Optocoupler Outer Arm
+1
+The optocoupler outer arm is in the middle of the opening between the light shield plate
+(red) and the flange (blue)
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 598]
+598
+Figure5–61 Wiring and Tubing
+1
+Secure the black connector, and rotate and tighten the PEEK connector
+2
+Connector cable
+5.11.4 Checking Floater and Optical Coupler
+Alignment criteria:
+1. Read and display all floater statuses (ON or OFF), when the floater status changes, the
+corresponding status display will also be updated.
+2. The status of the wash buffer tank is read and displayed (blocked or not blocked). When the
+status is changed, the corresponding status is refreshed.
+Precautions: Do not contaminate or soil the floater during operation; otherwise, you should
+clean the floater.
+Alignment method and procedure:
+1. Click Floater and Optical Coupler Test. The window pops up to read and display the statuses
+of all the floaters and wash buffer tank sensors. The status of the components is refreshed in
+real time (i.e., the physical status of the components is changed, and the corresponding status
+on the screen is also refreshed).
+2. Change the position of the two floaters of the buffer tank of the wash buffer. Check if the floater
+position matches the status in the table below.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 599]
+599
+Container
+Floater name
+Floater position
+Displayed
+status
+Wash buffer
+tank
+High level floater of wash buffer tank
+(FS01)
+Low level
+OFF
+Low level floater of wash buffer tank
+(FS02)
+Overflow floater of wash buffer tank
+(FS05)
+High level floater of wash buffer tank
+(FS01)
+High level
+ON
+Low level floater of wash buffer tank
+(FS02)
+Overflow floater of wash buffer tank
+(FS05)
+External
+waste
+container
+Floater of external waste container
+(FS04)
+Low level
+OFF
+High level
+ON
+3. Plug the waste floater to the terminal of the fluidic connector assembly at the rear of the main
+unit, manually switch the physical position of the floater, and check that the status of the floater
+is consistent with the above table.
+4. Manually change the occlusion status of the detection sensors for wash buffer tanks, and
+check that the optical coupler status is correct.
+Optical Coupler name
+Physical status
+Displayed status
+Wash buffer tank sensor
+Unblocked
+Unblocked
+Blocked
+Blocked
+5.11.5 Vacuum Pressure Check
+Alignment criteria: The main vacuum pump LP02/LP03 works normally. The screen displays
+that the pressure is less than -60 kPa (relative pressure).
+Alignment method and procedure:
+1. Select Vacuum Pressure Check and the vacuum pressure check window pops up. Select the
+Search button under Atmospheric to display the local atmospheric pressure. Click Config to
+configure the atmospheric pressure.
+2. Then click Create Vacuum and the pump starts working. Click Start in the lower left corner of
+the screen and wait for the software to draw the vacuum pressure curve.
+3. Check if the displayed primary vacuum pressure is less than -60KPa and then click Stop to
+release the vacuum and turn off the pump. Select Exit to exit the screen.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 600]
+600
+Figure5–62 Vacuum pressure check screen
+5.11.6 Drain Tube Test (The process automatically opens and
+starts automatic liquid intake)
+Alignment criteria:
+1. Confirm that the liquid drainage devices and tubes are properly connected. Check if magnetic
+separation aspirate tubes and waste aspiration probe tubes are connected correctly.
+2. No leakage occurs in the related tubes.
+3. No columnar liquid remains in the waste tube.
+Alignment method and procedure:
+1. Click Check Drain Tubes and select Continue. The waste pump are turned on. Check that
+there is gas blowing out from the outlet of the waste liquid tube.
+2. Click Continue. Follow the software steps and prompts to check the waste discharge of the
+wash assemblies, reagent compartment, and the two substrate bottles. All tubes function
+normally. Both use purified water as waste. Do not pour water on the cold-end fan.
+3. Remove the four aspirate probes (A1–A4) of the magnetic separation unit, immerse them in
+ultra-pure water, manually push them out of and in the water repeatedly, and observe that the
+air-liquid interface of the four aspirate probes moves to the peristaltic pump and can aspirate.
+Observe and confirm that the aspirated waste can be discharged from the waste outlet.
+4. Place the waste discarding position into the cuvette with 500 μL purified water, and check if the
+waste aspirated by the waste probe can be discharged from the waste outlet.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 601]
+601
+5. Finally, check and ensure no leakage occurs to the drain tubes.
+5.11.7 Configuring Fluidic Parameters
+Go to Engineering Maintenance Screen -> >Commissioning -> >Analyzer Commissioning ->
+>Fluidic Unit Commissioning.
+Alignment criteria: Check that the parameter Is Fluidic Alignment Finished is set to 1.
+Alignment method and procedure: Click Configure Fluidic Parameters and follow the
+software prompts and steps to set the parameter Is Fluidic Alignment Finished to 1.
+5.11.8 Washing Substrate Tube and Priming Wash Buffer (no
+separate process is required after the parallel process is
+completed)
+Precautions:
+1. The substrate tube should have been immersed for 4 hours. If not, perform the wash buffer
+priming procedure and the subsequent substrate-related alignment procedure in Chapter 15, or
+install the front cover assembly in Chapter 16.
+2. If the connector is leaking, tighten the connector with gloves and then turn 1/4 circle with
+needle nose pliers or a wrench.
+3. Avoid contact of the substrate needle with other objects or liquids, otherwise rinse with acidic
+wash buffer and purified water.
+4. The waste flows continuously, there are no bubbles in the relevant tubes and syringes, and
+there is no leakage, and the probe washing assemble cannot overflow.
+Go to Engineering Maintenance Screen -> >Alignment -> >Analyzer Alignment ->
+>Substrate Tube Cleaning and Separation Buffer Priming.
+Alignment criteria:
+1. Clean substrate tubes and remove bubbles from the tubes.
+2. Install the substrate tube cover. The substrate tube end is 1.5 to 2 mm longer than the cover.
+3. Prime the interior and exterior wash tubes of the probe and empty the air bubbles.
+4. Prime the magnetic separation tubes and empty the air bubbles.
+5. There is no liquid leakage or liquid spraying in the relevant tubes (if there is liquid spraying, the
+power shall be turned off immediately)
+Alignment method and procedure:
+1. Check the substrate tubes for leaks. Check if the wash buffer tank contains at least 2/3 wash
+buffer.
+2. Tighten the acid wash solution cap and take out the two bottles of acid wash solution. Use
+clean seal bag to pack them and avoid contaminating the plug on the bottom. Leave the
+piercing probe position vacant. Wash the two piercing probe and substrate bottles with purified
+water, clean them, and dry them.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 602]
+602
+3. Prepare a waste container and two substrate bottle fixtures. Fill each of them with 40 mL of
+deionized water. Place the two substrate bottle fixtures in positions 1# and 2# of the substrate
+box and loosen the cap.
+4. Place the substrate tube in the waste container and fix it with TESA4298 tape. Note: 1) The
+waste container should be placed flat, and the magnetic separation hose or wire should not be
+pressed. Check that the magnetic separation D1–D4 dispensing probes are in a clean, open
+container.
+Figure5–63
+5. Go to Engineering Maintenance Screen -> >Commissioning -> >Analyzer
+Commissioning -> >Auto Priming and Emptying, and click Substrate Tube Cleaning and
+Separation Buffer Priming. After the above preparations are completed, enter the second
+step of the process. Click Continue to enter the screen and start the substrate tube wash and
+wash buffer priming (combined priming). Time: 90 s: Note:
+1)The water outflows continuously, and the probe wash well assemble cannot overflow.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 603]
+603
+2)Make sure that there are no bubbles or leakage in the each connector of relevant tubes and
+syringes. If there are air bubbles in the magnetic separation phase 4 dispensing tube, lift the
+dispensing probes. When dispensing, the tube should be unplugged to drain the air bubbles
+from the probes. Check the liquid outlet sequence during priming. The liquid outlet sequence is
+D2->D3->D4->D1.
+3)If there are bubbles or the tube is not fully filled after priming, perform wash buffer priming
+commands 10 times and check whether the alignment index is met.
+6. Perform substrate tube washing independently (no separate process is required after the
+parallel process is completed). Place the two purified water bottles in positions 1# and 2# of
+the substrate box, loosen the cap of the bottles, wash the substrate tubes with purified water,
+and wash the substrate tubes 60 times alternately. Check during the process: After the liquid is
+drained, the liquid column in the transparent substrate tube aspirates normally. There are no
+large air bubbles in the substrate syringe and few small air bubbles around the piston, reducing
+the impact on the subsequent substrate dispensing volume test.
+After washing and priming, cut the substrate tube.
+7. Take the substrate tube out of the waste bottle and wipe the substrate tube with a dry dust-free
+cloth.
+8. Wear primary PVC gloves and take the substrate tube out of the waste bottle. Use a ruler or
+vernier caliper (adjust the caliper to 280 mm in length and lock it). Measure the substrate tube
+length from the top of the substrate preheating block. The tube length from the outlet of the
+preheating assembly to the substrate inlet is 270 to 275 mm. Cut off the excess hose (cut the
+tube end vertically). Then put the substrate tubes 1# and 2# back into the waste bottle. Excess
+hose cutting method:
+1)Measure the substrate tube length from the top of the substrate preheating block, hold the tube
+in the 266 to 269 mm position by hand, extend the excess hose into the hole of the Teflon tube
+cutting fixture (0040)898-001810-00, and press down quickly to cut off the excess hose.
+2)Use a handheld magnifier to check that the end face of the hose cut is flat and that the inner
+diameter of the tube orifice is regular.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 604]
+604
+Teflon tube cutting fixture
+1: Key LED
+Handheld magnifier
+The hose cut section is flat
+The hose cut section is
+uneven, and the inner
+diameter of the tube orifice is
+irregular
+9. Check the inner hole of the substrate tube protective sleeve, the threaded end surface, and the
+edge of the bottom hole. There shall be no burrs, impurities, or uneven machining marks. Then
+insert the substrate tube into the substrate tube protective sleeve by aligning the inner hole of
+the sleeve. Gently insert it. Do not swing and skew, and screw it on the connector (not
+tightened securely).
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 605]
+605
+10.Adjust the installation position of the substrate tube protective sleeve so that the substrate
+tube exposes the protective sleeve by 1.5 to 2 mm.
+Figure5–64 Total Length of Exposed Tube
+1
+The total length of the substrate tube exposed in the substrate preheating block is 270
+to 275 mm
+2
+Substrate preheating block top surface
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 606]
+606
+Figure5–65 Position of Substrate Protective Sleeve
+1
+Pipe end is 1.5 to 2 mm longer than protective sleeve
+After the substrate tube washing and wash buffer priming are completed, configure the fluidic
+priming parameter as 1.
+11.After substrate tube washing and wash buffer priming are completed, click Continue to exit
+the process.
+5.12 Fluidic Priming Unit (to be used as needed
+during maintenanc
+5.12.1 Adjusting Local Atmospheric Pressure
+Application scenario: Local atmospheric pressure needs to be reconfigured
+Procedure:
+1. After starting the operating software, with ServiceUser or above permission, go to System ->
+>Maintenance -> >Installation Maintenance and click Engineering Maintenance Software
+to open the engineering maintenance software.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 607]
+607
+Figure5–66
+2. Enter the engineering maintenance software.
+Figure5–67
+3. Go to Engineering Maintenance -> >Commissioning -> >Commissioning -> >Fluidic Unit
+Commissioning -> > Vacuum Pressure Check. Click Query to query the current atmospheric
+pressure of the instrument. If it is not the local atmospheric pressure, change the value to the
+local atmospheric pressure and click Config.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 608]
+608
+5.12.2 Wash Buffer Auto Aspiration Test
+Application scenario: Wash buffer is not aspirated automatically. It is necessary to re-enable the
+wash buffer auto aspirate function.
+Procedure:
+1. Confirm that the wash buffer is loaded successfully. You can check the wash buffer inventory
+on the consumable screen or through the wash buffer indicator. (An indicator that is steady on
+or goes off indicates that loading is successful, and flashing indicates that reloading is
+required.)
+Figure5–68
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 609]
+609
+Figure5–69
+2. Enter the priming/commissioning screen through Engineering Maintenance Software ->
+>Commissioning -> >Commissioning -> >Fluidic Priming Unit -> >Wash Buffer Auto
+Aspiration Test.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 610]
+610
+Figure5–70
+Figure5–71
+3. Click Continue and observe if the 5L wash buffer tank can feed normally. If so, click Continue
+until the process exits automatically.
+5.12.3 Magnetic Separation and Internal/External Wall Cleaning of
+Probe Tube Infusion
+Application scenario: Air bubbles exist in the magnetic separation dispensing tube or probe inner
+and outer wall tubes and need to be re-primed.
+Procedure:
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 611]
+611
+1. Remove magnetic separation dispense probes D1, D2, D3, and D4 and place them in an open
+container. (Note: Be sure to take them out. Otherwise, wash buffer will be directly primed into
+the magnetic separation carousel during priming, causing overflow.)
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 612]
+612
+Figure5–72
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 613]
+613
+2. Confirm that the 5L wash buffer tank is filled with at least one-half of the wash buffer.
+3. Enter the priming/commissioning screen through Engineering Maintenance Software ->
+>Commissioning -> >Commissioning -> >Fluidic Priming Unit -> >Magnetic Separation
+and Probe Interior and Exterior Wash Tube Priming.
+Figure5–73
+Figure5–74
+4. According to the default number of times of priming 20, click Start to perform priming. (Note:
+No countdown is set for the priming count. The Start button is grayed out during priming, and
+the Start button returns to the clickable state after priming ends.)
+5. After priming, use a clean dust-free cloth or tissue to dry the magnetic separation dispense
+probe, and install the magnetic separation dispense probes according to the identifiers D1, D2,
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 614]
+614
+D3, and D4. (Note: Be sure to install the magnetic separation dispense probes according to the
+identifiers D1, D2, D3, and D4. Otherwise, magnetic separation overflow may occur.)
+6. Note: The D1 tube cannot pass through the front. It should be routed from below the aspirate
+tube on the back to avoid interference with the gripper.
+Figure5–75
+5.12.4 Configuring Diluted Acid Wash Buffer
+1. The acid wash solution is diluted in a ratio of about one volume of wash buffer to five volumes
+of purified water, that is, the concentration of the acid wash solution 105-005388-00 (20 mL of
+the stock solution in the bottle) filled with purified water meets the requirements. If a large bottle
+of acid wash solution is used, add the stock solution of 20±1 mL acid wash solution to the
+empty clean substrate bottle and fill it with purified water. Care should be taken to prevent
+contamination during liquid pouring and transfer operations.
+2. After filling, tighten the cap and invert the bottle at least 30 times to fully dissolve and mix the
+liquid in the bottle.
+3. After mixing, allow the cap to stand upwards for 10 minutes before use.
+5.12.5 Cleaning and Priming Substrate Tubes
+Application scenario: Substrate background gives high values or SD > 200. The substrate tube
+needs to be cleaned and primed again.
+Procedure:
+1. Prepare the materials.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 615]
+615
+Material
+Quantity
+Fluid
+Remarks
+Diluted acid wash
+solution
+1
+Not less than two-thirds
+per bottle
+The acid stock solution bottle
+can be used by adding
+deionized water to the bottle
+shoulder
+Deionized water
+(pure water)
+2
+Not less than two-thirds
+per bottle
+Use two clean substrate
+bottles in the accessory box
+Substrate
+1
+Not less than 300T per
+bottle (300T/500T
+specifications)
+The actual substrate needs
+to be scanned and loaded
+during priming
+2. Overall process.
+Pro-
+ce-
+dure
+Prime/Empty
+Load by Selected Channel:
+Corresponding Object
+Channel and Number of Times
+Before priming: Please remove the substrate probe and place it in an open container, with
+the probe as vertical as possible. Avoid contamination of the substrate probe during the
+process.
+1
+Empty
+Bare empty
+Substrate bottle 1*10 times,
+substrate bottle 2*10 times
+2
+Prime
+Deionized water
+Substrate bottle 1*10 times,
+substrate bottle 2*10 times
+3
+Empty
+Bare empty
+Substrate bottle 1*10 times,
+substrate bottle 2*10 times
+4
+Prime
+Acid wash solution
+Substrate bottle 1*5 times,
+substrate bottle 2*10 times,
+substrate bottle 1*5 times
+5
+Soaking
+Acid wash solution
+Soaking time: 15–30 min
+6
+Empty
+Bare empty
+Substrate bottle 1*10 times,
+substrate bottle 2*10 times
+7
+Prime
+Deionized water
+Substrate bottle 1*20 times,
+substrate bottle 2*70 times
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 616]
+616
+Pro-
+ce-
+dure
+Prime/Empty
+Load by Selected Channel:
+Corresponding Object
+Channel and Number of Times
+Substrate bottle*50 times
+8
+Empty
+Bare empty
+Substrate bottle 1*10 times,
+substrate bottle 2*10 times
+During priming: Clean the waste liquid in the open container in time to avoid
+contamination of the substrate probe.
+9
+Prime
+Substrate (before priming, scan
+the code and perform loading
+on the consumable screen.
+Otherwise, the inventory is
+inaccurate.)
+Substrate bottle 1*20 times,
+substrate bottle 2*20 times
+Substrate bottle 1*20 times,
+substrate bottle 2*20 times
+After priming: Reinstall the substrate probe.
+3. Enter the priming/commissioning screen through Engineering Maintenance Software ->
+>Commissioning -> >Commissioning -> >Fluidic Priming Unit -> >Substrate Tube
+Washing and Priming.
+Figure5–76
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 617]
+617
+Figure5–77
+4. Enter the Empty Substrate Tubes screen and perform the various steps in 1) Overall process
+in this screens. (Note: This process is the process used in production. In the installation
+process by the engineer, only the priming function is used to complete all steps in 1) Overall
+process.
+5. After the above steps are completed, exit the Empty Substrate Tubes screen, and then click
+Exit to exit the whole process without performing other operations.
+Figure5–78
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 618]
+618
+5.12.6 Configuring Fluidic Priming Parameters
+Prerequisites: Complete Wash Buffer Auto Aspiration Test, Magnetic Separation and Probe
+Interior and Exterior Wash Tube Priming, and Substrate Tube Washing and Priming.
+Configure fluidic priming parameters.
+Procedure:
+1. Enter the parameter configuration screen through Engineering Maintenance Software ->
+>Commissioning -> >Commissioning -> >Fluidic Commissioning Unit -> >Configure
+Fluidic Parameters.
+Figure5–79
+Figure5–80
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 619]
+619
+2. The parameter Is Fluidic Alignment Finished is configured before delivery and can be
+skipped directly. When entering the Fluidic Prime Complete parameter screen, change the
+parameter to 1, click Config, and then click Exit.
+3. Click Continue to end the process.
+Figure5–81
+5.13 Fluidic Unit Testing and Sensor Detection
+5.13.1 Substrate Priming and Back Aspirate Volume Alignment
+Alignment criteria: Empty the air bubbles in the tube and prime the substrate. After substrate
+back aspirate, the end of the substrate column is 0– 5mm away from the upper side of the
+preheating module.
+Precautions:
+1. Prevent the substrate probes and piercing probes from being contaminated; otherwise, wash
+them with acid wash solution and purified water.
+2. When no contamination and leakage occur, the substrate bottle can be used repeatedly. Store
+them in clean sealing bags to avoid pollution or contamination.
+Alignment method and procedure:
+1. Prepare two substrate bottles and one waste container.
+2. Remove the substrate probes and place them above the waste tank and fix them on the top of
+the bottle with high temperature tape.
+Go to Engineering Maintenance Screen -> >Commissioning -> >Analyzer
+Commissioning -> >Auto Priming and Emptying, and click Substrate Priming and Back
+Aspirate Volume Alignment to enter the process screen.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 620]
+620
+3. Perform substrate priming for the substrate tube according to the software prompts and steps.
+Perform substrate priming for 40 times after substrate priming. Check if there are air bubbles in
+the substrate tube during priming.
+4. The chemiluminescent substrate solution remains on the piercing probe.
+5. After substrate priming, proceed to the next step to access the substrate back aspiration air
+volume alignment. Follow the software prompts and steps to complete the alignment.
+Figure5–82 Substrate aspirated back to align with top of preheating module
+1
+The liquid-air interface in the transparent tube is within 0–5mm from the top surface of
+the preheating block.
+6. After the amount of the air aspirated back meets the requirements, click Continue to proceed
+to the next step. Click Continue to save the parameters and exit after the alignment is
+completed.
+7. Attach the installed substrate probe into the magnetic separation substrate holder with one
+knurled capscrew (030-000796). During operation, avoid touching the position where the
+tubing comes into contact with the substrate. Keep the two bottles of substrate in their positions
+for the following operation.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 621]
+621
+Figure5–83 Reinstalling Substrate Probe to Fixing Base
+1
+The liquid-air interface in the transparent tube is within 0–5mm from the top surface of
+the preheating block.
+2
+Knurled capscrew
+5.13.2 Probe Wash Pressure Test
+Alignment criteria: The maximum probe wash pressure is within 120– 40kPa, and the
+maximum probe wash well exterior pressure is within 10–35kPa.
+Alignment method and procedure:
+1. Click Probe Wash Pressure Test. The software completes the test automatically, displays the
+maximum wash pressure value, and gives a judgment conclusion. The pressure should meet
+the test requirements.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 622]
+622
+Figure5–84
+5.13.3 Probe Inner Wall Clog Sensor Detection
+Alignment criteria: The pressure values should meet the following requirements:
+1. 82.0kPa < P0 < 124.0kPa
+2. P0-Pmin < 35.0kPa
+3. 234kPa < Pmax < 379.0kPa
+Preparation before operation: Use a pipetting gun to aspirate ≥500 μL of purified water and
+load into a new cuvette. Place the cuvette in position 1# of the dilution carousel, and place
+another new empty cuvette in position 2# of the dilution carousel.
+Alignment method and procedure:
+1. Go to Commissioning -> >Analyzer Commissioning -> > Fluidic Detection Unit -> >Probe
+Inner Wall Clog Sensor Detection.
+2. Click Start. The software automatically completes the test, displays the measured pressure
+values, and gives test results.
+3. During the probe inner wall clog sensor detection, observe whether there is any inclined spray.
+If yes, check whether there is foreign matter blocking the inner wall of the sample probe. Use
+the probe unclogging device or stylet for handling.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 623]
+623
+Figure5–85
+5.13.4 Probe Outer Wall Clog Sensor Detection
+Alignment criteria: The pressure values should meet the following requirements:
+1. -20.0 kPa < P0 - Patm < 20.0 kPa, Patm is local atmospheric pressure.
+2. 10.0 kPa < P1max - P0 < 35.0 kPa.
+Alignment method and procedure:
+1. Go to Commissioning -> >Analyzer Commissioning -> > Fluidic Detection Unit -> >Probe
+Wall exterior Clog Sensor Detection.
+2. Click Start, confirm according to the software prompt, and click OK. The software automatically
+completes the test, displays the measured pressure values, and automatically gives the test
+results.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 624]
+624
+Figure5–86
+5.13.5 Wash Buffer Bubble Optical Coupler Calibration and
+Detection
+Go to Engineering Maintenance -> >Commissioning -> >Commissioning>Fluidic Detection
+Unit -> >Sensor Detection and Detection.
+Alignment criteria: The software prompts the detection result to be successful.
+Precautions:
+1. Check if the inventory of the diluted wash buffer is less than 2/3.
+2. Check if the inventory of the wash buffer tank is no less than 1/3, and that of the buffer tank is
+no more than 2/3.
+3. The buffer bubble optical coupler detection process may fail without water.
+4. Before the test, enter the parameter configuration and configure the fluidic prime parameter as
+1. If substrate tube cleaning and prime is configured, skip this step.
+5. If automatic liquid intake stops, go to Engineering Maintenance Screen -> >Commissioning
+-> >Commissioning -> >luidic Priming Unit -> >Wash Buffer Auto Aspiration Test, click
+Continue to enter the next step, and click Continue to exit the process.
+Alignment method and procedure:
+1. Under the Optical Coupler Calibration and Detection screen, enter the Wash Buffer
+Bubble Optical Coupler Calibration and Wash Buffer Bubble Optical Coupler Detection
+respectively. Complete the wash buffer bubble optical coupler calibration and detection
+according to the screen prompts. Take out and put the wash buffer tank cover assembly
+according to the software prompts during alignment. It is required that the calibration and
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 625]
+625
+detection should be successful, and the calibration values and detection results should be
+recorded in the record sheet. Click Save to export the test results as text. (The buffer bubble
+optical coupler detection process may fail without water. If the detection fails, please feed back
+to R&D for confirmation.)
+2. After detection and calibration, restore the wash buffer inlet tube.
+5.13.6 Substrate Aspirating Sensor Calibration
+Alignment criteria: The auto calibration of substrate aspirating sensor is success.
+Precautions: This process can only be aligned after the substrate priming is completed.
+Alignment method and procedure:
+1. Fill substrate position 1 with substrate solution and loosen the cap.
+2. Click 1 Substrate Aspirating Sensor Calibration, and click Continue. The software will
+automatically perform alignment and display the calibration results. It is required that the
+calibration is successful and the calibration values are recorded in the record table.
+3. Click Exit, and click Continue. The commissioning procedure is complete.
+Figure5–87 Substrate Aspirating Sensor Calibration
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 626]
+626
+Figure5–88 Substrate Aspirating Sensor Test
+5.13.7 Substrate Aspirating Sensor Test
+Alignment criteria: The auto test of substrate aspirating sensor is successful.
+Precautions: This procedure can be performed only after the successful alignment. When
+performing substrate aspirating senso test, remove the substrate probe and place it in the waste
+container (see 5.3 for illustration). After the test, restore the substrate probe.
+Alignment method and procedure:
+1. Fill substrate position 1 with substrate solution and loosen the cap.
+2. Click 2 Substrate Aspirating Coupler Test, and click Continue. Follow the software prompts
+and steps to remove and place the substrate bottle, perform alignment and display the test
+results. It is required that the test is successful and the results are recorded in the record table.
+Click Save to export the test results as text. The directory is as follows: D:\Mindray\CL2600i
+\WorkStation\EngineerSoft-CL2600i or EngineerSoft\SAD_1_WorkDirectory.
+5.13.8 Substrate Injection Sensor Calibration
+Alignment criteria: The auto calibration of substrate dispensing sensor is successful.
+Precautions: The alignment of this step can only be done after back aspirate air for substrate is
+completed.
+Alignment method and procedure:
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 627]
+627
+1. Fill substrate position 1 with substrate solution and loosen the cap.
+2. Click 3 Substrate Dispensing Sensor Calibration, and click Continue. The software
+automatically pick the cuvettes to the magnetic separation carousel for alignment. After the
+cuvettes are discarded, the calibration results are displayed. It is required that the calibration is
+successful and the calibration values are recorded in the record table. Click Exit, and click
+Continue. The commissioning procedure is complete.
+Figure5–89 Substrate Injection Sensor Calibration
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 628]
+628
+Figure5–90 Substrate Injection Sensor Test
+5.13.9 Substrate Injection Sensor Test
+Alignment criteria: The auto test of substrate dispensing sensor is success.
+Precautions: This procedure can be performed only after the successful alignment.
+Alignment method and procedure:
+1. Substrate position 1 is loaded and the bottle cap is loosened. Click 4 Substrate Dispensing
+Optical Coupler Test and click Continue. The software automatically grabs the cuvettes to
+the magnetic separation carousel for alignment. After that, the cuvettes are discarded and the
+test results are displayed. The test results are recorded in the record table.
+2. After performing the commissioning, unscrew the connector of the protective sleeve of the
+substrate tube, gently pull out the substrate tube, and wipe it with a dry, clean dust-free cloth.
+When inserting it into the sleeve, align it with the inner hole of the sleeve and gently insert it
+without wobbling and skewing; then hand-tighten the retaining connector without using tools.
+Note: If there is any residual liquid in the substrate tube after the substrate tube is wiped with a dry
+lint-free cloth, use a syringe filled with purified water to flush the sleeve for 10 times. After rinsing,
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 629]
+629
+use an air gun to dry the sleeve. If there is no water mist at the air outlet of the sleeve, then the
+sleeve can be considered dry.
+Figure5–91
+1
+Protective sleeve of substrate tube
+2
+Syringe
+5.14 Temperature Control Unit Commissioning
+5.14.1 Temperature Control Unit Commissioning
+Select
+Engineering
+Maintenance
+Screen>>Commissioning>>Analyzer
+Commissioning>>Temperature Control Unit.
+5.14.2 Fan Status Query
+Alignment criteria: All fans are in normal status.
+Alignment method and procedure:
+1. Select Fan Status Query and the window pops up. Click Search. The statuses of all fans are
+displayed as normal. If a fan is displayed to be jammed or abnormal, check its installation.
+2. Select Exit to close the fan status query window and return to the temperature unit window.
+Table 5–2 Fan Status Query
+Fan Name
+Fan Status
+Description
+Refrigeration module hot-end fan
+Normal or jammed
+Blocked alarm
+Refrigeration Module Cold End Fan
+Normal or jammed
+Blocked alarm
+Reagent Refrigeration Fan 1 (Left)
+Normal or jammed
+Blocked alarm
+Reagent Refrigeration Fan 2 (Right)
+Normal or jammed
+Blocked alarm
+Radiator fan in the analyzer
+Normal or jammed
+Blocked alarm
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 630]
+630
+5.14.3 Carousel Temperature Curve Monitoring
+Alignment criteria: The magnetic separation carousel and incubation temperature curves are
+stable without abnormal fluctuation.
+Precautions: The magnetic separation carousel and incubation carousel heaters should be
+turned on for about 60 minutes before subsequent alignment.
+Alignment method and procedure:
+1. Click the Observe Reaction Carousel Temperature Curve button, select the Temperature
+Curve page on the screen, and click Start. Observe the five carousel temperature curves on
+the screen for at least 1 minute. The curves are stable and not inclined. If the temperature
+curve has obvious bias, do not proceed to the next step and until the carousel temperature
+becomes stable.
+5.14.4 Substrate Preheating Temperature Control Test
+Test index:
+1. The temperature of magnetic separation injection preheating curve on the screen is steady
+within 37±0.30°C.
+2. Substrate outlet temperature accuracy is 34±1°C.
+Precautions:
+1. Before commissioning, make sure that there is no immune cuvette in the magnetic separate
+plate to prevent collision.
+2. The magnetic separation carousel can hold 28 cuvettes at most once. Make sure that there are
+enough cuvettes in the hopper (>100). If there are cuvettes in the magnetic separation
+carousel, you can go to Engineering Maintenance Screen -> >Commissioning ->
+>Analyzer Commissioning -> >Main Unit and click Discard all cuvettes. The cuvettes in the
+incubation carousel and the magnetic separation carousel will be emptied automatically for
+about 6 minutes.
+Test method and procedure:
+1. Go to Engineering Maintenance Screen -> Commissioning -> >Analyzer Commissioning
+-> >Temperature Control Unit -> >Substrate Preheating Temperature Control
+Commissioning to enter the test process.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 631]
+631
+Figure5–92
+2. Select Substrate Preheat Heater 1 and click Turn On to turn on the heater. Click Dispensing
+Test Settings to change the interval to 20 s.
+3. Use the default substrate dispensing quantity of 10, and click the Auto Dispense Cuvette to
+Magnetic Separation Carousel to pop up a prompt box. The cuvettes are automatically
+dispensed to the magnetic separation carousel.
+4. Use the default substrate dispensing quantity of 10. Click Substrate Dispensing, and the
+following prompt box will pop up. Prepare according to the prompt.
+Figure5–93
+5. After clicking OK, 200 μL of substrates are dispensed automatically. The magnetic separation
+carousel rotates to rotate the cuvettes to the magnetic separation position. Insert a FLUKE
+thermometer probe to measure the temperature of the substrate and record it. The operation
+should be completed within 20 s.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 632]
+632
+6. Ten seconds later, the software automatically displays the following carousel rotation prompt
+box. After temperature measurement, click OK. The magnetic separation carousel advances to
+the next cuvette position. Measure the temperature of the substrates dispensed into the
+cuvette position according to the above method. Repeat the same operation until
+measurements are completed at all 10 cuvette positions.
+Figure5–94
+7. Select Sensor Temp Curve and click Start on the lower left corner. View the substrate preheat
+curve. It should rise steadily to 37±0.30°C.
+8. If the substrate temperature control does not meet the requirements of the two substrate
+alignment indexes, manually configure the parameter ΔT. ΔT = ΔT initial value + ΔT test value.
+ΔT test value = temperature target value - test temperature average value. Perform the test
+again according to steps (1) to (10) until the two alignment indexes meet the requirements.
+9. Confirm substrate preheating and click Stop to stop data collection.
+10.Click Empty Cuvettes on Magnetic Separation Carousel to empty the cuvettes according to
+the software prompts and operations.
+5.14.5 Reagent Refrigeration
+Alignment criteria: Verify that the current of all Peltiers is within the range of 4.0 A to 5.5 A.
+Alignment method and procedure:
+1. Select Reagent Refrigeration to enter the Reagent Refrigeration Temperature Curve
+screen.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 633]
+633
+Figure5–95 Reagent refrigeration temperature curve
+2. Select Refrigeration On on the upper-left corner of the screen to turn on the coolers. View the
+current of the four coolers, which should be within 4.0–5.5A.
+3. Check that the refrigeration on temperature is 7.5 and refrigeration off temperature is 6 on
+the upper-right corner of the window.
+4. Select Exit to exit the screen. Leave the coolers turned on.
+5.14.6 Magnetic Separation Carousel and Incubation Carousel
+Temperature Control Test
+Test index: The temperature accuracy of magnetic separation carousel and incubation carousel is
+within the range of 37±0.10°C, and the fluctuation range is not greater than 0.10°C.
+Test method and procedure:
+1. Query the previously configured parameters on the Engineering Maintenance screen, click
+Parameter Query and Configuration, select Pyrology Unit to query, record the values of
+parameters incubation carousel-temperature sensor △T, magnetic separation carousel
+sensor temperature deviation △T, and substrate preheating sensor temperature
+deviation △T, and use them later.
+2. Go to Analyzer Commissioning -> > Temperature Control Unit -> >Carousel Temperature
+Test> to enter the test process. (Load a 20-mL reagent bottle filled with pure water in special
+wash position D1).
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 634]
+634
+3. Check if the heaters of the incubation carousel and magnetic separation carousel have been
+turned on for more than 30 minutes. If yes, click OK to proceed to the next step. The magnetic
+separation cuvette is loaded and the magnetic separation carousel rotates automatically. At the
+same time, the gripper transfers the other cuvette to position (5, 6) of the incubation module.
+4. After the magnetic separation carousel stops rotating, put the probe of the FLUKE thermometer
+into the bottom of the cuvette at position (5,6) of the incubation carousel. After the temperature
+becomes stable (about 10 min), test the temperature data every 30 s for a total of 20 pieces of
+temperature data.
+5. Put the thermometer probe into the cuvette bottom in the operating position of the magnetic
+separation carousel, and perform the test according to the temperature test method in position
+(5,6).
+6. After the test is completed, take out the thermometer and check the average Tavg, which
+should be within the range of 36.9–37.1°C. The maximum value Tmax and the minimum value
+Tmin are within the range of (Tmax-Tmin)/2. Fluctuation is within 0–0.10°C.
+7. If the average is out of range, configure △T in the △Tconfiguration dialog box (or in Parameter
+Query and Configuration) popped up in step 5 on the temperature test screen according to
+formula △T = 37°C - Tavg + △T initial value (corresponding △T value queried in step 1 of this
+process). Note: If △T is zero, input it in the corresponding box, and then click Config.
+8. After clicking Config, remove the thermometer before clicking Exit or Return.
+9. After correcting the temperature, reuse the thermometer to confirm the temperature as above.
+Attached are the operating instructions for the FLUKE thermometer (taking Type 1524 as an
+example):
+1. Insert the temperature probe into the T1 port of the thermometer and press the
+key to turn on the thermometer. If necessary, connect the power cable of the thermometer.
+Before measuring the temperature of the thermometer, it is necessary to power it on and
+preheat for 5 minutes before the temperature measurement.
+2. Clear all recorded data in the thermometer. On the main screen, press the RECALL key to
+enter the RECALL screen:
+1)If the manual recording SAVE function is used, press the NEXT key twice to select
+DeleteSaved, and then press the ENTER key to enter the DELETE screen. If the screen
+displays Saved: ALL.Saved: ALLofXENTERtoDelete, press the ENTER key twice to clear all
+records, and the screen display changes to SavedEmpty. Press the RECALL key to return to
+the main screen.
+2)If the auto recording LOG function is used, press the NEXT key four times to select
+DeleteLogs, and then press the ENTER key to enter the DELETE screen. If the screen
+displays Tags: ALL.……Xrecords……, press the ENTER key twice to clear all LOG records,
+and the screen display changes to Tags: ALL.……0records. Press the RECALL key to return
+to the main screen.
+3. Press the °C/°F key to display the screen in degrees Celsius (°C).
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 635]
+635
+4. Press the SETUP key to enter the SETUP screen. Press the NEXT key three times to select
+Date/Time. Press the ENTER key again to enter the date and time setup DATE/TIMEADJUST
+screen. Use the NEXT, ↑, and ↓keys to switch the setting date and time. When finished, press
+the SETUP key to return to the main screen.
+5. After the thermometer is turned on and preheated for 5 minutes, follow the following
+instructions to test and record the data (alternatively, use the stopwatch and thermometer to
+record the data manually with the SAVE key and record the data manually every 30 s):
+1)On the main screen, press the SHIFT key
+(SHIFT is displayed in the lower
+right corner of the screen) and the LOG key successively and continuously to enter the auto
+recording AUTOLOG screen.
+2)Press the ↑and ↓keys to select INTERVAL as 30 s, and press the ENTER key to accept the
+settings.
+3)Press the NEXT key to switch to TART, press the ENTER key to start automatic recording, and
+the screen enters the automatic recording status. The lower part of the screen displays the
+automatic recording number LOG1 and the corresponding automatic recording time 0:00:00.
+Press the SAVE key once immediately to record the first data SAV01. The recording number
+and the recording time change once every 30 s, and the recording number LOGn changes
+once. Press the SAVE key once immediately to record one data until the recording number
+changes to LOG20, and press the SAVE key once to record the 20th data SAV20.
+4)Successively and continuously press the SHIFT key
+(SHIFT is displayed in
+the lower right corner of the screen) and the LOG key to enter the auto recording AUTOLOG
+screen. The screen highlights STOP. Press the ENTER key to stop auto recording.
+5)Press the RECALL key to enter the RECALL screen. The screen highlights ReviewSaved.
+Press the ENTER key to enter the temperature record status (the lower part of the screen
+displays RCLnYYMMDDhh:mm:ss). Press the ↑and ↓keys to view the temperature record of
+RCL01 to RCL20.
+6)Press the RECALL key to exit record viewing.
+6. Twenty temperature data will be recorded, the average will be calculated by (RCL01 + RCL02
++ … + RCL20)/20, and the maximum Tmax and minimum Tmin of 20 numbers will be recorded.
+The STATS key of the thermometer cannot be used to view the maximum value\minimum
+value\average. It has no corresponding relationship with the temperature data by manual
+recording function SAVE.
+7. When used, clear the data from the thermometer obtained by manual recording function SAVE
+and auto recording function LOG.
+8. Precautions:
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 636]
+636
+1)It is required to start the instrument for more than 30 minutes before the test.
+2)Wait until the cuvette temperature is stable.
+5.15 Special Wash Position Alignment
+5.15.1 Horizontal/Vertical Position of Panel Cleanser
+Alignment criteria: The probe center can fall within a circle with a diameter of 4 mm at the
+center of the opening of the corresponding biochemical reagent bottle. When the sample probe
+reaches the bottom of the reagent bottle and is pushed up, use a clearance gauge to measure the
+gap between the probe flange and the arm base and the gap should be 0.6– 0.8 mm. (The
+distance from the probe tip to the bottom of the reagent bottle for special wash is 2 mm.)
+Alignment method and procedure:
+1. Go to Engineering Maintenance Screen -> >Maintenance -> >Alignment -> > Sample
+Probe Unit.
+2. Click Desk Panel Wash Buffer Horizontal/Vertical Position. Follow the software prompts
+and steps to align the sample probe with the center of the mouth of the reagent bottle. (You can
+fine-adjust the special wash panel by moving it leftward and rightward). complete the alignment
+procedure and start again. Make sure the sample probe is aligned with the center of the mouth
+of the reagent bottle.
+3. Follow the software prompts and steps to make the sample probe contact the reagent bottle
+bottom of the probe cleaning solution and be pushed up. Measure the clearance between the
+probe flange and arm base with a clearance gauge. Adjust the clearance between the probe
+flange and arm base to 0.6 to 0.8mm. When the sample probe nearly reaches the bottom of the
+reagent bottle, adjust the micro-steps smaller to avoid bumping the probe.
+4. Follow the software prompts and steps to complete the alignment in horizontal and vertical
+positions and return to the Sample Probe Unit screen.
+5. Align each hole position on the reaction carousel panel. Consider the clearance between the
+reaction carousel panel and the reagent carousel cover and the special wash panel. Adjust the
+position and tighten the screws. The screw torque is 6–8 kgf.cm.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 637]
+637
+Figure5–96 Special Wash Vertical Extreme Position
+1
+When the probe reaches the reagent bottle's bottom, use the clearance gauge to
+measure the clearance between the probe flange and the arm base, which should be
+0.6–0.8mm.
+5.16 Fluidic Connector Checking
+5.16.1 Fluidic Connector Check and Magnetic Separation
+Aspirate/Dispensing Tube Check
+After the alignment, check if there is any leakage at the joints of all fluids. Check if all the thread-
+knurled joints in the fluidic system are loose. If yes, manually reinforce them. (Focus on checking
+the substrate tube and syringe tube).
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 638]
+638
+Check the substrate tube position at the liquid outlet end of the magnetic separation substrate
+preheating block and magnetic separation dispense D1 tube, respectively. The tube should not
+come into contact with the gripper assembly. If contact occurs, arrange the tube in the opposite
+direction (pull it in the opposite direction or wrap it backward) so that the tube does not contact the
+gripper assembly. (Do not use excessive force when arranging the tube to prevent it from
+bending.)
+Figure5–97
+1
+The magnetic separation dispense D1 tube should be bypassed from the rear and
+should not interfere with the gripper.
+2
+Substrate dispensing tube
+Check the connection of phase 4 aspirating and phase 4 dispensing tubes one by one: The
+screen IDs on the aspirating plate, the mark on the tube, the position of the tube clamp, and the
+position of the pipette transfer connector should be consistent. If the magnetic separation
+carousel overflows, follow the instructions in Z-0040-191 Leakage Cleaning Instructions for
+Chemiluminescence Immunoanalyzers. If the magnetic separation carousel overflows and it
+cannot be judged whether the magnetic separation dispensing motor enters the wash buffer, it is
+recommended to replace it.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+5 Commissioning
+
+[Service manual page 639]
+639
+6 Diagnosis
+6.1 Overview
+6.1.1 Overview
+Describe diagnostic application scenarios and corresponding software requirements.
+6.2 Diagnosis Using Photometer
+6.2.1 Introduction
+It is used when the photometer goes wrong or the photometer is changed. Photometer diagnosis
+is used to judge if the photometer works normally.
+Table 6–1 Photometer Diagnosis
+Conditions
+Diagnosis
+Replacing photometer
+assembly or components
+Perform dark current count diagnosis, photometric count
+diagnosis and DCF diagnosis.
+QC out-of-specification
+Perform photometric count diagnosis and DCF diagnosis.
+Abnormal clinical precision
+Perform photometric count diagnosis and DCF diagnosis.
+Photometer maintenance mainly includes dark count test, photometric count test, and DCF test.
+1. Dark count test: Test the light hole position contamination and PMTcurrent noise. Measure 20
+times by default. Evaluate the dark count and SD of each measurement.
+2. Photometric count detection: Test the light intensity of the reference LED. Measure 20 times.
+Ealuate the range of the photometric count.
+3. Calibration factor DCF test: Start a calibration process and calculate the DCF.
+Acceptance criteria:
+1. Dark count detection: Dark count >0 and ≤600 CPS in each cuvette position.
+2. Photometric count test: Range p < 1.5%.
+3. DCF test: 0.6 < DCF average < 1.7, index P ≤1.5%.
+6.2.2 Dark Count Diagnosis
+Go to Engineering Maintenance Software -> >Diagnostics -> >Photometer Diagnostics
+Screen and click Dark Count Diagnosis to enter the Dark Count Diagnosis interface. The screen
+is as shown below:
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+6 Diagnosis
+
+[Service manual page 640]
+640
+Figure6–1 Dark Count Diagnosis Screen
+1. Enter the number of tests in Number of Tests.
+2. Click Start. PMT is turned on and LED is turned off. After a certain time delay, the instrument
+performs dark count test according to the set number of times. Calculate the average dark
+count per time and SD of all dark counts. The data after measurement are displayed in the
+table. The test data is updated to the table in real time.
+3. Judge whether the dark count of each cuvette position is less than 600 CPS. The result of not
+less than 600 is considered unacceptable.
+4. If you click Stop Test during the test, the test stops after the dark count under test is
+completed, and the completed dark count measurements are displayed in the table.
+5. Click Exit to exit the Dark Count Diagnosis screen.
+6.2.3 Photometric Count Diagnosis
+Click Photometric Count Diagnosis to enter the Photometric Count Diagnosis screen.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+6 Diagnosis
+
+[Service manual page 641]
+641
+Figure6–2 Photometric Count Diagnosis Screen
+Description of key functions on the screen:
+1. Set the photometric count measurement times to N, and the default value is 20. Enter the DA
+value of the LEDs. The default value is 58000.
+2. Click Start to start the photometric count test process.
+Judge whether the test is passed: The index p ≤1.5%.
+3. Click Stop: You can click Stop during the test. If you click Stop, the test stops after the
+photometric count is completed. The completed measurement values are displayed in the
+table.
+4. Click Exit to exit the Photometric Count Diagnosis screen.
+6.2.4 DCF Diagnosis
+Click DCF Diagnosis to enter the DCT Diagnosis screen.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+6 Diagnosis
+
+[Service manual page 642]
+642
+Figure6–3 DCF Diagnosis Screen
+1. Enter the number of repetitions n. The default value is 20.
+2. Click Start to start the measurement process.
+Index: 0.6 < DCF average <1.7, index P ≤1.5%.
+3. Click Stop: You can click Stop during the test. If you click Stop, the test stops after the DCF
+count is completed. The completed measurement values are displayed in the table.
+4. Click Exit to exit the DCF Diagnosis screen.
+6.3 Liquid Level Detection Diagnosis
+6.3.1 Liquid Level Detection Diagnosis
+The level detection function can be used for diagnosis in any of the following cases:
+1. When the sample probe fails to detect the liquid level in the aspirating position and the test
+stops, and the liquid condition in the position is normal;
+2. When the sample probe empty aspirating alarm is given at any aspirating position and the test
+stops, and the diagnosis determines that the probe is not clogged.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+6 Diagnosis
+
+[Service manual page 643]
+643
+Figure6–4
+6.4 Substrate Dispensing
+6.4.1 Substrate Dispensing Bubble Diagnosis
+Figure6–5
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+6 Diagnosis
+
+[Service manual page 644]
+644
+Start: Start the test, and the software automatically executes the process.
+Stop: You can click Stop during the test. If you click Stop, the test stops after the photometric
+count is completed. The completed measurement values are displayed in the table.
+Exit: Exit the Diagnosis screen.
+The number of tests n is 3 by default.
+Test result: If bubbles are tested during substrate dispensing, the conclusion is Fail.
+If no bubbles are detected, the conclusion is Pass.
+6.5 Wash Solution Bubble Diagnosis
+6.5.1 Wash Buffer Bubble Diagnosis
+Water diagnosis
+Figure6–6
+Start: Start the test, and the software automatically executes the process.
+Stop: You can click Stop during the test. If it is clicked, the process ends. If the test is not
+completed, the result is not displayed, and the instrument resets the auto position.
+Exit: Exit the Diagnosis screen.
+Test result: The software displays the AD values on the screen, as shown in the figure above. If
+both are within the range of 2048±60, the wash buffer (separation buffer) diagnosis for air bubbles
+with water is normal. If one of the AD values is not within the range of 2048±60, it indicates that
+the wash buffer (separation buffer) diagnosis for air bubbles with water is abnormal.
+No water diagnosis
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+6 Diagnosis
+
+[Service manual page 645]
+645
+Figure6–7
+Before starting, manually remove the wash buffer (separation buffer) inlet connector from the
+wash buffer (separation buffer) tank to make it preform empty aspiration.
+Start: Click Start Test, and the software automatically executes the process.
+Stop: You can click Stop during the test. If it is clicked, the process ends. If the test is not
+completed, the result is not displayed, and the instrument resets the auto position.
+Exit: Exit the Diagnosis screen.
+Test result: The software displays the AD values on the screen, as shown in the figure above. If
+the AD value is less than or equal to 900, the no water diagnosis is normal. If the AD value is
+greater than 900 once, no water diagnosis is abnormal.
+If the result is abnormal, it indicates that the wash buffer (separation buffer) bubble optical coupler
+is not calibrated or needs to be calibrated again. Perform "Auto adjustment of wash buffer
+(separation buffer) detection coupler calibration" and then perform a complete diagnosis
+procedure. If the diagnosis is still abnormal, the wash buffer (separation buffer) bubble optical
+coupler is faulty. Replace the optical coupler with a new one.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+6 Diagnosis
+
+[Service manual page 646]
+646
+6.6 Magnetic Separation Aspirating Volume
+Diagnosis
+6.6.1 Magnetic Separation Aspirating Volume Diagnosis
+Figure6–8
+Start: Start the test, and the software automatically executes the process.
+Stop: You can click Stop during the test. If you click Stop, the test will stop. If the process is not
+completed, the result will not be displayed.
+Exit: Exit the Diagnosis screen.
+Result: 120 ≤Qn ≤160. If the result is out of range, the diagnostic conclusion is Fail, indicating an
+abnormal aspirating volume.
+According to the actual volume, go to Parameter Query Configuration -> Magnetic Separation
+Unit -> Number of Aspirating Steps to adjust the aspirating steps. If the volume is too low,
+increase the parameter. If the volume is too high, decrease the parameter so that the volume is
+within the normal range.
+6.7 System Diagnosis
+6.7.1 Introduction
+System testing is used for weekly maintenance, system diagnostics, and performance validation.
+The system test consists of the following five parts, which can be performed together or
+independently or in combination (all by default):
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+6 Diagnosis
+
+[Service manual page 647]
+647
+No.
+Chem-
+istries
+Replicates
+Sample
+Whe-
+ther
+to
+per-
+form
+mag-
+netic
+sep-
+ara-
+tion
+Bound
+Items/
+Reference
+Items
+Acceptance Criteria
+1
+Back
+ground
+test
+10 times per
+substrate
+injection
+outlet, 10
+times in total
+N/A
+No
+N/A
+Calculate the average
+Ave1 and standard
+deviation SD1
+Acceptance criteria: 3000
+≤Ave1 ≤6000, SD1 ≤200
+2
+Wash
+buffer
+test
+(wash
+buffer
+check)
+3 times per
+substrate
+channel, 3
+times in total
+Sample
+probe
+dispenses
+10 μL wash
+buffer
+No
+1. Back-
+ground
+test
+Calculate the mean Ave2
+-500 ≤wash buffer
+contamination = (Ave2 -
+Ave1) ≤500
+3
+Repeat
+ability
+of
+sam
+pling
+probe
+10 times per
+substrate
+injection
+outlet, 10
+times in total
+System test
+solution 1
+(diluted by
+1W for
+system test
+solution 2),
+10 μL/times
+No
+N/A
+Calculate the mean Ave3
+and repeatability CV3
+Acceptance criteria: CV3 ≤
+2%
+4
+Wash
+test
+10 times per
+magnetic
+separation
+unit, 10 times
+in total
+System test
+solution 2,
+50 μL/times
+Yes
+1. Back-
+ground
+Test
+2. Repeat-
+ability of
+sam-
+pling
+probe
+Maximum wash efficiency
+max (QEi) < 1 ppm, SD
+(Qei) < 0.15 ppm
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+6 Diagnosis
+
+[Service manual page 648]
+648
+No.
+Chem-
+istries
+Replicates
+Sample
+Whe-
+ther
+to
+per-
+form
+mag-
+netic
+sep-
+ara-
+tion
+Bound
+Items/
+Reference
+Items
+Acceptance Criteria
+5
+Empty
+cuvette
+wash
+ing test
+5 times per
+magnetic
+separation
+unit, 5 times
+in total
+N/A
+Yes
+1. Back-
+ground
+Test
+2. Wash
+test
+3. Repeat-
+ability of
+sam-
+pling
+probe
+Acceptance criteria: Ave5
+< Ave4 and -500 ≤Ave5 -
+Ave1 ≤500
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+6 Diagnosis
+
+[Service manual page 649]
+649
+6.7.2 System Diagnosis Process
+Figure6–9 System Test Screen
+Note:
+1. The wash buffer test cannot be performed alone (cannot be selected separately), and must
+be performed together with the background test. That is, as long as the wash buffer test is
+selected, the background test is automatically bound and selected.
+2. The washing test cannot be performed alone (cannot be selected separately). It must be
+performed together with background test, dispensing probe dispensing performance test,
+and empty cuvette washing test. As long as washing test is selected, background test,
+dispensing probe dispensing performance test, and empty cuvette washing test are
+automatically selected.
+3. The empty cuvette washing test cannot be performed alone (cannot be selected separately).
+It must be performed together with background test, dispensing probe dispensing
+performance test, and washing test. As long as empty cuvette washing test is selected,
+background test, dispensing probe dispensing performance test, and washing test are
+automatically selected.
+4. Other unspecified test items may be performed alone or in any combination.
+5. All items are selected by default.
+Select all test consumables: System test solution 1 (for dispensing probe dispensing performance
+test) and system test solution 2 (for washing test), 38 cuvettes, and 38 times of luminescent
+solution.
+Prerequisites
+1. The system status is Idle.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+6 Diagnosis
+
+[Service manual page 650]
+650
+2. Reaction carousel temperature.
+3. Magnetic separation carousel temperature is stable.
+4. Substrate preheating temperature.
+5. The reagent carousel cover is closed.
+6. The shielding cover of the instrument is closed.
+7. Cuvettes are not empty.
+8. The substrate inventory is greater than 38.
+9. The waste container inventory is sufficient: greater than 38.
+10.The wash buffer inventory is greater than 0.
+6.7.3 System Diagnosis Results
+1. Background test
+Calculate the average Ave1 and standard deviation SD1.
+Acceptance criteria: 3000 ≤Ave1 ≤6000, SD1 ≤200.
+2. Wash buffer detection
+Calculate the average Ave2.
+Acceptance criteria: -500 = wash buffer contamination (Ave2 - Ave1) = 500.
+3. Sample adding performance test
+Calculate the average Ave3, standard deviation SD3, repeatability CV3.
+Acceptance criteria: CV3 ≤2%.
+4. Wash test
+The results of ten wash tests are calculated as Qi, i=1, and 2…10 respectively, and the
+average is Ave4.
+Wash efficiency (ppm) = volume of sample dispensed during washing test/sample dispensing
+performance test.
+Therefore, 150 μL/10 μL = 15.
+= concentration of diluent 2/concentration of diluent 1 = 10000.
+Acceptance criteria: Maximum wash efficiency max(QEi) < 1 ppm, SD(QEi) < 0.15 ppm.
+5. Cleaning test
+Calculate the average Ave5.
+Acceptance criteria: Ave5 < Ave4, and -500 ≤Ave5 - Ave1 ≤500.
+6.7.4 Log Path
+D:\Mindray\CL2600i\WorkStation\EngineerSoft\Diagnostics\SystemCheck_YYYY.csv
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+6 Diagnosis
+
+[Service manual page 651]
+651
+6.8 Electromechanical System Diagnosis
+6.8.1 SDM Diagnosis
+Figure6–10
+The diagnosis function requirements are described as follows:
+1. Diagnosis function path: Engineering Maintenance Software -> >Diagnosis -> >SDM
+Diagnosis.
+2. When the SDM is stopped or idle, the SDM diagnosis function can be accessed. When you exit
+the diagnosis function, the SDM enters a stopped state and system recovery is required.
+3. After entering the diagnosis screen, all the motors of the SDM need to be powered off. After
+exiting the diagnosis screen, power on all the motors again.
+4. The upper cover of the placement channel can be opened during diagnosis.
+6.8.2 Screen Description
+Detailed description of the software screen:
+1. The sensor layout of the corresponding unit is placed on the left side of the screen.
+2. The sensor status table is placed on the right side of the screen. The table includes the channel
+and indicator status (off, green-on, green-flashing, orange-on, orange-flashing). The
+mechanism names are added for easier positioning of the sensors.
+3. The sensor status table contains two buttons: Start Query and Stop Query.
+1)After the diagnosis screen is displayed, the Start Query button is enabled, and Stop Query is
+grayed out. When you click the Start Query button, the sensor status is refreshed in real time.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+6 Diagnosis
+
+[Service manual page 652]
+652
+When the Start Query button is grayed out, the Stop Query button is enabled. When you click
+the Stop Query button, the sensor status stops refreshing, the Start Query button is enabled,
+and the Stop Query button is grayed out.
+2)If an emergency stop is made during diagnosis, the process is terminated, Start Query is
+enabled, the Stop Query button is grayed out, other tabs are enabled, the Exit button is
+enabled, and all motors are powered down.
+3)Click Start Query, read the status selection on the panel, output the corresponding indicator
+status of each channel, and the status of each channel is independent of each other.
+4)Monitor the status change. When the status of a channel changes, output the channel status
+again.
+5)Click Stop Query to stop the query panel options and turn off all lights.
+Placement channel
+Figure6–11 Placement Channel Query Screen
+Detailed description of the software screen:
+1. The sensor layout of the corresponding unit is placed on the left side of the screen.
+2. The sensor status table is placed on the right side of the screen. The table includes three
+columns: Component, sensor, and status. The names of components are added to facilitate
+positioning of the sensors. The sensor status table must be arranged in the following order:
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+6 Diagnosis
+
+[Service manual page 653]
+653
+Table 6–2 Placement Channel Sensor Status Table
+Mechanism
+Sensor
+Remarks
+Placement channel 1
+CHN1
+/
+Placement channel 2
+CHN2
+/
+Placement channel 3
+CHN3
+/
+Placement channel 4
+CHN4
+/
+Placement channel 5
+CHN5
+/
+Placement channel 6
+CHN6
+/
+Placement channel 7
+CHN7
+/
+3. The sensor is identified by the sensor ID. The status of the sensor (stroke switch) is divided into
+with object (blocked, 0) and no object (unblocked, 1). If the status is With object, the
+background of this row changes to facilitate remote observation of changes in sensor status. If
+the status is No object, the background of this row is set to the default color.
+4. The sensor status table contains two buttons: Start Query and Stop Query.
+1)After the diagnosis screen is displayed, the Start Query button is enabled, and Stop Query is
+grayed out. When you click the Start Query button, the sensor status is refreshed in real time.
+When the Start Query button is grayed out, the Stop Query button is enabled. When you click
+the Stop Query button, the sensor status stops refreshing, the Start Query button is enabled,
+and the Stop Query button is grayed out.
+2)If an emergency stop is made during diagnosis, the process is terminated, Start Query is
+enabled, the Stop Query button is grayed out, other tabs are enabled, the Exit button is
+enabled, and all motors are powered down.
+3)Click Start Query to read the sensor status every 1 second and display the status in the status
+bar.
+4)Click Stop Query to stop querying the sensor status.
+Delivery Mechanism
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+6 Diagnosis
+
+[Service manual page 654]
+654
+Figure6–12 Delivery Mechanism Diagnosis Screen
+Detailed description of the software screen:
+1. The sensor status table must be arranged in the following order:
+Table 6–3 Dispatching Mechanism Sensor Status Table
+Mechanism
+Sensor
+Remarks
+X axis - zero position
+DX1
+/
+X axis - calibration position
+DX2
+/
+X axis - blocked
+DX3
+/
+Y axis - zero position
+DY1
+/
+Y axis - coded teeth
+DY2
+/
+Z axis - home position
+DZ1
+/
+Z axis - working position
+DZ2
+/
+2. The sensor is identified by the sensor ID. The status of the sensor (transmissive photocoupler)
+is divided into blocked and unblocked. If the status is "blocked", the background of this row
+changes to facilitate remote observation of changes in sensor status. If the status is
+unblocked, the background of this row is set to the default color.
+3. The sensor status table contains two buttons: Start Query and Stop Query.
+1)After the diagnosis screen is displayed, the Start Query button is enabled, and Stop Query is
+grayed out. When you click the Start Query button, the sensor status is refreshed in real time.
+When the Start Query button is grayed out, the Stop Query button is enabled. When you click
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+6 Diagnosis
+
+[Service manual page 655]
+655
+the Stop Query button, the sensor status stops refreshing, the Start Query button is enabled,
+and the Stop Query button is grayed out.
+2)If an emergency stop is made during diagnosis, the process is terminated, Start Query is
+enabled, the Stop Query button is grayed out, other tabs are enabled, the Exit button is
+enabled, and all motors are powered down.
+3)Click Start Query to read the sensor status every 1 second and display the status in the status
+bar.
+4)Click Stop Query to stop querying the sensor status.
+Others
+Figure6–13 Diagnosis Screen of Other Sensors
+Detailed description of the software screen:
+1. The sensor status table must be arranged in the following order:
+Table 6–4 Status Table of Other Sensors
+Mechanism
+Sensor
+Remarks
+Y axis - rack presence 1
+FY1
+/
+Y axis - rack presence 2
+FY2
+/
+Sample presence
+SCD
+/
+Cover plate detection
+FOC
+/
+2. The sensor is identified by the sensor ID. The status of the sensor (transmissive photocoupler)
+is divided into blocked and unblocked. If the status is "blocked", the background of this row
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+6 Diagnosis
+
+[Service manual page 656]
+656
+changes to facilitate remote observation of changes in sensor status. If the status is
+unblocked, the background of this row is set to the default color.
+3. The sensor status table contains two buttons: Start Query and Stop Query.
+1)After the diagnosis screen is displayed, the Start Query button is enabled, and Stop Query is
+grayed out. When you click the Start Query button, the sensor status is refreshed in real time.
+When the Start Query button is grayed out, the Stop Query button is enabled. When you click
+the Stop Query button, the sensor status stops refreshing, the Start Query button is enabled,
+and the Stop Query button is grayed out.
+2)If an emergency stop is made during diagnosis, the process is terminated, Start Query is
+enabled, the Stop Query button is grayed out, other tabs are enabled, the Exit button is
+enabled, and all motors are powered down.
+3)Click Start Query to read the sensor status every 1 second and display the status in the status
+bar.
+4)Click Stop Query to stop querying the sensor status.
+6.8.3 Diagnosis Process
+SDM sensors include correlative sensors, reflective sensors, and stroke switches. The correlative
+sensor uses software to control the movement of related assembly to various positions, and
+queries the status of the corresponding sensor before and after the movement, and determines
+whether the corresponding sensor is faulty based on whether the sensor status changes. The
+reflective sensor and stroke switch cannot be triggered by the movement of the mechanism, but
+can only be triggered manually. Observe whether the corresponding sensor status changes on
+the operating software screen to determine whether the sensor is faulty. For the correlative
+sensor, the manual diagnosis mode is retained at the same time. The entire diagnostic flow is as
+follows.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+6 Diagnosis
+
+[Service manual page 657]
+657
+Figure6–14 Diagnostic Flowchart of Sensors
+The indicator refers to the indicator in loading area (green, orange). Each indicator can be turned
+on and off through software control, and the normality of indicators can be determined by
+observing whether the indicator status is correct. The diagnostic flow is as follows.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+6 Diagnosis
+
+[Service manual page 658]
+658
+Figure6–15 Diagnosis Flowchart of Indicators
+6.8.4 Sensor Summary and Layout
+The SDM sensors are summarized as follows:
+Table 6–5 Summary of Sensors
+Module
+Name
+Sensor
+Type
+Functions
+Loading Area
+CHN1
+Travel
+switch
+Sample rack placement detection of channel 1
+CHN2
+Travel
+switch
+Sample rack placement detection of channel 2
+CHN3
+Travel
+switch
+Sample rack placement detection of channel 3
+CHN4
+Travel
+switch
+Sample rack placement detection of channel 4
+CHN5
+Travel
+switch
+Sample rack placement detection of channel 5
+CHN6
+Travel
+switch
+Sample rack placement detection of channel 6
+CHN7
+Travel
+switch
+Sample rack placement detection of channel 7
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+6 Diagnosis
+
+[Service manual page 659]
+659
+Table 6–5
+Summary of Sensors(continued)
+Module
+Name
+Sensor
+Type
+Functions
+FOC
+Travel
+switch
+Opening and closing detection of the upper
+cover plate of the loading area
+Delivery
+mechanism X-
+axis
+DX1
+Correlative
+Home position of delivery carriage X-axis
+movement
+DX2
+Correlative
+Calibration position of delivery carriage X-axis
+cascade movement
+DX3
+Correlative
+Jam judgment of delivery carriage X-axis
+movement
+Delivery
+mechanism Y-
+axis
+DY1
+Correlative
+Home position of delivery carriage Y-axis
+movement
+DY2
+Correlative
+Positioning code rack of delivery carriage Y-axis
+movement
+FY1
+Reflective
+Guide slot rack detection of delivery carriage
+(front)
+FY2
+Reflective
+Guide slot rack detection of delivery carriage
+(rear)
+Delivery
+mechanism Z-
+axis
+DZ1
+Correlative
+Home position of delivery carriage Z-axis
+movement
+DZ2
+Correlative
+Lifting position of delivery carriage Z-axis
+movement
+Scanning
+aspirate
+channel
+SCD
+Reflective
+Sample detection of the sample rack
+It is necessary to provide the sensor layout on the sensor diagnosis screen to quickly locate a
+specified sensor.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+6 Diagnosis
+
+[Service manual page 660]
+660
+Figure6–16 Sample Delivery Sensor Layout
+The SDM motors are summarized as follows:
+Table 6–6 Motor Summary
+Unit
+Motor No.
+Corresponding Mechanism of Motor
+Delivery unit
+MBDX
+Delivery mechanism X-axis
+MBDY
+Delivery mechanism Y-axis
+MBDZ
+Delivery mechanism Z-axis
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+6 Diagnosis
+
+[Service manual page 661]
+661
+7 Basic Performance
+7.1 Photon Counting
+7.1.1 Introduction
+It is to test the basic performance of the photometric module, including the basic performance of
+the photometer, the physical connection between the photometer and the incubation module, and
+whether the motion of the shading mechanism is abnormal.
+Photon Counting
+Perform repeatability and stability tests on the basic actions of sample dispensing, reagent
+dispensing, incubation and photometry to identify whether the analyzer meets the basic
+performance requirements.
+Test method: Select Engineering Maintenance screen - Basic Performance
+Figure7–1
+7.1.2 Dark Current Count
+•
+Function Description
+Evaluate the light shielding effect of the optical measurement subsystem.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+7 Basic Performance
+
+[Service manual page 662]
+662
+•
+Test Overview
+After disabling the reference LED and resetting the waste shading mechanism, move it to the
+working position and start the PMT to count.
+Figure7–2
+Test procedure:
+1. Check Dark Count only.
+2. Modify the Test Times, which defaults to be 20.
+3. Select Start to test the dark count.
+In the test, the photon count value is added to the right data column in real time.
+After the test, the software automatically calculates the relevant performance data and gives the
+test conclusion. If the test fails, the maximum dark count value exceeds the indicator range.
+7.1.3 Photon Counting Stability
+•
+Function Description
+Evaluate the stability of PMTat common light intensity.
+•
+Test Overview
+Enable the reference LED and measure the stability of the PMT.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+7 Basic Performance
+
+[Service manual page 663]
+663
+Figure7–3
+Test procedure:
+1. Set the photon count measurement times, which defaults to be 20.
+2. Click Start to start the photon count stability test process.
+In the test, the photon count value is added to the left data column in real time.
+After the test, the software automatically calculates the relevant performance data and gives the
+test conclusion. If the test fails, it indicates that the photon count range exceeds the indicator
+range.
+7.1.4 Photon Counting Repeatability
+•
+Function Description
+Evaluate the repeatability of PMTat low light intensity.
+•
+Test Overview
+Enable the reference LED and measure the repeatability of PMTat low light intensity.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+7 Basic Performance
+
+[Service manual page 664]
+664
+Figure7–4
+Test procedure:
+1. Modify the Test Times to be 1.
+2. Under the default parameters (32744) of Write LED_DA, click Start to perform the photon
+count test once.
+3. Adjust the value of Write LED_DA according to the photon count value displayed in the data
+bar below, and then click Start again to perform the photon count test once.
+4. Repeat step 3 to make the photon count value in the range of 5700 to 6300.
+5. Modify the Test Times to be 20.
+6. Click Start to perform the photon count repeatability test.
+In the test, the photon count value is added to the lower left data column in real time.
+After the test, the software automatically calculates the relevant performance data and gives the
+test conclusion. If the test fails, it indicates that the photon count CV value exceeds the indicator
+range.
+7.1.5 DCF Stability
+•
+Function Description
+Evaluate the stability of the PMTcalibration system.
+•
+Test Overview
+Perform the test according to the PMTcalibration procedure to evaluate the stability of the
+calibration process of the optical measurement subsystem.
+Test procedure:
+1. Set the Test Times, which defaults to be 20.
+2. Click Start to start the DCF stability test process.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+7 Basic Performance
+
+[Service manual page 665]
+665
+In the test, the photon count value is added to the lower left data column in real time.
+After the test, the software automatically calculates the relevant performance data and gives the
+test conclusion. If the test fails, it indicates that the mean or relative range of DCF exceeds the
+indicator range.
+7.1.6 System Repeatability
+•
+Function Description
+Evaluate the repeatability of the optical measurement subsystem.
+•
+Test Overview
+Use the enzyme and substrate mixture with the RLU between 0.1 M and10 M as the solution to be
+tested, and evaluate the repeatability of the optical measurement subsystem through the test.
+Figure7–5
+Consumables:
+Free enzyme D: 2.5 mL
+Clean reagent bottle: 1 pcs.
+Micro cuvette container: 1 pcs. (Either 0.5 mL or 2 mL container is acceptable)
+Test procedure:
+1. Set the Test Times and Reagent Test Times, which both default to be 20. If it is set to be 0, it
+indicates that the test is not performed.
+2. Set the Sample Aspiration Volume, Sample Discharge Volume, Reagent Aspiration
+Volume, and Reagent Discharge Volume (usually keep the default value). If the test times are
+set to 0, the related aspiration and dispense volume settings do not take effect.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+7 Basic Performance
+
+[Service manual page 666]
+666
+3. To run a reagent test, set the Reagent Position, Reagent Chamber, and Reagent Loading
+Volume, and place the reagent bottle containing the free enzyme with the set volume (at least
+20 (times) × 25 μL + 1000 μL = 1500 μL) in the specific chamber in the set reagent position.
+4. To perform the sample test, place the sample micro-container containing (at least 20 (times) ×
+15 μL + 200 μL = 500 μL) enzyme at the No.1 sample position of the rack, and then click Start
+and place it into the injection channel based on the prompt.
+5. Maintain the default values for other parameters.
+6. Select Start to perform the test.
+In the test, the photon count value is added to the right data column in real time.
+After the test, the software automatically calculates the relevant performance data and gives the
+test conclusion. If the test fails, it indicates that the CV value of the sample or reagent tests
+exceeds the indicator range.
+7.1.7 Dilution Repeatability
+•
+Function Description
+Evaluate the repeatability of the optical measurement subsystem and the dilution repeatability
+of the sample dispensing.
+•
+Test Overview
+Place the free enzyme solution D (0.002 ug/mL) in the selected position, and put the free enzyme
+dilution buffer in a chamber of a reagent position on the reagent carousel. Complete the dilution of
+free enzyme D according to the dilution test procedure. Then, test the dilution repeatability
+through the optical test subsystem with the enzyme and substrate mixture as the solution to be
+tested according to the optical test procedure.
+Figure7–6
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+7 Basic Performance
+
+[Service manual page 667]
+667
+Consumables:
+Free enzyme D: 0.5 mL
+Free enzyme diluent: 2 mL
+Clean reagent bottle: 1 pcs.
+Micro cuvette container: 1 pcs. (Either 0.5 mL or 2 mL container is acceptable)
+Test procedure:
+1. Set the Test Times, which defaults to be 20.
+2. Place the microsample container containing (at least 20 (times) × 15 μL + 200 μL = 500 μL)
+free enzyme D in the No.1 sample position of the rack (routine aspirate position for aspiration),
+deionized water level or clean liquid level.
+3. Set the sample dispensing parameters according to the container type and position of the
+sample (free enzyme) to be diluted: Sample Aspirating Position and the used Tube Type.
+4. Set the Reagent Aspirating Position, Reagent Aspirating Chamber, and Reagent Priming
+Volume according to the position of diluent on the reagent carousel and reagent chamber and
+the diluent volume (at least 20 (times) × 25 μL + 1,000 μL = 1.5 mL).
+5. Set the Sample Aspiration Volume, Sample Discharge Volume, Reagent Aspiration
+Volume, Reagent Discharge Volume, Diluted Aspiration Volume, and Diluted Discharge
+Volume. The default value is usually maintained.
+6. Select Start to perform the test.
+In the test, the photon count value is added to the right data column in real time.
+After the test, the software automatically calculates the relevant performance data and gives the
+test conclusion. If the test fails, it indicates that the CV value of the dilution repeatability result
+exceeds the indicator range.
+7.1.8 RLU Linearity
+•
+Function Description
+Evaluate the RLU linearity of the optical measurement subsystem for different concentrations
+of AP enzyme solutions.
+•
+Test Overview
+Prepare two concentrations of AP enzyme solution, and dilute the two concentrations of enzyme
+solution into six different concentrations of enzyme solution (N ranges from 4 to 6, and defaults to
+be 6). Place the high-concentration free enzyme C solution (0.020 ug/mL) and the low-
+concentration free enzyme D solution (0.002 ug/mL), dilute the enzyme C into three different high-
+concentration free enzyme solutions in turn with the enzyme-labeled diluent in the reagent bottle,
+dilute the enzyme D into N-3 free enzyme solutions with gradient concentration, add the substrate
+mixture, and perform photometry. Finally, evaluate the RLU linearity of the optical measurement
+subsystem for different concentrations of AP enzyme solution through the luminescence value of
+the N concentrations of enzyme solution. 
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+7 Basic Performance
+
+[Service manual page 668]
+668
+Figure7–7
+Consumables:
+Free enzyme solution C: 1 mL
+Free enzyme D: 0.8 mL
+Free enzyme diluent: 2.5 mL
+Clean reagent bottle: 1 pcs.
+Micro cuvette container: 2 pcs.(1.5 mL container and above is acceptable)
+Test procedure:
+1. Load the free enzyme C (at least 875 μL) into microsample container No. 1 and load free
+enzyme D (at least 740 μL) into microsample container No. 2.
+2. Place the two concentration sample containers at No.1 and No. 2 sample positions of the rack,
+and then place the sample containers into the sample channel according to the prompts.
+Alternatively, place the two concentration sample containers at deionized water level and clean
+liquid level respectively.
+3. Manually inject the free enzyme diluent (at least 2,240 μL) into one reagent chamber of the
+empty reagent bottle and install it into the reagent carousel.
+4. Set the sample dispensing parameters according to the container type and position of the
+sample to be automatically diluted (free enzyme C and D):Sample Aspirating Position and
+the used Tube Type.
+5. Set the Reagent Position, Reagent Aspirating Chamber, and Reagent Priming Volume
+according to the position of the free enzyme diluent on the reagent carousel and reagent
+chamber and the and its loading volume.
+6. Maintain the default values for other parameters.
+7. Select Start to perform the test.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+7 Basic Performance
+
+[Service manual page 669]
+669
+In the test, the photon count value is added to the right data column in real time. By default, there
+are 6 groups of concentration RLUs on the right side, and each group of concentration has 3
+RLUs, totaling 18 RLUs.
+After the test, the software automatically calculates the relevant performance data and gives the
+test conclusion. If the test fails, it indicates that the correlation coefficient between luminescence
+value and concentration is less than 0.99 or the CV value of 3 luminescence values at one or
+more concentrations exceeds the index range.
+7.1.9 RLU Repeatability
+•
+Function Description
+Test the repeatability of the analyzer at high and low RLUs.
+•
+Test Overview
+Use the analyzer to test the high and low level samples within the linear range for 10
+consecutive times, record the RLU, and calculate the standard deviation and CV value.
+Figure7–8
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+7 Basic Performance
+
+[Service manual page 670]
+670
+Figure7–9
+Consumables:
+Free enzyme solution C: 0.5 mL
+Free enzyme D: 0.5 mL
+Micro cuvette container: 2 pcs.
+Test procedure:
+1. Click the pull-down button to switch the current test to RLU Repeatability.
+2. Load the free enzyme C (at least 10 (times) × 15 μL + 200 μL = 350 μL) in micro cuvette
+container No. 1 and free enzyme D (at least 10 (times) × 15 μL + 200 μL = 350 μL) in micro
+cuvette container No. 2.
+3. Place the two sample containers at No.1 and No. 2 sample positions of the rack, or deionize
+water level and clean liquid level.
+4. Set the Sample position and Tube Type according to the container type and position of free
+enzymes C and D.
+5. Set the test times to be 10.
+6. Maintain the default values for other parameters.
+7. Select Start to perform the test.
+8. After the test, click View Results to check the indicators and test conclusions.
+In the test, the photon count value is added to the right data column in real time. By default, there
+are 2 groups of concentration RLUs on the right side, and each group of concentration has 10
+RLUs, totaling 20 RLUs.
+After the test, the software automatically calculates the relevant performance data and gives the
+test conclusion. If the test fails, it indicates that the CV value of the concentration sample exceeds
+the indicator range.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+7 Basic Performance
+
+[Service manual page 671]
+671
+7.1.10 RLU Stability
+•
+Function Description
+Test the difference between the test results at long intervals of the analyzer.
+•
+Test Overview
+After the analyzer is started and in a stable working state, use two levels (high and low) of
+luminescent agent in the linear range to test, repeat the test for three times, record the RLU, and
+calculate the average value of the measurement results. Repeat the test for 3 times after 4 hours
+and 8 hours respectively, calculate the average value of the measurement results as the
+reference value, and calculate the relative deviation (α), which should conform to the related
+regulations.
+Figure7–10
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+7 Basic Performance
+
+[Service manual page 672]
+672
+Figure7–11
+Consumables:
+Free enzyme solution C: 0.5 mL
+Free enzyme D: 0.5 mL
+Micro cuvette container: 2 pcs.
+Test procedure:
+1. Click the pull-down button to switch the current test to RLU Stability.
+2. Dispense the free enzymes C and D from the original containers refrigerated in 2°C - 8°C
+environment into micro cuvette containers No. 1 and No. 2. Load the free enzyme C (at least 3
+(times) × 15 μL + 200 μL = 230 μL) in micro cuvette container No. 1 and free enzyme D (at
+least 3 (times) × 15 μL + 200 μL = 230 μL) in micro cuvette container No. 2.; put the original
+container back for refrigerating, and re-equilibrate the two micro cuvette containers
+respectively for 30 minutes.
+3. Place the two sample containers at No.1 and No. 2 sample positions of the rack, or deionize
+water level and clean liquid level.
+4. Set the Sample position and Tube Type according to the container type and position of free
+enzymes C and D.
+5. Set the test times to be 3.
+6. Maintain the default values for other parameters.
+7. Select Start to perform the test once.
+8. Label the sample container after the test.
+9. Perform steps 1 to 7 after 4 hours and 8 hours.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+7 Basic Performance
+
+[Service manual page 673]
+673
+10.After 3 times of test, access the result query screen and click Select File 1, Select File 2, and
+Select File 3 respectively, select the result files of three tests, and click Calculation to
+calculate the final result.
+In the test, the photon count value is added to the right data column in real time. By default, there
+are 2 groups of concentration RLUs on the right side, and each group of concentration has 3
+RLUs, totaling 6 RLUs.
+Test once every 4 hours, with a total of 3 tests and 18 RLU data.
+The enzymes C and D tested for 3 times shall be consistent in source and status as much as
+possible.
+After the test, the software automatically calculates the relevant performance data and gives the
+test conclusion. If the test fails, it indicates that the deviation value of a concentration sample
+exceeds the indicator range.
+7.1.11 Log Path
+The system performance test result is stored in the directory:
+D: \Mindray \CL2600i \WorkStation \EngineerSoft \EngineerSoftLOG \20231222. zip \20231222
+\FlowSrvPerf1\FlowSrvPerf1.csv
+The single RLU stability test result is stored in the directory:
+D:\Mindray\CL2600i\WorkStation\EngineerSoft\SAD_1_WorkDirectory\DHR\lmnc_Stability
+7.2 Substrate
+7.2.1 Introduction
+The accuracy and precision of substrate dispensing volume of the analyzer are tested by
+weighing method or luminescent agent method.
+7.2.2 Substrate Dispensing Volume
+•
+Function Description
+Substrate dispensing volume test: Use the weighing method to determine whether the
+substrate dispensing volume is normal.
+•
+Test Overview
+The 200 μL substrate is directly dispensed into the cuvette through the substrate dispensing
+tube, and the weighing method is used for evaluation.
+Device:
+Electronic Balance
+Test Procedure:
+1. Wear clean gloves, pick up 20 empty cuvettes from the cuvette packaging bag or hopper,
+record the cuvette position or mark the cuvette, measure and record the weight of each cuvette
+with a balance.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+7 Basic Performance
+
+[Service manual page 674]
+674
+2. Place the weighed cuvettes into the first and second rows of incubation holes on the top of the
+incubation module, from left to right (10 empty cuvettes are placed in each row). (The
+placement area is shown as the yellow coverage area of the incubation module in the figure
+below).
+Figure7–12
+3. Click Start Test, so that the substrate will automatically dispensed and the cuvette will be
+returned to the original position.
+4. Take out the cuvettes in turn, and weigh the cuvettes with substrate dispensed.
+5. Calculate the weight difference of each cuvette before and after dispensing.
+•
+Calculation
+Calculate the accuracy and repeatability of the sample dispensing according to the following
+formula:
+Accuracy:
+Repeatability:
+Where:
+: Set sample dispensing volume.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+7 Basic Performance
+
+[Service manual page 675]
+675
+: Mean sample dispensing volume of n measurements.
+: i-th measured sample dispensing volume.
+: Number of replicates (20).
+: Density of substrate (use 1.0 kg/m3 in calculation).
+: i-th weighed sample dispensing mass.
+: Standard deviation of sample
+dispensing volume for n times.
+Note: The density of substrate and water at t°C can be approximately the same value (use 1.0
+kg/m3 in calculation).
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+7 Basic Performance
+
+[Service manual page 676]
+676
+•
+Index
+The accuracy and repeatability of substrate dispensing should meet the requirements in the
+following table.
+Category
+Dispensing Volume
+(μL)
+Allowable Accuracy
+Error
+Coefficient of
+Variation (CV)
+Substrate
+Addition
+200
+±3%
+≤1%
+7.2.3 Blank Substrate
+•
+Function Description
+Judge whether the substrate dispensing volume meets the requirements, whether there is
+substrate contamination or whether bubbles are introduced during substrate dispensing in the
+empty cuvette dark count and substrate background test.
+•
+Test Overview
+The 200 μL substrate is directly dispensed into the cuvette through the substrate dispensing
+tube, and then perform photometry.
+Procedure:
+1. Set the test times, which defaults to be 20.
+2. Select Start to perform the test.
+3. After the test, click View Results to check the RLU and test conclusion of each test. If the test
+fails, it indicates that the statistical standard deviation of the default times of test results
+exceeds the indicator range.
+7.2.4 Log Path
+D: \Mindray \CL2600i \WorkStation \EngineerSoft \EngineerSoftLOG \20231222. zip \20231222
+\FlowSrvPerf1\FlowSrvPerf1.csv
+7.3 Sampling
+7.3.1 Introduction
+The accuracy and precision of sample and reagent dispensing are tested by weighing method.
+7.3.2 Sampling Accuracy Test
+•
+Function Description
+Evaluate the accuracy and precision of the sample dispensing with probe.
+•
+Test Overview
+Add equivalent volume of deionized water to the cuvette for weighing test.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+7 Basic Performance
+
+[Service manual page 677]
+677
+Procedure:
+1. Prepare the balance and adjust the level.
+Figure7–13 Water Weighing Fixture
+2. Prepare 20 empty cuvettes, place them into the balance in sequence, and close the isolation
+door; record the empty cuvette mass (M0i) after the data is stable (measurement unit: 0.01 mg);
+put the empty cuvettes into the cuvette tray (mark the cuvettes from 1 to 20), as shown in the
+figure.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+7 Basic Performance
+
+[Service manual page 678]
+678
+Figure7–14 Cuvettes Are Placed into the Cuvette Tray in Sequence
+3. Select Engineering Maintenance -> >Basic Performance Test -> >Dispense -> >Sample
+Probe Dispensing Test, click Wash Probe for 3 times to wash the sample probe for 3 times,
+and check whether there is air bubble in the dispense tube. If there is air bubble, continue to
+click Wash Probe; if there are no bubbles, proceed to the next step.
+Figure7–15 Sample Probe Dispensing Screen
+4. Before the test, prepare a rack and fill the rack position with fresh purified water with a 5 mL
+hose.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+7 Basic Performance
+
+[Service manual page 679]
+679
+5. Place the first cuvette weighed on the tray into the Dispensing position 1, and click Start. A
+prompt box is displayed: Place the cuvette close to the dispensing hole on the dispensing
+carousel. When OK is clicked, the prompt box disappears, and the prompt is not displayed in
+subsequent tests. The user is also allowed to open the reagent carousel cover and control the
+movement of the carousel by using the reagent carousel button. Use the sample probe to
+aspirate the sample from rack and discharge it into the Cuvette, place the cuvettes with
+sample injected back to the position No.1 of the tray, and use this method to dispense the
+remaining 19 cuvettes. Note: The aspirate volume equals discharge volume + 5 μL; for
+example, the aspirate volume of 10 μL discharge project is 15 μL; the aspirate volume of 200
+μL discharge project is 205 μL.
+6. Weigh 20 cuvettes and record the weight (M1i), and calculate the accuracy and repeatability
+CV values according to the formula in the note.
+7. The calculation result should meet the indicator requirements and the water should be
+weighed.
+8. The 200 uL dispensing probe test is completed in the same way, and the result should meet the
+indicator requirements.
+7.3.3 Dispensing Accuracy Test
+•
+Function Description
+Evaluate the accuracy and precision of reagent dispensing with probe.
+•
+Test Overview
+Add equivalent volume of deionized water to the cuvette for weighing test.
+Procedure:
+1. The operation requirements of balance are the same as above.
+2. Prepare 20 empty cuvettes, weigh the 20 empty cuvettes, and record the mass (M0i); then
+place the empty cuvettes into the cuvette tray (mark the empty cuvettes from 1 to 20 in the
+tray), which is the same as the sample probe dispensing test.
+3. Select Engineering Maintenance -> >Basic Performance Test -> >Dispense -> >Reagent
+Probe Dispensing Test. The parameter settings are as shown in the figure.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+7 Basic Performance
+
+[Service manual page 680]
+680
+Figure7–16 Parameter Setting Screen
+4. Reagent bottle settings: Place a clean reagent bottle on the 25# reagent position on the
+reagent carousel, and then place purified water in the set 2# chamber, as shown in the
+following figure. Note:
+1)On the parameter setting screen, change Reagent Load to 4000.
+2)Do not store the water in the reagent bottle on the reagent carousel for more than 30 minutes.
+Otherwise, the water temperature is too low, which affects the sample dispensing accuracy.
+3)Before clicking Start, close the cover of the reagent carousel.
+4)If the test fails, add the liquid in chamber 4# in the reagent bottle to the fourth particle
+protruding from the bottom, modify the reagent loading volume, and place the liquid in other
+reagent positions on the reagent carousel for test (do not use the used reagent position,
+otherwise the liquid will hang).
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+7 Basic Performance
+
+[Service manual page 681]
+681
+Figure7–17 Placing The Reagent Bottle in the Specified Position
+5. Place the first cuvette weighed on the tray into the Dispensing position, and click Start. A
+prompt box is displayed: Place the cuvette close to the dispensing hole on the dispensing
+carousel. When OK is clicked, the prompt box disappears, and the prompt is not displayed in
+subsequent tests. The user is also allowed to open the reagent carousel cover and control the
+movement of the carousel by using the reagent carousel button. Add the cuvette to the
+dispensing carousel, and use the reagent probe to aspirate and discharge the sample from the
+reagent bottle into the Cuvette; then manually place the cuvettes that have been injected with
+reagent back to the first position of the tray. Complete the dispensing of the remaining 19
+cuvettes with this method.
+6. Note: The aspirate volume equals discharge volume + 5 μL; for example, the aspirate volume
+of 20 μL discharge project is 25 μL; the aspirate volume of 100 μL discharge project is 105 μL.
+7. Weigh 20 cuvettes and record the weight (M1i), and calculate the accuracy and repeatability
+CV values according to the formula in the note.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+7 Basic Performance
+
+[Service manual page 682]
+682
+8. The calculation result should meet the indicator requirements and the water should be
+weighed. Click Exit to exit the screen.
+9. The 100 uL reagent probe test is completed in the same way, and the result should meet the
+indicator requirements.
+7.3.4 Log Path
+It is manually weighted to calculate the results without logging.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+7 Basic Performance

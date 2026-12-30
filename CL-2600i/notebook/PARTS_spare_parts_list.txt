@@ -1,0 +1,336 @@
+# CL-2600i (BM40) spare parts list — order codes, system, recommended grade, service manual procedure page
+
+Part number | Description | System | Recommended grade | Service manual page | Function
+- | SDM limit switch (Input area) | Sample Conveying System | - | 721 | -
+- | Sample carousel conductive brush | Sample Conveying System | - | 721 | -
+- | Rack feeder short-stroke reflective optocoupler | Sample Conveying System | - | 722 | -
+- | Wire of Optical Switch (s) | Sample Conveying System | - | 722 | -
+009-000834-00 | Wire of SMP Trigger Switch | Sample Conveying System | - | 723 | Detect panel cover opening.
+009-002204-00 | Correlative Photocoupler Wire (S) | Sample Conveying System | High | 734 | Zero position photocoupler: used for the X-axis position of the carriage. Clog photocoupler: used for detecting movement clog of the carriage. Reaction cuvette distributing assembly of cuvette load and transport sub-syst
+009-005840-00 | Microswitch (Channels 1# to 6#) | Sample Conveying System | - | 753 | Detect whether there is a sample in a channel. Position switch channel 7
+011-000049-00 | Short stroke reflective optical coupler | Sample Conveying System | - | 759 | CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer Service Manual
+011-000054-00 | Long stroke reflective optical coupler | Sample Conveying System | - | 769 | Detect scanning channel sample container. Wash buffer container detection sensor of fluidics system
+011-000391-00 | Slotte Optical Switch with 250mm wire | Sample Conveying System | Middle | 787 | CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer Service Manual
+011-000416-00 | Slotted Optical Switch with 50mm wire | Sample Conveying System | Middle | 797 | CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer Service Manual
+025-000059-00 | Fixed bar code scanner | Sample Conveying System | Middle | 800 | Used for sample and sample rack barcode scanning.
+042-047204-00 | Synchronous Belt HTBN774S3M-100 Rubber | Sample Conveying System | - | 803 | CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer Service Manual
+051-001034-00 | BM10 photo and connector board PCBA | Sample Conveying System | Middle | 810 | Detect Z-axis pusher reset and locate working position. Dispensing/Washing/Mixing/Dispensing System
+051-004523-01 | BA6M SDM Sample Rack Status Detection Board PCBA | Sample Conveying System | Low | 836 | SDM sample rack status detection.
+051-004525-00 | BA6M PHO adapter board PCBA | Sample Conveying System | Middle | 845 | Photocoupler adaption board. Sampling System
+115-078415-00 | Sample frame assembly (BA6M) | Sample Conveying System | - | 855 | used for sample rack storage and support.
+115-094765-00 | X-axis motor assembly | Sample Conveying System | - | 858 | Drive X-axis movement of the carriage.
+115-094782-00 | Z-axis Motor Assembly | Sample Conveying System | - | 861 | Drive Z-axis pusher vertical movement to implement sample rack height lift and lowering.
+115-094787-00 | Y-axis Motor Assembly | Sample Conveying System | - | 865 | Drive X-axis movement of the carriage.
+115-094788-00 | Y Axis Engaged Pulley | Sample Conveying System | - | 868 | Transfer Y-axis movement power of the carriage.
+115-094861-00 | Left Baffle Plate Assembly of Scanning Channel | Sample Conveying System | - | 872 | used for sample rack storage and support.
+042-026194-00 | Sample Disk Brush | Sample Conveying System | - | 876 | Static discharge of sample container. Loading area of rack feeder system Figure9–118
+033-000108-00 | Spring Avoiding Strike | Sampling System | - | 880 | Collaborate with the spring guide post so that the probe can be bufferable when it exceeds the stroke to avoid break.
+041-003368-00 | Bear Guide | Sampling System | - | 883 | The spring on the spring guide post ensure that the probe can be bufferable when it exceeds the stroke to avoid break.
+043-019704-00 | 195 Sample Probe Arm Cover | Sampling System | - | 887 | Hide the arm assembly. Appearance part.
+049-001376-00 | Rubber Cover | Sampling System | - | 891 | Hide screws. Appearance part. Optical Measurement Reaction System
+051-004215-01 | Level Detect Board PCBA | Sampling System | High | 897 | Detect the liquid level position. Hardware System Figure9–134 FRU Code FRU Name Lower-Level FRU Code Lower-Level FRU Name
+115-012013-00 | Sample Probe Assembly | Sampling System | High | 903 | Aspirate and inject the sample.
+115-014445-00 | Vertical Motor Wheel Unit | Sampling System | - | 909 | CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer Service Manual
+115-046522-00 | Horizontal Machine | Sampling System | - | 913 | To complete the horizontal rotation of various probe drive assemblies.
+115-092936-00 | BM40 Reagent Probe Drive Assembly | Sampling System | - | 917 | Horizontally rotate the reagent probe and vertically lift and lower it.
+- | Bear Guide | Sampling System | - | 921 | -
+- | Cooling fan with wire | Reagent Handling System | - | 921 | -
+- | Optocoupler FRU | Reagent Handling System | - | 921 | -
+- | 3112 Temperature Sensor Maintenance Kit | Reagent Handling System | - | 922 | -
+- | FAN 24V 91.8CFM 120*120*38mm with Signal Feedback Cable of 3 | Reagent Handling System | - | 922 | -
+011-000021-00 | PHOTOELEC Optical Sensor IP55 940nm 15cm | Reagent Handling System | - | 924 | Reagent plate optocoupler wire
+012-000015-00 | Photoelec slotted switch water proof | Reagent Handling System | High | 928 | Reagent carousel zero position optocoupler.
+023-001265-00 | Fixed Bar Code Scanner CCD RS232 interface | Reagent Handling System | Middle | 931 | Used for barcode scanning.
+024-000110-00 | Sensor Temperature 5Kohm B3470K Screw | Reagent Handling System | - | 934 | Temperature detection in the reagent pot.
+024-000768-00 | FAN 24V 72.9CFM 42dB 120x120x25mm(IP58) | Reagent Handling System | - | 937 | Reagent pot refrigerating and hot circulating.
+115-037680-00 | Reagent Tray Module (BM20) | Reagent Handling System | - | 940 | Hold reagent bottle.
+115-037683-00 | High Speed Driver Assembly (BM20) | Reagent Handling System | High | 943 | Reagent carousel driving.
+115-048540-01 | Mist heating components | Reagent Handling System | - | 946 | Used for barcode scanning.
+115-095262-00 | Large Reagent Cover Assembly (BM40) | Reagent Handling System | - | 950 | Heat preservation. Shell Assembly Figure9–164 FRU Code FRU Name Lower-Level FRU Code Lower-Level FRU Name
+115-095263-00 | Small Reagent Cover Assembly (BM40) | Reagent Handling System | - | 956 | Heat preservation. Shell Assembly Figure9–167 FRU Code FRU Name Lower-Level FRU Code Lower-Level FRU Name
+115-095699-00 | BM40 Cooler | Reagent Handling System | - | 960 | Reagent pot refrigeration.
+- | Cooling fan with wire | Reagent Handling System | - | 963 | Reagent pot cooling.
+- | Refrigerating Air Duct Fan | Reagent Handling System | - | 969 | Air duct cooling. Radiator fan in the analyzer
+009-002206-00 | Correlative photocoupler wire (L) | Cuvette Load and Transport System | High | 973 | Detect X-axis motion zero position of the first gripper.
+009-016092-00 | Gripper Automatic Debugging Wire | Cuvette Load and Transport System | - | 976 | Connecting wire for the fixture of the gripper.
+025-000017-00 | KS-10GD Ion Blower | Cuvette Load and Transport System | Low | 984 | Static discharge.
+031-000197-00 | Synchronous cogged belt, 264S3M60 polyurethane | Cuvette Load and Transport System | - | 986 | Z-axis driving of the gripper.
+031-000848-00 | Synchronous belt, HTBN918S3M-100 | Cuvette Load and Transport System | - | 992 | Drive X-axis motion of the first gripper.
+033-000151-00 | Finger clamp spring | Cuvette Load and Transport System | - | 996 | Used to clamp the cuvette.
+033-000152-00 | Finger orientation spring | Cuvette Load and Transport System | Low | 998 | CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer Service Manual
+033-000161-00 | Z-axis Sub-weight Spring | Cuvette Load and Transport System | - | 999 | Used to clamp the cuvette.
+033-000162-00 | Vertical anti-strike spring | Cuvette Load and Transport System | - | 1002 | Used for detecting rigid collision during vertical movements.
+042-050049-00 | Transom Cover | Cuvette Load and Transport System | - | 1006 | Appearance component, for decoration.
+042-050051-00 | Transom Cover 1 | Cuvette Load and Transport System | - | 1010 | Appearance component, for decoration.
+042-050054-00 | Z-axis cover | Cuvette Load and Transport System | - | 1014 | Appearance component, for decoration.
+047-036697-00 | Plastic Sheet | Cuvette Load and Transport System | - | 1018 | Support for picking up cuvettes.
+051-001001-00 | BM10 Double Photo Connection Board PCBA with Vertical Anti-c | Cuvette Load and Transport System | Middle | 1023 | Zero position photocoupler of the finger assembly.
+051-001373-00 | BM10 First Finger Empty Photo PCBA | Cuvette Load and Transport System | Middle | 1028 | Finger assembly empty gripping detection.
+051-005934-00 | X-FPC PCBA for BM40 Cuvette Gripper | Cuvette Load and Transport System | - | 1032 | Wires.
+051-005935-00 | Y-FPC PCBA for BM40 Cuvette Gripper | Cuvette Load and Transport System | - | 1038 | Wires.
+051-005936-00 | Z-FPC PCBA for BM40 Cuvette Gripper | Cuvette Load and Transport System | - | 1047 | Wires.
+115-011977-01 | Finger of the First Cuvette Picker | Cuvette Load and Transport System | - | 1057 | Used to grab cuvettes.
+115-011981-00 | Track open-close motor and belt wheel | Cuvette Load and Transport System | - | 1063 | Z-axis driving of the gripper.
+115-044474-00 | Pickup motor assembly | Cuvette Load and Transport System | - | 1070 | Drive and pickup assembly.
+115-049224-00 | Sensor Assembly for Checking Surplus | Cuvette Load and Transport System | Middle | 1072 | Detect left content in the cuvettes.
+115-066744-00 | Online sample frame motor assembly | Cuvette Load and Transport System | - | 1076 | Driving of the gripper X-axis assembly.
+115-093420-00 | BM40 Cuvette Loader Assembly | Cuvette Load and Transport System | - | 1085 | Automatically load cuvettes.
+115-094031-00 | Horizontal Motor Wheel Unit | Cuvette Load and Transport System | - | 1090 | Drive X-axis motion of the first gripper.
+115-094035-00 | Y-axis Driven Wheel Assembly | Cuvette Load and Transport System | - | 1094 | Gripper X-axis assembly conveying.
+115-098864-00 | Reaction cup distributing assembly | Cuvette Load and Transport System | - | 1105 | Transport cuvettes.
+- | Photointerrupter of Sample Localizer | Magnetic Separation System | - | 1109 | -
+- | Overheat protection switch (FRU, shared with the BS-200) | Magnetic Separation System | - | 1109 | -
+009-001677-00 | Photointerrupter of sample localizer | Magnetic Separation System | - | 1111 | Dispersion blending speed sensor.
+009-002443-00 | Temperature sensor wire of RCD | Magnetic Separation System | - | 1114 | Detect the dispersion carousel heating temperature, make it stable at 37±0.3°C.
+009-002842-00 | Air bubble detection optocoupler wire | Magnetic Separation System | - | 1119 | Used for the substrate dispense and substrate aspirate air bubble detection optocouplers; the substrate dispense air bubble detection optocoupler is located inside the substrate preheating assembly, and the substrate asp
+011-000422-00 | OPB350W125Z-190 | Magnetic Separation System | - | 1125 | N/A
+024-000461-00 | Step Motor (24V, 30 kg) | Magnetic Separation System | - | 1128 | Dispersion aspiration motor.
+031-000230-00 | Synchronous belt.TUN290MXL-025 | Magnetic Separation System | - | 1131 | Drive the mixing presser head assembly to rotate the reaction cuvette at a high speed to mix the substrate or reaction liquid.
+041-004686-00 | Dispersion dispense probe | Magnetic Separation System | Middle | 1137 | It is installed on the injection plate to complete the 4 phases of magnetic separate injection. Fluidic System
+041-031597-00 | BM60 Dispersion Aspirating Probe | Magnetic Separation System | - | 1144 | Aspiration. Fluidic System
+051-002415-00 | BA43 Reaction Carousel Temp Collection PCBA | Magnetic Separation System | - | 1152 | Temperature collection. Hardware System
+051-004366-00 | BM80 bubble detect board PCBA | Magnetic Separation System | Low | 1158 | Air bubble detection. Hardware System
+115-012005-01 | Dispersion carousel body assembly | Magnetic Separation System | - | 1162 | To transport and load cuvettes.
+115-012009-01 | Dispersion mixing motor and belt wheel | Magnetic Separation System | - | 1165 | Drive the belt wheel to rotate the reaction cuvette at a high speed through the mixing presser head assembly to mix the substrate or reaction liquid.
+115-012010-02 | Mixing presser head assembly | Magnetic Separation System | - | 1169 | Installed on the dispense plate, driven by the dispense plate to rotate the reaction cuvette at a high speed to mix the substrate reaction liquid.
+115-014446-02 | Substrate Presser Head Assy. | Magnetic Separation System | - | 1172 | Installed on the dispense plate, driven by the dispense plate to rotate the reaction cuvette at a high speed to mix the substrate reaction liquid.
+115-039401-00 | Substrate tube protective assembly | Magnetic Separation System | - | 1175 | Substrate protection.
+115-049903-00 | Dispersion motor and belt wheel assembly 2 | Magnetic Separation System | - | 1179 | The dispersion chamber drive motor and belt wheel, which is used to drive the dispersion carousel to rotate and move.
+115-094868-00 | BM40 Magnet Dispersion Assembly | Magnetic Separation System | - | 1185 | Magnetic separation.
+115-095803-00 | BM40 Substrate Preheating Module | Magnetic Separation System | - | 1189 | Include a preheating module and an air bubble detection optocoupler. The module preheats the substrate to stabilize its temperature at 37±0.3°C before substrate injection.
+- | Thermal Guard 60C 2 Lead 15.6 mm | Magnetic Separation System | - | 1194 | Detect the dispersion carousel heating temperature, make it stable at 37±0.3°C.
+012-000089-00 | sensor temp wire 470mm | Optical Measurement Reaction System | - | 1197 | Measure the temperature of the incubation module.
+024-000152-00 | STEP MOTOR.1.9V 1.8 0.567Nm | Optical Measurement Reaction System | - | 1202 | Drive motion of the waste aspirating and shading assembly.
+033-001747-00 | Relieving Tension Spring | Optical Measurement Reaction System | - | 1207 | Keep after power failure.
+041-026723-00 | Waste probe | Optical Measurement Reaction System | - | 1212 | Aspirate waste.
+041-060357-00 | Blocking Block | Optical Measurement Reaction System | - | 1221 | Block.
+041-060673-00 | Heat Insulation Ring for PMT Module | Optical Measurement Reaction System | - | 1224 | Reduce heat transfer between incubation module and optical assembly.
+043-019705-00 | Waste Probe Arm Cover | Optical Measurement Reaction System | - | 1227 | Appearance.
+115-043226-01 | Optical assembly (BM60) | Optical Measurement Reaction System | Low | 1229 | For Chemiluminescence Immunoassay Analyzer, the light intensity of the sample is tested to determine the contents and concentrations of the analytes. The photometric measurement module is used to measure the light intens
+115-092931-00 | Reaction Module | Optical Measurement Reaction System | - | 1233 | Complete liquid incubation and provide photometric position for the liquid optical test.
+115-094777-00 | Waste Aspirating and Shading Assembly | Optical Measurement Reaction System | - | 1241 | Block for waste aspiration.
+115-094791-00 | Waste Aspirating and Shading Drive Assembly | Optical Measurement Reaction System | - | 1246 | Drive of the waste aspirating blocking assembly.
+115-094793-00 | Waste Aspirating and Shading Arm Assembly | Optical Measurement Reaction System | - | 1254 | Block for waste aspiration.
+- | Button switch φ16mm with yellow LED | Dispensing/Washing/Mixing/Dispensing System | - | 1258 | -
+010-000114-00 | Button switch, φ16 mm, with yellow light, AC/DC 24V | Dispensing/Washing/Mixing/Dispensing System | - | 1260 | Solid waste tank detecting sensor.
+041-061477-00 | BM40 Discarding Tube 2 | Dispensing/Washing/Mixing/Dispensing System | - | 1265 | Automatically discard the cuvettes.
+042-050178-00 | Buffer Box Weldment | Dispensing/Washing/Mixing/Dispensing System | - | 1274 | Hold discarded reaction cuvettes.
+047-045798-00 | Buffer Box Cushion | Dispensing/Washing/Mixing/Dispensing System | - | 1276 | Shock pad.
+051-001374-00 | BM10 Second Finger Empty Photo PCBA | Dispensing/Washing/Mixing/Dispensing System | Middle | 1278 | Cuvette discarding photocoupler.
+115-028532-00 | Reaction liquid blending assembly | Dispensing/Washing/Mixing/Dispensing System | - | 1281 | Used for mixing the reaction solution.
+115-048471-01 | Reagent probe wash well assembly | Dispensing/Washing/Mixing/Dispensing System | - | 1286 | Used to clean the sampling probe. Dispensing/Washing/Mixing/Dispensing System
+115-094766-00 | Auto Cuvette Discarding Assembly | Dispensing/Washing/Mixing/Dispensing System | - | 1293 | Automatically discard the cuvettes.
+115-095593-00 | Sample Plate Module | Dispensing/Washing/Mixing/Dispensing System | - | 1297 | Provide cuvette position and transport the cuvette.
+- | Wash Solution Preheating Temperature Sensor Wire | Cooling and Dust Removal System | - | 1301 | -
+- | Ambient temperature sensor | Cooling and Dust Removal System | - | 1301 | -
+048-008150-00 | Dust Screen | Cooling and Dust Removal System | - | 1304 | Filter out dust in air inlet.
+- | Washing Injection Assembly | Fluidic System | - | 1306 | -
+- | Hose (FRU, 3 meters) | Fluidic System | - | 1306 | -
+- | KNF Diaphragm Pump Assembly (shared with the BS-200) | Fluidic System | - | 1306 | -
+- | Rack Feeder Long-stroke Reflective Optocoupler | Fluidic System | - | 1307 | -
+- | Substrate Valve SV14 | Fluidic System | - | 1307 | -
+- | Substrate aspiration bubble sensor | Fluidic System | - | 1311 | Check for air bubbles in the substrate tube.
+041-024530-00 | Three-way Adapter | Fluidic System | - | 1314 | Fluidics three-way connection.
+082-002435-00 | Two-way Valve Wire SV15-SV16 | Fluidic System | - | 1316 | Control substrate injection tube connection/disconnection.
+082-002436-00 | Wire of SMC Valve SV02-SV06 | Fluidic System | - | 1321 | Control magnetic separation injection tube connection/disconnection.
+115-008619-00 | Tube filter assembly | Fluidic System | - | 1323 | To filter the impurities in the waste collector to prevent clogging.
+115-015130-00 | Three Port ASM for Block up Test PS01 | Fluidic System | - | 1326 | Interior pressure detection.
+115-020748-00 | Optical coupler assembly for wash buffer bubble detection | Fluidic System | Middle | 1329 | Detect inlet air bubble.
+115-028545-00 | Wash buffer splitting tank | Fluidic System | - | 1331 | Washing buffer splitting.
+115-089467-00 | Magnetic Separation Injection Pump | Fluidic System | - | 1334 | Magnetic separation wash buffer injection.
+115-028673-00 | Wash Buffer Tank Cover Assembly | Fluidic System | - | 1336 | Wash buffer (wash solution) aspiration.
+115-029416-00 | Wash Buffer Suction Valve Assembly SV01 | Fluidic System | - | 1338 | SV01 is used to control inlet tube connection/disconnection.
+115-028417-00 | 6628 Two-way Valve Assembly (with Connectos) SV13 | Fluidic System | - | 1340 | SV13 is used to control waste collector discharge tube connection/disconnection.
+115-028418-00 | Two-way Valve (Burkert 6628) SV12 | Fluidic System | - | 1343 | Control the vacuum tube connection/disconnection.
+115-029421-00 | Vacuum container assembly | Fluidic System | - | 1345 | Maintain a vacuum storage.
+115-029421-01 | Vacuum container assembly | Fluidic System | - | 1349 | Maintain a vacuum storage.
+115-030163-00 | Washing Injection Assembly SR02 and SR04 | Fluidic System | - | 1352 | Interior and exterior cleaning of the probe.
+115-036407-00 | Diluted Waste Container Assembly | Fluidic System | - | 1355 | Store low-concentration waste liquid.
+115-039050-00 | Peristaltic Pump LP04 | Fluidic System | High | 1358 | Magnetic separation aspiration and waste probe aspiration.
+115-039690-00 | Probe-Washing Valve with Tie-in Assembly SV07-SV08 | Fluidic System | - | 1362 | Probe interior wash tube connection/disconnection.
+115-045095-00 | Assembly of Substrate Injector SR05 | Fluidic System | - | 1364 | Aspiration/Dispensing of the substrate.
+115-061171-00 | LVM Valve Assembly, 3-way, w/Board & Connector, SV09 | Fluidic System | - | 1367 | Control exterior cleaning tube aspiration/dispensing.
+115-073958-01 | Substrate Pierce Needle Assembly (BM80) | Fluidic System | High | 1370 | Aspirate the substrate.
+115-015130-00 | Clog Detection T-piece Assembly PS02 | Fluidic System | - | 1374 | Exterior pressure detection.
+115-092039-00 | Reagent Syringe Assembly SR03 | Fluidic System | - | 1377 | Sample and reagent separate injection.
+115-094960-00 | Fluidic Interfaces | Fluidic System | - | 1379 | External fluidic interface cover.
+115-100005-00 | Float Assembly | Fluidic System | - | 1381 | Wash solution (wash buffer) floater.
+115-100008-00 | 5L container assembly | Fluidic System | - | 1385 | To temporarily store wash buffer (separation buffer).
+115-101303-00 | Effluent Liquid and Vacuum Pump Assembly LP02 and LP03 | Fluidic System | High | 1388 | Create vacuum and discharge waste.
+- | Probe Interior-washing Pump LP01 | Fluidic System | - | 1391 | Wash buffer inlet.
+- | Coarse to fine adapter | Fluidic System | - | 1393 | -
+- | Tube. ND-100-65, 1/8"X1/4", Tygon | Fluidic System | - | 1393 | -
+- | Tube. ND-100-65, 1/4"X7/16", Tygon | Fluidic System | - | 1393 | -
+- | The Tube T027 and T028 for SRI | Fluidic System | - | 1394 | -
+- | Tubing Assembly DELRIN Connector DZ03 | Fluidic System | - | 1394 | -
+- | Tube.Precision Soft PU (Polyether) Tube 4mmX6mm, Transparent | Fluidic System | - | 1394 | -
+- | Tubing Assembly Connector | Fluidic System | - | 1394 | -
+- | Substrate Tube Assembly | Fluidic System | - | 1395 | -
+- | Tubing Assembly DELRIN Connector DZ01 | Fluidic System | - | 1395 | -
+- | Tubing Assembly Connector | Fluidic System | - | 1395 | -
+- | Tube.1/16"X1/8", ND-100-65, Tygon | Fluidic System | - | 1396 | -
+- | Pump Tube, Double Segment ID 1.59mm, Buckle Distance 90mm | Fluidic System | - | 1396 | -
+- | Y,200Barb,1/8"ID,PP | Fluidic System | - | 1396 | -
+- | Straight,Classic1/8"&1/16"ID,PP | Fluidic System | - | 1397 | -
+- | Connector.PP 1/16"ID | Fluidic System | - | 1397 | -
+- | Connector, P-200N, flangeless ferrule, 1/16", ETFE | Fluidic System | - | 1397 | -
+- | Connector, Straight, Classic, 1/4"&1/8"ID, PP | Fluidic System | - | 1397 | -
+- | connector.straight 1/16" to 1/16"ID AA-6 | Fluidic System | - | 1398 | -
+- | Connector, Barbed Adapt, 1/4-28UNF, 1/8"ID, ETFE | Fluidic System | - | 1398 | -
+- | Connector.1/4-28UNF 1/16"ID PP | Fluidic System | - | 1398 | -
+- | Connector, P-208, flangeless nut, 1/16", black | Fluidic System | - | 1399 | -
+- | Connector, straight, 600Barb, 1/2"&1/4"ID, PP | Fluidic System | - | 1399 | -
+- | Connector, Y, 200barb, 1/16" ID, Natural PP | Fluidic System | - | 1399 | -
+- | Connector.nuts 1/4-28UNF 1/8"ID PP | Fluidic System | - | 1400 | -
+- | Waste Tank Plug | Fluidic System | - | 1400 | -
+- | Connector (Panel mounting, 1/16"ID) | Fluidic System | - | 1400 | -
+- | Connector, Y, 200barb, 1/4" ID, Natural PP | Fluidic System | - | 1400 | -
+- | Connector, Thread 1/8-27NPT, 7/16" Hex, 1/4" ID | Fluidic System | - | 1401 | -
+- | Connector. Thread 1/8-27NPT to 5/32"ID 18240-6 | Fluidic System | - | 1401 | -
+- | 10ml syringe assembly (molded) | Fluidic System | - | 1401 | -
+034-000871-00 | Magnetic Attraction MC-MS50 | Cover | - | 1402 | Fix the left and right doors.
+042-047437-00 | Right door Welding Assembly (BM40) | Cover | - | 1404 | Provide protection for the internal components.
+042-047728-00 | Left Door Post Welding Assembly (BM40) | Cover | - | 1406 | Provide protection for the internal components.
+042-047730-00 | Left Panel Weldment (BM40) | Cover | - | 1408 | Provide protection for the internal components.
+042-048844-00 | Left Door Post Bottom Patch | Cover | - | 1410 | Provide protection for the internal components.
+042-049558-00 | Rear Shield (BM40) | Cover | - | 1412 | Provide protection for the internal components.
+042-049563-00 | Left Rear Panel (BM40) | Cover | - | 1415 | Provide protection for the internal components.
+042-049566-00 | Right Rear Panel (BM40) | Cover | - | 1417 | Provide protection for the internal components.
+042-049570-00 | Bracket of Rear Panel (BM40) | Cover | - | 1419 | Support the rear panel.
+043-019894-00 | Sampling Carousel Desk Panel (BM40) | Cover | - | 1421 | Provide protection for the internal components.
+043-019895-00 | Cuvette Arraying Disk Panel (BM40) | Cover | - | 1423 | Provide protection for the internal components.
+115-091395-00 | Left Door Assembly (BM40) | Cover | - | 1425 | Provide protection for the internal components.
+115-091675-00 | Sliding Door Assembly (BM40) | Cover | - | 1427 | Provide protection for the internal components.
+115-091676-00 | SDM Left Board Assembly (BM40) | Cover | - | 1430 | Provide protection for the internal components.
+115-091677-00 | SDM Front Board Assembly (BM40) | Cover | - | 1432 | Provide protection for the internal components.
+115-091678-00 | Front Board Assembly (BM40) | Cover | - | 1434 | Provide protection for the internal components.
+115-091696-00 | Rear Left Board Assembly (BM40) | Cover | - | 1437 | Provide protection for the internal components.
+115-091697-00 | Rear Right Board Assembly (BM40) | Cover | - | 1439 | Provide protection for the internal components.
+115-093444-00 | Right Panel Assembly (BM40) | Cover | - | 1441 | Provide protection for the internal components.
+115-094391-00 | BM40 Rear Cover Left End Cap Assembly | Cover | - | 1443 | Provide protection for the internal components.
+115-095267-00 | BM40 Front Enclosure Assembly | Cover | - | 1445 | Provide protection for the internal components.
+115-095271-00 | BM40 Enclosure Cover Assembly | Cover | - | 1449 | Provide protection for the internal components.
+115-095666-00 | BM40 Rear Cover Right Cap Assembly | Cover | - | 1452 | Provide protection for the internal components.
+115-095685-00 | BM40 Left Front Panel Assembly | Cover | - | 1454 | Provide protection for the internal components.
+115-095686-00 | BM40 Right Front Panel Assembly | Cover | - | 1456 | Provide protection for the internal components.
+115-095687-00 | BM40 Magnetic Separation Panel Assembly | Cover | - | 1458 | Provide protection for the internal components.
+115-095689-00 | BM40 Substrate Holder Cover Assembly | Cover | - | 1460 | Provide protection for the internal components.
+- | Embedded Latch C-S0588 | Cover | - | 1462 | Facilitate opening/closing of the back shielding cover.
+- | Air Spring | Cover | - | 1463 | -
+022-000427-00 | 12V power supply assembly | Hardware System | Low | 1464 | Internal 12V power supply.
+022-000428-00 | 24V power supply assembly | Hardware System | Low | 1468 | Internal 24V power supply.
+051-001953-00 | F205 four- motor drive board | Hardware System | - | 1472 | 1. Drive control of 4-channel motor and 3-way solenoid valve.
+051-005707-00 | BA86 Main Control Board PCBA | Hardware System | Middle | 1477 | 1. Communicate with the external PC through a network port to transmit data, instructions, and PCBA application updates.
+051-005918-00 | Rack Indicator LED Board PCBA | Hardware System | - | 1479 | Display sample rack status. Connectors J1: indicator board power supply and LED control signal Indicators The sample rack channel indicator has three colors. Different color means different instrument state. Off: This ch
+051-005920-00 | BM40 36V Motor Control and Drive Board | Hardware System | Middle | 1483 | 1. Drive control of 4-channel syringe motor and 3-way solenoid valve.
+051-005924-00 | BM40 24V Convert 36V Boost PCBA | Hardware System | Low | 1486 | 1. Increase voltage from 24V to 36V for 2# motor drive board J2 power supply. Connectors Power supply input (J1): 8-pin, 24V DC input Pin No. Name Pin Definition Target
+051-005963-00 | BM40 Drive/Detection Board | Hardware System | Middle | 1489 | 1. Drive control of 4-channel syringe motor and 11-way solenoid valve.
+- | 10A Power Switch | Hardware System | - | 1491 | Control the power switch of the embedded computer main unit.
+- | Power Switch of the Analyzer | Hardware System | - | 1493 | Control the power switch of the analyzer.
+- | Finger motor cable | Hardware System | - | 1495 | -
+- | Slotted Optical Switch with 50mm wire | Hardware System | - | 1495 | -
+- | BM40 Consumables Indicator Board PCBA | Hardware System | - | 1496 | -
+- | DC Power Adapter Board | Hardware System | - | 1496 | -
+- | BA1K Reagent Refrigeration Board PCBA | Hardware System | - | 1496 | -
+- | BM40 PC Startup Button Board PCBA | Hardware System | - | 1497 | -
+- | 3809 System Status Alarm Indicator Board PCBA | Hardware System | - | 1497 | -
+- | 3-PIN Optocoupler Adapter Cable | Hardware System | - | 1497 | -
+- | Y-axis Optocoupler Wire | Hardware System | - | 1498 | -
+- | Front Harness | Hardware System | - | 1498 | -
+- | M63 Motor Transport Wire | Hardware System | - | 1498 | -
+- | Optocoupler Wire of 6#PHOB | Hardware System | - | 1498 | -
+- | 4-PIN Optocoupler Adapter Cable 2 | Hardware System | - | 1499 | -
+- | Wire of Lamp | Hardware System | - | 1499 | -
+- | PCB Cabling | Hardware System | - | 1499 | -
+- | Optocoupler Cable of Reagent Carousel Coder | Hardware System | - | 1500 | -
+- | 4-PIN Optocoupler Wire | Hardware System | - | 1500 | -
+- | 4-PIN Optocoupler Adapter Cable 3 | Hardware System | - | 1500 | -
+- | Ethernet cable 1 | Hardware System | - | 1501 | -
+- | Z Optocoupler Wiring | Hardware System | - | 1501 | -
+- | Breathing Lamp Transport Wiring | Hardware System | - | 1501 | -
+- | Sample Needle Clogging Wiring | Hardware System | - | 1501 | -
+- | Liquid Level Detection Wiring | Hardware System | - | 1502 | -
+- | LED Yellow Round D16 24V DC | Hardware System | - | 1502 | -
+- | Dispatch Motor Wiring | Hardware System | - | 1502 | -
+- | Net Cable | Hardware System | - | 1503 | -
+- | Ion blower cable adapter (BM80) | Hardware System | - | 1503 | -
+- | 3-PIN Optocoupler Adapter Cable 2 | Hardware System | - | 1503 | -
+- | Behind Harness | Hardware System | - | 1504 | -
+- | Wire of Key Switch | Hardware System | - | 1504 | -
+- | BA83 AC drive board PCBA | Hardware System | - | 1504 | -
+- | Header Power Power Socket, CCC Certification (Black) | Hardware System | - | 1504 | -
+- | Header Power Power Socket | Hardware System | - | 1505 | -
+- | MOTOR STEP, 3.7 V, 1.8 degree, 3.2 kgf.cm, single axis | Others | - | 1505 | -
+- | Heater polyimide 12V 4.2W | Others | - | 1505 | -
+- | Washer, O-shape, 8.80x1.90, EPDM, A70, black | Others | - | 1506 | -
+- | Motor Step 3.6V 1.8°/Step Holding Torque 0.53Nm | Others | - | 1506 | -
+- | Syringe Drive Assembly (two-stage gear rack drive) | Others | - | 1506 | -
+- | Injectable Regent Syringe Body Assembly (H) | Others | - | 1507 | -
+- | Syringe Drive Assembly | Others | - | 1507 | -
+- | Sealing ring, O-shape, 36.5X2.65, EPDM, A70, black | Others | - | 1507 | -
+- | Washer, O-shape, 33X2.5, EPDM, A80, Black | Others | - | 1507 | -
+801-BA10-00025-00 | Probe Interior-washing Pump | Fluidics System | High | - | -
+115-117306-00 | BM40 dispersion wash valve (single) | Fluidics System | High | - | -
+115-085777-00 | ASM for block up test (PS01) | Fluidics System | High | - | -
+115-118958-00 | ASM for block up test (PS02) | Fluidics System | High | - | -
+801-BA80-00242-00 | Reflective photosensors of long distance | Machine Sensors | High | - | -
+801-BA80-00241-00 | Reflective photosensors short distance | Machine Sensors | High | - | -
+115-108991-00 | discarding assembly( with patch cord) | Auto cuvette discarding assembly | High | - | -
+115-102042-00 | BM40 machine adjustment fixture kits | Fixture kits | High | - | -
+115-095727-00 | BM40 needle and tubing for aspirating | Fluidics System | Middle | - | -
+115-102602-00 | CL-2600i semiyearly Maintenance Kit | Maintenance Kit | Middle | - | -
+115-089791-00 | Cuvette scale Maintenance Kit | Fixture kits | Middle | - | -
+115-105022-00 | Motor Control and Drive Board(Double boot) | Hardware System | Middle | - | -
+051-005861-01 | BA1K Reagent Refrigeration Board PCBA | Hardware System | Middle | - | -
+051-001877-00 | DC Power Conversion Board | Hardware System | Low | - | -
+051-002903-00 | BA83 AC Drive Board | Hardware System | Low | - | -
+115-039515-00 | Sensor Temperature maintenance kit | Reagent Handling System | Low | - | -
+115-101858-00 | The Tube T027 and T028 for SRI | Fluidics System | Low | - | -
+115-082980-00 | common sample container assembly | Accessory Kit | Low | - | -
+115-103280-00 | M680&M980 Cascade Accessory kit | Upgrade Kit | Low | - | -
+115-099168-00 | BM40  Monitor Arm Upgrade Package | Upgrade Kit | Low | - | -
+041-004625-00 | Spring guide post | Sampling System | - | - | -
+801-0030-00003-00 | Photoelectric Sensor FRU | Reagent Handling System | - | - | -
+801-BA40-00210-00 | FAN 24 V 91.8CFM 120*120*38 | Reagent Handling System | - | - | -
+115-108754-00 | BM40 magnet dispersion assembly | Dispersion System | - | - | -
+801-BA23-00015-00 | Wash buffer preheating temp sensor (FRU) | Cooling and Dust Removal System | - | - | -
+801-BA40-00070-00 | Air Spring | Cover | - | - | -
+115-069706-00 | Power cord FRU (European) | Accessory | - | - | -
+115-069709-00 | Power cord FRU (Brazil) | Accessory | - | - | -
+115-069705-00 | Power cord FRU (U.K.) | Accessory | - | - | -
+043-015462-00 | Rack Handle | Accessory | - | - | -
+115-021466-00 | Liquid sensor assembly of Waste Tank | Accessory | - | - | -
+115-049874-00 | 25L waste tank module of BM60 | Accessory | - | - | -
+043-000543-00 | 20ml reagent bottle | Accessory | - | - | -
+009-004940-00 | Circular ordinary V-75 3x1.0 PVC cable | Accessory | - | - | -
+115-077347-00 | Reagent Preprocessor (Mindray) | Accessory | - | - | -
+043-000642-00 | 62ml Reagent bottle (Brown) | Accessory | - | - | -
+095-003316-00 | T-type hexagon spanner | Accessory | - | - | -
+042-024893-00 | Lever | Accessory | - | - | -
+009-001277-00 | Network cable of BA80-1 | Accessory | - | - | -
+023-002001-00 | Handheld barcode scanner (USB interface) | Accessory | - | - | -
+009-013035-00 | Wire, GigE network, analyzer-router | Accessory | - | - | -
+115-084245-00 | Module of transport plate | Accessory | - | - | -
+047-045792-00 | Model label (CL-2600i) | Accessory | - | - | -
+801-BA40-00305-00 | Tubing PP 3/8"x9/16" Tygon (15FT) | Maintenance Kit | - | - | -
+115-024096-00 | MS Aspirating Needle Cleaning Tool | Maintenance Kit | - | - | -
+095-002872-00 | Dispersion unclogging device | Maintenance Kit | - | - | -
+105-005389-00 | Empty Clean Substrate Bottle | Maintenance Kit | - | - | -
+A90-000032--- | Cable tie, nylon CHS-4X200mm | Auxiliary Parts | - | - | -
+049-001368-00 | Cushion pad (DS193) | Auxiliary Parts | - | - | -
+049-000943-00 | Rubber cover (DS193) | Auxiliary Parts | - | - | -
+041-041312-00 | Cuvette arraying disk alignment tool | Service Tools | - | - | -
+041-024629-00 | Fixture for vertical adding position | Service Tools | - | - | -
+041-024632-00 | Wash well jig | Service Tools | - | - | -
+041-024638-00 | Sample probe jig | Service Tools | - | - | -
+041-024628-00 | Dispense probe height alignment jig | Service Tools | - | - | -
+041-024637-00 | MSD Cuvette position jig | Service Tools | - | - | -
+041-024636-00 | Finger jig | Service Tools | - | - | -
+041-024630-00 | Fixture of false tube of adding position | Service Tools | - | - | -
+115-083960-00 | Auto fixture for reagent position | Service Tools | - | - | -
+041-049294-00 | Rack Jig (BM80) | Service Tools | - | - | -
+041-024634-00 | Cuvette jig for Reaction carousel | Service Tools | - | - | -
+115-039899-00 | Fixture for horizontal reagent position | Service Tools | - | - | -
+115-039898-00 | Fixture for vertical reagent position | Service Tools | - | - | -
+041-024627-00 | Fixture for position of sample stand | Service Tools | - | - | -
+041-035744-00 | Frame clearance debug fixture | Service Tools | - | - | -

@@ -1,0 +1,1960 @@
+# CL-2600i Service Manual (BM40B International, Rev 2.0) — Ch.8 Maintenance
+(Page numbers below are page numbers in the CL-2600i service manual PDF)
+
+
+[Service manual page 683]
+683
+8 Maintenance
+8.1 Overview
+8.1.1 Overview
+The maintenance screen includes routine maintenance, engineer maintenance, installation
+maintenance, shutdown maintenance, and secondary startup maintenance of the analyzer.
+Figure8–1
+Software Interfaces
+1. Maintenance list: The customer can view the maintenance items in each maintenance cycle
+and the execution status of each maintenance item. It has screening function.
+2. Maintenance history: It supports the query of history maintenance records
+3. Maintenance settings: Users can customize the maintenance cycle of some maintenance items
+(some items cannot be modified by customers). The user can modify the start time or execution
+frequency of some maintenance items. The R&D personnel can modify the specific parameters
+of some maintenance items.
+4. Maintenance instruction: It assists the manual maintenance process or action required for each
+maintenance item.
+5. Scheduled maintenance
+•
+Supports timely reminder of maintenance items.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+8 Maintenance
+
+[Service manual page 684]
+684
+•
+Supports the reminder of the maintenance time of some components according to the number
+of runs or duration.
+6. Log: Supports maintenance log records.
+8.2 Automatic Maintenance
+8.2.1 Overview
+Maintenance
+period
+Maintenance
+instruction
+Maintenance Item
+Whether the cycle
+can be changed
+Auto or Manual
+Analyzer Statu
+Daily
+Daily Clean
+Clogging detection of magnetic separation aspirating probe
+No
+Auto
+Incubation or
+standby
+Immersion washing of dispensing probe
+No
+Auto
+Incubation or
+standby
+Immersion washing of magnetic separation aspirating probe
+No
+Auto
+Incubation or
+standby
+Immersion washing of waste aspiration probe
+No
+Auto
+Incubation or
+standby
+Photometer Check
+No
+Auto
+Incubation or
+standby
+8.2.2 Setting Analyzer
+The default settings are shown in the figure below:
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+8 Maintenance
+
+[Service manual page 685]
+685
+Figure8–2
+8.2.3 Daily Clean
+Purpose of routine cleaning: Execute routine cleaning for modules that have great impact on the
+test results and are susceptible to contamination, to ensure the stability of the analyzer operation
+and the reliability of the test results.
+The routine cleaning program supports automatic execution of the set time, to achieve automatic
+maintenance.
+Setting time for automatic execution: The routine cleaning program software can set the fixed time
+T for automatic execution. By default, the fixed time T is at 7:00 per day (changeable, it is
+recommended that the user adjust it to the time after the test before the shutdown every day). If
+the fixed time T does not meet the status requirements of routine cleaning, it will wait and be
+executed automatically when the analyzer meets the status requirements.
+If the analyzer is not tested in the duration from the last routine cleaning to this automatic routine
+cleaning, this routine cleaning should not be started to avoid waste.
+The user can also access Maintenance -> Automatic Execution as required and select Routine
+Cleaning, click Execution to manually start the routine cleaning.
+Settings of Daily Clean
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+8 Maintenance
+
+[Service manual page 686]
+686
+Figure8–3
+Setting the number of times: On the routine cleaning setting screen, set the number of soaking
+times M: default value: 3, integer optional, input range: 0 to 10; when it is set to be 0,
+soaking is not performed; and the wash times after soaking N: default value: 3, integer
+optional, input range: 0 to 10; when it is set to be 0, flushing is not performed.
+Setting the aspirate volume: Probe cleanser aspirate volume a (default value: 150, unit: uL,
+integer optional, input range: 0 to 200), deionized water aspirate volume b (default value: 50, unit:
+uL, integer optional, input range: 0 to 200). When any aspirate volume is set to 0, the sample
+probe will not aspirate the liquid at the aspirate level.
+Setting the soak duration: On the routine cleaning setting screen, set the soak duration t (unit:
+minute, 0.1), default value: 3 min, input range: 0.1 to 10 min.
+Routine cleaning options: Clogging detection of magnetic separation aspirating probe, special
+cleaning of probe, and DCF detection. All options are selected by default. It is not recommended
+to change the volume and times.
+Routine Cleaning Conditions
+The routine cleaning can only be started when the consumables passed the test, the shielding
+cover is closed, and the analyzer is in Standby or the Incubation status. Among them, the
+consumables test requirements are as follows.
+Probe cleaning solution: The probe cleaning solution is loaded, not disabled, and the inventory is
+not less than 20%.
+Deionized water: Deionized water is loaded, not disabled, and the inventory is not less than 20%.
+Reaction cuvette: Occupied.
+Waste container: The waste container is loaded and the inventory is not less than 6.
+Wash solution: The low level floater of wash buffer container is ON.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+8 Maintenance
+
+[Service manual page 687]
+687
+Waste tank: If the waste tank is used, the waste tank must be not full. If the waste liquid is
+discharged directly, do not judge whether the waste tank is full.
+Routine Cleaning Procedure
+Follow the following sequence:
+1. Perform routine cleaning preparation action.
+2. Detect and fill the cuvette at the maintenance position.
+3. Perform the clogging detection of magnetic separation aspirating probe.
+4. Perform the special probe wash process.
+5. Perform the DCF stability test.
+6. Perform routine cleaning termination action.
+After the process, the maintenance item "Execute Routine Cleaning" in the maintenance list is
+updated automatically and a new piece of maintenance data is added to the maintenance history.
+8.2.4 Effect Check
+The purpose of the effect check is to prevent the dispensing tube from liquid crystallization, and to
+monitor substrate contamination and the working status of the photometer system.
+The interval range for automatic effect check is set to [1, 7] days. The default is 7 days. The
+interval is the duration between the start time point of the last effect check and the current time
+point.
+The user can also access Maintenance -> Automatic Execution as required and select Effect
+Check, click Execution to manually start the effect check maintenance.
+Execution of Effect Check
+Start the effect check process when the following four conditions are met at the same time:
+Condition 1: The time interval reaches the set value
+Condition 2: The analyzer is in Standby or Incubation status (The incubation of substrate
+preheating module and incubation module is completed)
+Condition 3: The shielding cover of the analyzer is not opened
+Condition 4: The consumables passed the test.
+Method to judge whether the consumables passed the test:
+Reaction cuvette: Occupied.
+Substrate: No less than 3t
+Wash solution: The low level floater of wash buffer container is ON.
+Waste tank: If the waste tank is used, the waste tank must be not full. If the waste liquid is
+discharged directly, do not judge whether the waste tank is full.
+Effect Check Procedure
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+8 Maintenance
+
+[Service manual page 688]
+688
+Start three tests without sample and reagent according to the test cycle. After substrate
+incubation, perform photometry, discharge waste liquid, and discard cuvette.
+The clinical test can be started at any time. If the effect check fails, the test still can be continued.
+8.3 Proactive Maintenance Cycle and Object
+8.3.1 Proactive Maintenance Cycle
+The purpose of maintenance is to guarantee the continuous normal operation of instrument to the
+maximum extent.
+There are proactive maintenance and passive maintenance:
+1. Proactive Maintenance: conducted based on sample volume and service time:
+Since the last annual maintenance, the semi-annual maintenance will be carried out every 6
+months or 45,000 samples.
+Since the last annual maintenance, the annual maintenance will be carried out every 12
+months or 90,000 samples.
+Maintenance will be carried out after reaching either the sample volume or service time.
+The Customer Manager is required to implement the maintenance as the case may be.
+2. Passive maintenance: In case of any potential risks identified during proactive visit, it is allowed
+to apply for materials using the maintenance work order to deal with the customer’s equipment.
+In either case, the Customer Manager may apply for a maintenance work order and assign an
+engineer for maintenance.
+8.3.2 Object
+Customers of Cl-2600i series products under warranty (standard warranty or extended warranty).
+8.4 List of Maintenance Material and Tools
+8.4.1 List of Maintenance Material and Tools
+1. Supplies and tools required for user maintenance
+1)Clean gauze or tissueused to check the syringe and wipe the exterior dispensing probe
+2)Beaker cleaning, etc.
+3)Alcohol used to wipe the probe, magnetic separation, cuvette loading mechanism, etc.
+4)Fiber free gloves used for wiping the exterior of the dispensing probe and magnetic
+separation aspiration/dispense probes , etc.
+5)Special cleaning agent for touch screen and keyboard
+6)Cleaning solution for chemiluminescence analyzer used for special cleaning
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+8 Maintenance
+
+[Service manual page 689]
+689
+2. Supplies and tools required for engineer maintenance
+1)Clean gauze or tissueused to check the syringe and wipe the exterior dispensing probe
+2)Cotton swab for cleaning dispensing and mixing hole, diluting hole, reaction carousel
+hole, magnetic separation carousel hole, etc.
+3)Tweezers used for the disassembly and assembly of syringe gasket and ion fan
+electrode probe, etc.
+4)Beaker cleaning, etc.
+5)Alcohol used to wipe the probe, magnetic separation, cuvette loading mechanism, etc.
+6)Fiber free gloves used for wiping the exterior of the dispensing probe and magnetic
+separation aspiration/dispense probes , etc.
+7)Special cleaning agent for touch screen and keyboard
+8)Cross-headed screwdriver (Φ3.3 × 100) used for removing the housing and radiating fans
+9)Cross-headed screwdriver (φ4.7 × 100) used for installing probes
+10)Flat-head screwdriver (φ4.7 × 100) used for installing/removing probes, and installing
+tube clamps.
+11)Cleaning solution for chemiluminescence analyzer used for special cleaning
+12)Magnetic separation probe unclogging tool for probe unclogging
+13)Magnetic separation probe washing tool for replacing/cleaning magnetic separation
+aspirating probes
+3. Spare parts for Engineer's semi-annual/annual maintenance
+1)Connection tube for replacing the magnetic separation wash connection tubes
+2)Peristaltic pump tube for replacing the magnetic separation pump tubes (5 in total)
+3)Gripper spring for replacing the gripper spring (2 pcs.)
+4)New dispensing probes for replace the dispensing probe (on-demand application)
+5)New sampling syringes (or syringe piston assembly) for replacing the syringe (on-demand
+application)
+6)Magnetic separation aspirating probes for replacing the separation aspirating probe (on-
+demand application)
+7)Substrate puncture probes for replacing the substrate puncture probe (on-demand
+application)
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+8 Maintenance
+
+[Service manual page 690]
+690
+8.5 List of Proactive Maintenance Items
+8.5.1 List of Proactive Maintenance Items
+Maintenance
+period
+Engineer
+Maintenance
+Item
+Maintenance
+instruction
+System
+Status
+Maintenance
+Duration
+(min)
+Half a year/
+45,000 tests
+1. Dispensing
+and cuvette
+gripper
+maintenance
+Check
+Syringe
+N/A
+Uninitialized,
+stop,
+incubation, or
+standby
+2
+Inspect the
+dispensing
+probe interior
+and exterior
+washing
+syringe
+N/A
+Incubation or
+standby
+2
+Inspect the
+verticality of
+dispensing
+probe
+Auto probe
+position
+calibration
+process
+Incubation or
+standby
+5
+Inspect the
+liquid flow of
+dispensing
+probe
+Inspect the
+liquid flow of
+dispensing
+probe
+Stop,
+incubation or
+standby
+2
+Cleaning
+Mixer Hole
+Cleaning the
+mixer
+Incubation or
+standby
+2
+2. Magnetic
+separation
+maintenance
+Magnetic
+separation
+aspirating/
+dispensing
+probe
+maintenance
+Magnetic
+separation
+aspirating/
+dispensing
+probe
+maintenance
+Incubation or
+standby
+20
+Replacing the
+magnetic
+separation
+peristaltic
+pump tubes
+Replacing
+the magnetic
+separation
+peristaltic
+pump tubes
+Standby
+20
+Checking
+Overflowing
+of Magnetic
+Checking
+Overflowing
+of Magnetic
+Standby
+5
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+8 Maintenance
+
+[Service manual page 691]
+691
+Maintenance
+period
+Engineer
+Maintenance
+Item
+Maintenance
+instruction
+System
+Status
+Maintenance
+Duration
+(min)
+Separation
+Carousel
+Separation
+Carousel
+Checking
+substrate
+syringe
+N/A
+Stop,
+incubation or
+standby
+2
+Checking the
+magnetic
+separation
+dispensing
+syringe
+N/A
+Stop,
+incubation or
+standby
+2
+3. Thermal
+maintenance
+Cleaning the
+dust screen
+N/A
+Stop,
+incubation or
+standby
+10
+4. Other
+maintenance
+Maintain
+electrode
+probes of ion
+fans
+N/A
+Stop,
+incubation or
+standby
+3
+Clean gripper
+fingers
+Cuvette
+gripper
+maintenance
+Incubation or
+standby
+10
+One year/
+90,000 tests
+Clean SDM
+dispensing
+scanner lens
+N/A
+Stop,
+incubation or
+standby
+3
+Cleaning
+hopper and
+pickup units
+Reaction
+cuvette auto-
+loading
+maintenance
+Standby or
+incubation
+3
+Cleaning
+heatsink fans
+N/A
+Shutdown
+10
+Statistics of
+Component
+Service Life
+N/A
+Stop,
+incubation or
+standby
+3
+Other
+Replace
+dispensing
+probe
+Clean/
+Replace
+Probe
+Stop,
+incubation or
+standby
+30
+Remove the
+air bubbles in
+Syringe
+maintenance
+Standby
+15
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+8 Maintenance
+
+[Service manual page 692]
+692
+Maintenance
+period
+Engineer
+Maintenance
+Item
+Maintenance
+instruction
+System
+Status
+Maintenance
+Duration
+(min)
+the sample
+syringes
+Replacing
+substrate
+puncture
+probe
+Replacing
+substrate
+puncture
+probe
+Stop,
+incubation or
+standby
+30
+Replace
+Syringe
+Syringe
+maintenance
+Incubation or
+standby
+30
+Post-
+maintenance
+performance
+qualification
+Daily Clean
+Daily Clean
+30
+System
+Diagnosis
+System
+Diagnosis
+40
+8.6 Proactive Maintenance Items and
+Maintenance Methods
+8.6.1 Sampling and Mixing Subsystem Maintenance
+Maintenance
+period
+Engineer
+Maintenance
+Item
+Maintenance
+instruction
+System Status
+Maintenance
+Duration (min)
+Half a year
+Check Syringe
+N/A
+Uninitialized,
+stop, incubation,
+or standby
+Test the linearity
+of dispensing
+probe
+Auto probe
+position
+calibration
+process
+Incubation or
+standby
+Inspect the
+dispensing probe
+interior and
+exterior washing
+syringe
+N/A
+Stop, incubation
+or standby
+Inspect the liquid
+flow of
+dispensing probe
+N/A
+Incubation or
+Standby status
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+8 Maintenance
+
+[Service manual page 693]
+693
+Maintenance
+period
+Engineer
+Maintenance
+Item
+Maintenance
+instruction
+System Status
+Maintenance
+Duration (min)
+Cleaning Mixer
+Hole
+Cleaning the
+mixer
+Incubation or
+standby
+Other
+Replace
+dispensing probe
+Clean/Replace
+Probe
+Stop, incubation
+or standby
+Replace Syringe
+Syringe
+maintenance
+Incubation or
+standby
+Table 8–1 Check Syringe
+Item
+Check Syringe
+Object
+Dispensing syringe S
+Maintenance Period/Timing
+Every six months
+Maintenance Causes
+The dispensing syringe is a precise device used to aspirate/
+dispense small amount of sample and reagent. If the syringes
+leak, they cannot aspirate/dispense the correct amount of
+sample or reagent, and may even be damaged. Check the
+sample/reagent syringes for leak. Check if the retaining screws
+at the bottom of the syringe are tightened.
+Maintenance Item
+Check the dispensing syringe for leakage and for air bubbles
+inside.
+Materials Required
+Dry gauze or dry tissue
+Precautions
+N/A
+Analyzer Status
+Uninitialized, Incubating, Standby or Shutdown
+Procedure
+1. Open the rear cover in the middle of the analysis unit to see
+the sdispensing yringe.
+2. Check the syringe for leakage: Use dry gauze or dry tissue to
+wipe the inlet and outlet connector, and then check whether
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+8 Maintenance
+
+[Service manual page 694]
+694
+Table 8–1
+Check Syringe(continued)
+Item
+Check Syringe
+the gauze or tissue is wet to help determine whether the
+liquid is leaking. Check the syringe interior for air bubbles.
+•
+If there is no leakage and no bubbles, click Maintenance
+completed.
+•
+If there is leakage, check whether it is due to damaged
+pipes or worn syringes. If the tube is damaged, replace the
+tube. If the tube is intact, click Replace Syringe, and follow
+the maintenance instructions of Replacing Syringe to
+replace the syringe.
+•
+If there are bubbles, click Remove air bubbles from the
+syringe to wash and prime the probe.
+3. After maintenance, click Maintenance completed to
+automatically save the maintenance information.
+Confirmation method
+1. Observe whether the sample syringe leaks. Wipe the syringe
+connector assembly and piston with dry gauze or dry tissue
+to see if there is any leakage.
+2. Check the sample syringe for air bubbles inside.
+Maintenance Duration
+1 to 2 minutes
+Table 8–2 Inspect the dispensing probe interior and exterior washing syringe
+Item
+Inspect the dispensing probe interior and exterior washing
+syringe
+Object
+Dispensing probe interior and exterior washing syringe
+Maintenance Period/Timing
+Every six months
+Maintenance Causes
+In case that the interior/exterior washing syringe leaks, the
+cleaning effect of the dispensing probe may be impaired,
+resulting the inaccurate test results.
+Maintenance Item
+Inspect the dispensing probe interior and exterior washing
+syringes for leakage and other faults
+Materials Required
+Clean tissue (a few)
+Precautions
+Wear gloves and lab coat, and if necessary, goggles during the
+maintenance process.
+Analyzer Status
+Incubation or Standby status
+Procedure
+1. Open the back cover to locate the dispensing probe interior/
+exterior wash syringe.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+8 Maintenance
+
+[Service manual page 695]
+695
+Table 8–2
+Inspect the dispensing probe interior and exterior washing syringe
+(continued)
+Item
+Inspect the dispensing probe interior and exterior washing
+syringe
+2. Inspect the dispensing probe interior/exterior wash syringe
+for leakage or crystallization.
+3. Replace any leaking or crystallized syringes.
+4. Fill out the maintenance log after maintenance.
+Confirmation method
+N/A
+Maintenance Duration
+1 to 2 minutes
+Table 8–3 Replace Syringe
+Item
+Replace Syringe
+Object
+Check Syringe
+Maintenance Period/Timing
+Other
+Perform this procedure when the syringe has leak or other
+abnormal phenomena.
+Maintenance Causes
+When the syringe leaks and other faults occur, the test result is
+unreliable.
+Maintenance Item
+Replace the syringe
+Materials Required
+Deionized water, beaker
+Syringe plunger assembly (replacement parts are provided in
+the accessory kit, or sold separately to users)
+Precautions
+Wear gloves and lab coats.
+Analyzer Status
+Incubation or Standby status
+Procedure
+1. Open the rear cover in the middle of the analysis unit to see
+the sdispensing yringe.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+8 Maintenance
+
+[Service manual page 696]
+696
+Table 8–3
+Replace Syringe(continued)
+Item
+Replace Syringe
+2. Loosen the connecting tube of the syringe assembly, use a
+hexagon wrench to remove the four retaining screws of the
+syringe assembly, remove the syringe assembly, and
+disconnect the syringe drive motor connection cable, sensor
+connection cable and other electrical cables.
+3. Replace the syringe assembly with a new one: Connect the
+electrical cables and install the syringe assembly in the
+reverse order of the above steps, and connect the tubes.
+When installing the tube clamp connector, tighten it by hand,
+and then tighten it for 1/4 circles with needle nose pliers.
+4. Run the corresponding command to reset the syringe unit
+and inspect the syringe for leakage. In case of leakage,
+check whether the connector is tightened.
+5. Close the front protect cover.
+6. After maintenance, open the logs and record related
+information.
+Confirmation method
+Dispensing performance test
+Maintenance Duration
+TBD
+Table 8–4 Checking Liquid Flow of Dispensing Probe
+Item
+Inspection of dispensing probe
+Object
+Adding sample needle
+Maintenance Period/Timing
+Every six months
+Maintenance Causes
+If the dispensing probe is slightly bent (unrecognizable to the
+naked eye), the washing effect and clinical outcome will be
+unsatisfying
+Maintenance Item
+Check whether the dispensing probe is bent
+Materials Required
+Dispensing probe axiality fixture
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+8 Maintenance
+
+[Service manual page 697]
+697
+Table 8–4
+Checking Liquid Flow of Dispensing Probe(continued)
+Item
+Inspection of dispensing probe
+Precautions
+Wear gloves to prevent biohazards
+Analyzer Status
+Incubation or Standby status
+Procedure
+1. Access the Maintenance screen, select Inspect the liquid
+flow of dispensing probe, and click Execution.
+2. The probe automatically moves above the wash well.
+3. The system automatically performs 3 times of prime cleaning
+for 12 seconds.
+4. Observe the liquid flow of the dispensing probe interior.
+5. If the liquid flow is sprayed out or does not come out
+vertically, the probe may be clogged. Take the following
+actions:
+When the probe is clogged, perform the routine cleaning
+procedure, and then check them again. If the abnormity
+remains, perform the dispensing probe interior/exterior
+washing procedure. If the abnormity still remains, replace the
+probe.
+6. When the liquid flow status of the probe is normal, click
+Maintenance completed. The system automatically
+executes the dispensing probe unit reset process (The
+system prompts that the probe is about to be restored, and
+the track of the moving part on the panel is cleaned to
+prevent collision. Users need to wait for the restoration to be
+completed) and refreshes the maintenance time and
+maintenance log.
+Confirmation method
+Confirm that the liquid flow of dispensing probe is normal.
+Maintenance Duration
+TBD
+Table 8–5 Dispensing Probe Linearity Test
+Item
+Dispensing Probe Linearity Test
+Object
+Dispensing probe linearity
+Maintenance Period/Timing
+Every six months
+Maintenance Causes
+If the dispensing probe is slightly bent (unrecognizable to the
+naked eye), the washing effect and clinical outcome will be
+unsatisfying
+Maintenance Item
+Dispensing Probe Linearity Test
+Materials Required
+N/A
+Precautions
+N/A
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+8 Maintenance
+
+[Service manual page 698]
+698
+Table 8–5
+Dispensing Probe Linearity Test(continued)
+Item
+Dispensing Probe Linearity Test
+Analyzer Status
+Incubation or Standby status
+Procedure
+1. Select Engineering Maintenance -> Auto Position Calibration
+-> Dispensing Probe Linearity Test, and clickExecution.
+2. The system automatically performs alignment, dodging and
+resetting.
+3. The system automatically performs linearity test.
+4. After the linearity test is completed, the test results are
+automatically saved.
+Confirmation method
+N/A
+Maintenance Duration
+TBD
+Table 8–6 Replace dispensing probe
+Item
+Replace dispensing probe
+Object
+Adding sample needle
+Maintenance Period/Timing
+As-Needed/As-Required Maintenance
+1. When the dispensing probe is damaged, bent, scrapped and
+cannot be repaired.
+2. When the dispensing probe is severely clogged and cannot
+be unclogged.
+Maintenance Causes
+The dispensing probe is discarded and cannot be tested.
+Maintenance Item
+Remove the old dispensing probe and install a new one.
+Materials Required
+Flat-head screwdriver, small cross-headed screwdriver,
+tweezers, new dispensing probe
+Precautions
+Wear gloves and lab coats.
+Analyzer Status
+Incubation, standby, reagent loading, or auto mix status
+Procedure
+1. Make sure that the system status is in Incubation or Standby
+status, and then open the front shielding cover of the
+analyzer.
+2. Access the Maintenance Command screen, click Wah/
+Replace Probe, and then complete the probe replacement
+and maintenance according to the screen prompts.
+3. Execute Wah/Replace Probe command: The software
+powers off the level detection board and prompts that the
+probe can be maintained.
+4. Use a cross-headed screwdriver to remove the two screws
+on the probe arm cover, gently open them to both sides and
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+8 Maintenance
+
+[Service manual page 699]
+699
+Table 8–6
+Replace dispensing probe(continued)
+Item
+Replace dispensing probe
+pull the probe arm cover upward to remove the arm cover
+from the arm base.
+5. While holding down the circuit board with one hand, unplug
+the connector of the level detection board with the other
+hand.
+6. Use a flat-head screwdriver to remove the two retaining
+screws on the dispensing probe, and properly store the
+screws and the spring sleeve on the screws to prevent loss.
+7. While holding the connector on the dispensing probe with
+one hand, unscrew the tube connector counterclockwise with
+the other hand until the tube connector is disconnected.
+Remove the tube from the sample probe.
+8. Slowly remove the dispensing probe from the arm.
+9. Insert the prepared new dispensing probe into the probe hole
+on the probe arm from top to bottom.
+10.Align the tube connector to the dispensing probe connector,
+and screw them clockwise.
+11.Insert the plug on the end of the dispensing probe into the
+connector jack on the liquid level detection board.
+12.Put the screw with the spring sleeve into the retaining screw
+hole of the probe, screw on the screw to press the spring (If
+the spring sleeve falls off the screw, and reattaching is
+required, pay attention to the spring direction, the end of the
+extra section will be downward in the direction of the spiral).
+13.Pinch the dispensing probe by the part near the probe arm
+with your fingers, push the dispensing probe vertically
+upward, and observe whether D4 lights up. Then release the
+dispensing probe, and observe whether D4 is off. If D4 is
+normally on and off, it indicates that the collision function is
+normal and the spring works well. If it does, proceed to the
+next step. If not, check if the spring is clamped or fixed too
+tightly.
+14.Install the probe arm cover and screw it to ensure that it is
+properly installed.
+15.Pinch the dispensing probe by the part near the probe arm
+with your fingers, push the dispensing probe vertically
+upward, and then release it to check if the spring works well.
+If it does, proceed to the next step. It not, it indicates that the
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+8 Maintenance
+
+[Service manual page 700]
+700
+Table 8–6
+Replace dispensing probe(continued)
+Item
+Replace dispensing probe
+arm cover is not installed correctly. Reinstall the arm cover
+and check the spring until it can move freely.
+16.Click Completed to execute the dispensing probe unit reset
+process (The system prompts that the probe is about to be
+restored, and the track of the moving part on the panel is
+cleaned to prevent collision. Users need to wait for the
+restoration to be completed).
+17.After the maintenance operation is complete, touch the end
+of the probe with hand and observe whether the orange LED
+light numbered D3 on the circuit board of the dispensing
+probe arm is on. If it is on, it indicates that the normal
+maintenance of the liquid level detection system is
+completed. After that, open the maintenance log and enter
+the relevant information.
+Confirmation method
+Dispensing probe performance test and dispensing probe check
+Maintenance Duration
+About 10 minutes
+Table 8–7 Cleaning the mixer
+Item
+Cleaning the mixer
+Object
+Mixer
+Maintenance Period/Timing
+Other
+Maintenance Causes
+Dust accumulation in the mixer hole will impair the mixing effect.
+Maintenance Item
+Cleaning Mixer Hole
+Materials Required
+Clean cotton swabs and ethanol
+Precautions
+N/A
+Analyzer Status
+Standby
+Procedure
+1. Access the Maintenance screen, select Cleaning Mixer and
+click Execute to prompt the user of the maintenance supplies
+to be prepared and the maintenance operations to be
+performed.
+2. Click Continue, and then the gripper and dispensing probe
+perform avoidance operation.
+3. Wipe the mixer hole gently with ethanol cotton swab.
+4. After wiping the two mixer holes, click Completed. The
+gripper and mixer motor are powered on, the reaction liquid
+mixer is reset mechanically, and the software automatically
+updates the maintenance status and maintenance log.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+8 Maintenance
+
+[Service manual page 701]
+701
+Table 8–7
+Cleaning the mixer(continued)
+Item
+Cleaning the mixer
+Confirmation method
+Visually check that
+Maintenance Duration
+3 to 5 min
+8.6.2 Magnetic Separation Subsystem Maintenance
+Maintenance
+period
+Engineer
+Maintenance
+Item
+Maintenance
+instruction
+System Status
+Maintenance
+Duration (min)
+Half a year
+Magnetic
+separation
+aspirating/
+dispensing probe
+maintenance
+Magnetic
+separation
+aspirating/
+dispensing
+probe
+maintenance
+Incubation or
+standby
+Maintaining
+magnetic
+separation
+aspirating
+peristaltic pump
+tubes
+Replacing the
+magnetic
+separation
+peristaltic
+pump tubes
+Standby
+Checking
+overflowing of
+magnetic
+separation
+carousel
+Checking
+overflowing of
+magnetic
+separation
+Carousel
+Standby
+Checking the
+magnetic
+separation
+dispensing
+syringe
+N/A
+Stop, incubation
+or standby
+Checking
+substrate syringe
+N/A
+Stop, incubation
+or standby
+Untimed
+Replacing
+substrate
+puncture probe
+Replacing
+substrate
+puncture probe
+Stop, incubation
+or standby
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+8 Maintenance
+
+[Service manual page 702]
+702
+Table 8–8 Magnetic separation aspirating/dispensing probe maintenance
+Item
+Replace with a new magnetic separation aspiration probe,
+clean the old probe and the magnetic separation dispense
+probe exterior
+Object
+Magnetic separation aspiration probe (4 pcs.), magnetic
+separation dispense probe (4 pcs.)
+Maintenance Period/Timing
+Every six months
+Maintenance Causes
+The clean magnetic separation probe exterior may contribute to
+the optimal magnetic separation wash effect.
+Maintenance Item
+Clean the exterior of the magnetic separation aspiration/
+dispense probes. If they are dirty, clean them.
+Materials Required
+Clean tissue, DI water, wash solution, magnetic separation
+aspiration probe wash syringe
+Precautions
+The probe tip is sharp and may cause puncture wounds. To
+prevent injury, exercise caution when working around the
+probes. If the probe is bent or damaged, replace it immediately;
+otherwise, the test results may be inaccurate.
+Wear gloves and lab coat, and if necessary, goggles during the
+maintenance process.
+Analyzer Status
+Incubation or Standby status
+Procedure
+1. Access the Maintenance screen and select Magnetic
+separation aspirate/dispense probe maintenance. The
+system prompts the user of the actions to be performed and
+the maintenance supplies to be prepared.
+2. Click Continue. After the aspirate/dispense plate is reset
+mechanically, the magnetic separation carousel is reset.
+3. The system calls 4 empty cuvettes into 4 dispense positions
+of the magnetic separation carousel.
+4. The dispense plate moves to the dispense position and the
+aspirate plate moves to the cuvette bottom position.
+5. The page automatically jumps to the next page and prompts
+the user of the maintenance operation.
+6. The four aspirate probes on the magnetic separation
+carousel are marked with A1, A2, A3 and A4. Loosen the
+round nut of the aspirate probe on the aspirate plate
+counterclockwise, and gently lift the aspirate probe out of the
+magnetic separation carousel.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+8 Maintenance
+
+[Service manual page 703]
+703
+Table 8–8
+Magnetic separation aspirating/dispensing probe maintenance(continued)
+Item
+Replace with a new magnetic separation aspiration probe,
+clean the old probe and the magnetic separation dispense
+probe exterior
+7. Loosen the quick connector of the aspirate probe and
+remove the magnetic separation aspirate probe from the
+analyzer.
+8. Screw the new quick connector of the aspirate probe onto
+the analyzer and install the aspirate probe.
+9. The four dispense probes on the magnetic separation
+carousel are marked as D1, D2, D3, and D4. Loosen the
+round nut of the dispense probe on the dispense plate
+counterclockwise, gently lift the dispense probe out of the
+magnetic separation carousel, and wipe the exterior of the
+dispense probe with clean gauze dipped with a little alcohol
+until there is no visible contaminant on the exterior.
+10.Click Completed. The magnetic separation mechanism
+automatically performs the mechanical reset of the aspirate/
+dispense plates and the reset of the magnetic separation
+carousel, and discards the 4 cuvettes with different dispense
+liquid levels on the magnetic separation carousel. The
+system automatically updates the maintenance log and the
+maintenance status of the maintenance item.
+11.Clean the replaced magnetic separation aspirate probe as
+follows:
+1)First, dilute the cleaning solution in a clean beaker with
+deionized water at a dilution ratio of 1:3 (1 for cleaning
+solution to 3 for water).
+2)Connect the magnetic separation aspirate probe wash
+syringes to the quick connectors of the A1, A2, A3 and A4
+aspirate probes, and place the aspirate probes in the
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+8 Maintenance
+
+[Service manual page 704]
+704
+Table 8–8
+Magnetic separation aspirating/dispensing probe maintenance(continued)
+Item
+Replace with a new magnetic separation aspiration probe,
+clean the old probe and the magnetic separation dispense
+probe exterior
+probe cleaning diluent. Use the syringes to rinse the
+aspirate probes until there is no visible foreign matter on
+the interior and exterior of the aspirate probes.
+3)Add sufficient deionized water into the other beaker and
+rinse the magnetic separation aspirate probe and tubs in
+the same manner as in step b).
+4)After rinsing, put the probe in a dry and ventilated place.
+After there is no liquid in the tube, keep the magnetic
+separation aspirate probe properly for next use. Be careful
+not to bend the probe during storage.
+Confirmation method
+N/A
+Maintenance Duration
+About 16 min
+Table 8–9 Maintaining Magnetic Separation Aspirating Peristaltic Pump Tubes
+Item
+Maintaining magnetic separation aspirating peristaltic
+pump tubes
+Object
+Magnetic separation aspirate peristaltic pump tubes
+Maintenance Period/Timing
+Semi-annually
+Maintenance Causes
+Peristaltic pump is used for magnetic separation wash solution
+aspiration, of which the pump tube may be worn out after long-
+term service.
+To ensure the wash effect, the magnetic separation pump tube
+should be replaced regularly.
+Maintenance Item
+Replace the worn pump tube to ensure the wash effect.
+Materials Required
+A set of magnetic separation wash peristaltic pump tubes
+Precautions
+Wear gloves to prevent biohazards
+Analyzer Status
+The analyzer is powered off.
+Procedure
+1. Access the Maintenance screen and select Magnetic
+separation aspirate peristaltic pump tube maintenance.
+After the aspiration of the peristaltic pump for 40 seconds
+and the tube is emptied, open the left rear cover of the
+analyzer, and find the waste pump.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+8 Maintenance
+
+[Service manual page 705]
+705
+Table 8–9
+Maintaining Magnetic Separation Aspirating Peristaltic Pump Tubes
+(continued)
+Item
+Maintaining magnetic separation aspirating peristaltic
+pump tubes
+2. Place the tissue under the pump head to avoid the liquid from
+spilling onto other parts.
+3. Disconnect the buckle limit plate, you can see five guide
+tubes on the pump head from bottom to top; the top buckle is
+vacant and there is no need to install the guide tube for it.
+4. Gently push inward the buckle from top to bottom to remove
+the limit plate from the pump body. Remove the buckle
+together with guide tube and then disconnect the joints on
+the two ends of the guide tube. Install new guide tube into the
+buckle .The limit device on the guide tube should be inserted
+into the slot of the buckle. Install the buckle into the pump
+head. Gently fasten the buckle towards the left and align it
+with other buckles. Connect the joints of the guide tube.
+Please pay attention to the connection direction of the
+tube, otherwise the magnetic separation washing may
+fail. Refer to other tubes not disassembled if it is
+impossible to confirm the direction.
+Confirmation method
+Magnetic separation wash and aspiration
+Use same method to change other three guide tubes from top
+to bottom.
+Maintenance Duration
+TBD
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+8 Maintenance
+
+[Service manual page 706]
+706
+Table 8–10 Checking Overflowing of Magnetic Separation Carousel
+Item
+Check overflowing of magnetic separation carousel
+Object
+Magnetic separate plate
+Maintenance Period/Timing
+Semi-annually
+Maintenance Causes
+Overflow may occur in magnetic separation due to magnetic
+separation probe clogged and misoperation. Thus, checking
+and cleaning are required. Otherwise, the magnetic separation
+mixing may fail.
+Maintenance Item
+Check the magnetic separation carousel for overflow. If so,
+clean the carousel.
+Materials Required
+Dust-free gauze and ethanol
+Precautions
+Wear gloves to prevent biohazards
+Analyzer Status
+The analyzer is powered off.
+Procedure
+1. Access the Maintenance screen, select Check magnetic
+separation carousel overflow, and click Execution to
+prompt the user of the maintenance supplies to be prepared
+and the movement to be performed by the magnetic
+separation carousel.
+2. Click Continue. The magnetic separation carousel
+automatically performs the mechanical reset once. After the
+reset is completed, the magnetic separation carousel rotates
+one circle at a time according to the rotation direction of the
+fourth-phase magnetic separation. The residence time of
+each hole is 3 seconds. Users observe the 28 holes of the
+magnetic separation carousel assembly to see if there is
+separation liquid crystalline salt or light yellow solidified
+substrate. If not, no overflow occurs.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+8 Maintenance
+
+[Service manual page 707]
+707
+Table 8–10
+Checking Overflowing of Magnetic Separation Carousel(continued)
+Item
+Check overflowing of magnetic separation carousel
+3. If overflow occurs, dismantle the magnetic separation
+carousel and clean it. Refer to the replacement steps of
+magnetic separation carousel heater in the Service Manual
+for the specific disassembly steps.
+4. Cleaning method:
+1)Flush the magnetic separation carousel with water and dry
+it with clean cloth.
+2)Use clean gauze and ethanol to clean the interior of
+magnetic separation chamber, and then dry it with a dry
+clean gauze.
+3)Use clean gauze and ethanol to clean the gripper holes
+under the magnetic separation carousel cover, and then
+dry it with a dry clean gauze after clearing the attached
+separation liquid crystallization and solidified substrate.
+5. After the above process is completed, the interface provides
+two action controls: Maintenance completed and Recheck.
+Click Recheck. The magnetic separation carousel
+repeatedly resets and rotates. Click Maintenance
+completed to finish the maintenance process, and
+automatically update the maintenance status and
+maintenance log.
+Confirmation method
+After the cleaning process in step 3, guarantee no separation
+liquid crystallization and solidified substrate attached to the
+magnetic separation carousel cover, magnetic separation
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+8 Maintenance
+
+[Service manual page 708]
+708
+Table 8–10
+Checking Overflowing of Magnetic Separation Carousel(continued)
+Item
+Check overflowing of magnetic separation carousel
+chamber, and magnetic separation carousel, all of which shall
+feature a metallic luster.
+Maintenance Duration
+0.6 hours
+Table 8–11 Checking the magnetic separation dispensing syringe
+Item
+Checking the magnetic separation dispensing syringe
+Object
+Magnetic separation dispensing syringe
+Maintenance Period/Timing
+Every six months
+Maintenance Causes
+The magnetic separation syringe is a precise device used to
+aspirate/dispense wash solution. If the syringes leak, the
+aspirating/dispensing volume may be inaccurate, leading to
+inaccurate magnetic separation results or even syringe
+damages.
+Maintenance Item
+Check the magnetic separation syringe for leakage
+Materials Required
+N/A
+Precautions
+Wear gloves to prevent biohazards
+Analyzer Status
+Any status
+Procedure
+1. Access the Maintenance screen, select Check magnetic
+separation syringe, and click Execution to prompt the user
+of the operation content:
+1)Open the back cover, and users can see the magnetic
+separation aspirate syringe.
+2)Check the magnetic separation syringe for any significant
+leakage or dropping. If there is obvious leakage, click
+Replace the magnetic separation aspirate syringe, and
+replace the magnetic separation aspirate syringe
+according to the prompts.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+8 Maintenance
+
+[Service manual page 709]
+709
+Table 8–11
+Checking the magnetic separation dispensing syringe(continued)
+Item
+Checking the magnetic separation dispensing syringe
+2. After users click Replace magnetic separation syringe, the
+system prompts the steps of replacing the magnetic
+separation syringe and records the syringe replacement
+information in the maintenance log.
+3. Users click Maintenance completed to finish the
+maintenance process, and update the maintenance status
+and maintenance log.
+Confirmation method
+The magnetic separation syringe is free from any significant
+leakage or dropping
+Maintenance Duration
+2min
+Table 8–12 Checking substrate syringe
+Item
+Checking substrate syringe
+Object
+Substrate syringe
+Maintenance Period/Timing
+Every six months
+Maintenance Causes
+The substrate syringe is a precise device used to aspirate/
+dispense reaction solution. If the syringes leak, the aspirating/
+dispensing volume may be inaccurate, leading to inaccurate
+test results or even syringe damages.
+Maintenance Item
+Check the substrate syringe for leakage
+Materials Required
+N/A
+Precautions
+Wear gloves to prevent biohazards
+Analyzer Status
+Any status
+Procedure
+1. Access the Maintenance screen, select Check substrate
+syringe, and click Execution to prompt the user of the
+operation content:
+1)On the magnetic separation side, locate the substrate
+syringe, and check the substrate syringe for any
+significant leakage or dropping.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+8 Maintenance
+
+[Service manual page 710]
+710
+Table 8–12
+Checking substrate syringe(continued)
+Item
+Checking substrate syringe
+2)In case of any significant leakage, click Replace
+substrate syringe and replace the substrate syringe as
+per the corresponding replacement procedure.
+2. After users click Replace substrate syringe, the system
+prompts the steps of replacing the magnetic separation
+syringe and records the syringe replacement information in
+the maintenance log.
+3. Users click Maintenance completed to finish the
+maintenance process, and update the maintenance status
+and maintenance log.
+Confirmation method
+The substrate syringe is free from any significant leakage or
+dropping
+Maintenance Duration
+2min
+Table 8–13 Replacing substrate puncture probe
+Item
+Replacing substrate puncture probe
+Object
+Substrate puncture probe
+Maintenance Period/Timing
+On-demand
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+8 Maintenance
+
+[Service manual page 711]
+711
+Table 8–13
+Replacing substrate puncture probe(continued)
+Item
+Replacing substrate puncture probe
+Maintenance Causes
+The substrate puncture probe may be crystallized after long-
+term use, and the substrate tube may be so blocked, in which
+case, maintenance is required.
+Maintenance Item
+Clean the substrate puncture probe
+Materials Required
+Clean gauze (2x), ethanol, deionized water(prepared by the
+user)
+Precautions
+Wear gloves and lab coats.
+Pay attention not to twist the puncture probe. If the puncture
+probe is twisted or damaged, replace it immediately. Otherwise,
+the test results may be inaccurate.
+Analyzer Status
+No requirements
+Procedure
+1. Access the Maintenance screen, select Replace puncture
+probe, clickExecution to prompt the user of the operation to
+be performed.
+2. Select Reagents -> Special reagents to unload the
+substrate.
+3. The system prompts users to replace the substrate puncture
+probe.
+4. After replacing the puncture probe, click Substrate Priming.
+The Priming Times confirmation dialog box is displayed.
+5. Click Start Priming, the system performs the set number
+(times) of prime.
+6. After priming, click Maintenance completed, the system
+updates the maintenance status and maintenance log.
+Confirmation method
+Pass the substrate background test
+Maintenance Duration
+10min
+8.6.3 Thermal maintenance
+Maintenance
+period
+Engineer
+Maintenance
+Item
+Maintenance
+instruction
+System Status
+Maintenance
+Duration (min)
+Half a year
+Cleaning the
+dust screen
+N/A
+Stop, incubation
+or standby
+Yearly
+Cleaning
+heatsink fans
+N/A
+Shutdown
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+8 Maintenance
+
+[Service manual page 712]
+712
+Table 8–14 Cleaning the dust screen
+Item
+Cleaning the dust screen
+Object
+Dust screen of the analyzing unit
+Maintenance Period/Timing
+Semi-annually
+Maintenance Causes
+Dust may accumulate on the dust screens when the instrument
+is used for a long time, influencing the ventilation and heat
+elimination effects.
+Maintenance Item
+Cleaning the dust screen
+Materials Required
+Suction cleaner, hair brush and fresh water
+Precautions
+1. Use a suction cleaner to clean the dust screens while
+keeping them installed.
+2. Use a hair brush and fresh water to clean the dust screens
+after removing them from the analyzer.
+3. Do not reinstall the dust screens until they are dry completely.
+4. Install the dust screens correctly to avoid gaps.
+Analyzer Status
+No requirements
+Procedure
+1. Remove the dust screens.
+2. Tidy and clean the dust screens
+3. Dry the dust screens in air
+4. Re-install the dust screens
+Confirmation method
+Visually check the wash effect. Observe the dust on the dust
+screen in the light. No obvious blockage is acceptable.
+Maintenance Duration
+10min
+Table 8–15 Cleaning heatsink fans
+Item
+Clean the dust of the radiator fan
+Object
+1. Refrigerating fan.
+2. Radiator fan in the analyzer
+Maintenance Period/Timing
+Yearly
+Maintenance Causes
+After long-term operation, there will be dust on the fan, which
+will affect the heat dissipation effect.
+Maintenance Item
+Cleaning heatsink fans
+Materials Required
+Suction cleaner or brush
+Precautions
+It can only be maintained by engineers
+Analyzer Status
+Shutdown
+Procedure
+1. Turn off the analyzer.
+2. Remove the panel and the back shield.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+8 Maintenance
+
+[Service manual page 713]
+713
+Table 8–15
+Cleaning heatsink fans(continued)
+Item
+Clean the dust of the radiator fan
+3. Find radiating fans.
+4. Clean the dust on the fans (If necessary, dismantle the fans).
+5. Clean the air outlet and window shades of the fan.
+6. Restore the fans.
+7. Power on the analyzer and check if the fans work normally.
+Install back the panel.
+Confirmation method
+1. Before installing back the panel, power on the analyzer to
+see if the fans work properly.
+2. After installing back the panel, enter the software to query the
+status of the fans.
+Maintenance Duration
+30min
+Remarks
+N/A
+8.6.4 Other Maintenance
+Half a year
+Cuvette gripper
+maintenance
+Cuvette gripper
+maintenance
+Incubation or
+standby
+Replacing
+electrode probes
+Stop, incubation
+or standby
+Yearly
+Clean SDM
+dispensing
+scanner lens
+N/A
+Stop, incubation
+or standby
+Cleaning hopper
+and pickup units
+Reaction
+cuvette auto-
+loading
+maintenance
+Standby or
+incubation
+Statistics of
+Component
+Service Life
+N/A
+Stop, incubation
+or standby
+Table 8–16 Cuvette gripper maintenance
+Item
+Clean the gripper finger, and replace the gripper spring
+Object
+Cuvette gripper fingers and spring
+Maintenance Period/Timing
+Every six months
+Maintenance Causes
+1. The gripper may be polluted after working for a long time,
+and should be cleaned.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+8 Maintenance
+
+[Service manual page 714]
+714
+Table 8–16
+Cuvette gripper maintenance(continued)
+Item
+Clean the gripper finger, and replace the gripper spring
+2. The spring may fall off or be broken after that the instrument
+has been used for a long time, in which case the gripper
+function will be impaired.
+Maintenance Item
+Clean the gripper finger, and replace the gripper spring
+Materials Required
+Dust-free gauze and ethanol, new gripper spring (apply for
+materials as per the BOM)
+Precautions
+Wear gloves to prevent biohazards
+Analyzer Status
+Shutdown, incubating or standby
+Procedure
+1. Access the Maintenance screen and select Gripper
+Maintenance to prompt the user of the action to be
+performed.
+2. Perform mechanical resetting of the dispensing probe, waste
+aspiration probe and gripper.
+3. Close gripper fingers.
+4. Power off the gripper X, Y and Z axis.
+5. After the above actions are completed, a dialog box pops up,
+prompting the user to replace the spring. Pay attention to the
+protection of the reaction carousel, magnetic separation
+carousel and reaction mixer to prevent the spring from falling
+in.
+6. Install a new finger clamping spring by hanging it to the
+groove of the poles.
+7. After replacing the gripper spring, click Next, prompting the
+user to clean the gripper fingers.
+8. Use dust free gauze moistened with ethanol to clean the
+gripper until the dust, dirt, or rust are removed and the metal
+brightness shows.
+9. After maintenance, click Completed to execute the
+mechanical reset of the dispensing probe, waste aspirating
+probe and gripper, and exit the maintenance process. The
+software records the replacement time and automatically
+refreshes the service life data of the fingers and springs of
+the two grippers.
+Confirmation method
+The finger surface is free from dust, dirt and rust, and the
+gripper may smoothly pick up cuvettes.
+Maintenance Duration
+TBD
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+8 Maintenance
+
+[Service manual page 715]
+715
+Table 8–17 Maintain electrode probes of ion fans
+Item
+Maintain electrode probes of ion fans
+Object
+Electrode probes of ion fans
+Maintenance Period/Timing
+Semi-annually
+Maintenance Causes
+Ensure that the ion fan works normally and remove the static
+electricity of the cuvette.
+Materials Required
+Tweezers, new electrode needles
+Precautions
+Wear gloves before operation.
+Analyzer Status
+Standby, top or shutdown
+Procedure
+1. Make sure the analyzer is in Standby, Stop or Shutdown
+status, open the shielding cover, and remove the ion fan.
+2. Dip the cotton swab with alcohol, wipe the electrode probe of
+the ion fan, or replace it with a new one.
+3. After wiping both electrode probes, reinstall and reset the ion
+fan.
+Confirmation method
+N/A
+Table 8–18 Cleaning hopper and pickup units
+Item
+Cleaning hopper and pickup units
+Object
+Hopper interior, pickup blocks and lane changer
+Maintenance Period/Timing
+Every 12 months
+Maintenance Causes
+Make sure that the hopper/pick modules are clean, and the
+reaction cuvettes for testing are in the clean environment.
+Maintenance Item
+Hopper interior, surface of pickup blocks, and lane changer
+surface
+Materials Required
+Clean gauze, 75% ethanol
+Precautions
+Wear gloves and lab coats.
+Analyzer Status
+Standby
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+8 Maintenance
+
+[Service manual page 716]
+716
+Table 8–18
+Cleaning hopper and pickup units(continued)
+Item
+Cleaning hopper and pickup units
+Procedure
+1. Access the Maintenance screen, select Clean Bin/Pickup
+Mechanism, and click Execution to prompt the user of the
+maintenance tool to be prepared.
+2. ClickContinueThe pickup motor is powered off, prompting
+the user to perform the operation.
+3. Wipe the hopper interior with a clean gauze dipped with 75%
+alcohol to make sure there is no trace or dust left on the
+interior.
+4. Toggle the pickup unit and wipe the surface of each pickup
+module with a gauze dipped in 75% alcohol to confirm that
+there is no dust on the surface of the pickup module.
+5. Wipe the V-slope of the reversing track and the inside of the
+groove with a clean gauze dipped in 75% alcohol until the
+surface is free of dust.
+6. After maintenance, clickCompleted. The pickup motor is
+powered on, and the software automatically records the
+maintenance log. If additional maintenance information is to
+be recorded, users can manually open the maintenance log
+and enter related information.
+Confirmation method
+Visually inspect the hopper interior and pickup block surface for
+any pollutants.
+Table 8–19 Clean SDM dispensing scanner lens
+Item
+Clean SDM dispensing scanner lens
+Object
+SDN scanner
+Maintenance Period/Timing
+12 months
+Maintenance Causes
+When the scanner lens is contaminated, it may cause barcode
+scanning error.
+Maintenance Item
+Clean the scanner lens
+Materials Required
+Clean cotton swabs and ethanol
+Precautions
+Wear gloves and lab coats, and if necessary, goggles.
+Exercise caution not to spray water or ethanol or other liquids
+on the analyzer.
+Analyzer Status
+Shutdown or standby
+Procedure
+1. Access the Maintenance screen, selectClean SDM
+dispensing scanner lens, and clickExecutionto prompt the
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+8 Maintenance
+
+[Service manual page 717]
+717
+Table 8–19
+Clean SDM dispensing scanner lens(continued)
+Item
+Clean SDM dispensing scanner lens
+user of the maintenance supplies and operations to be
+prepared.
+2. Wipe the scanner lens with a clean dust-free cloth or gauze,
+dipped with a small amount of alcohol or deionized water if
+necessary, to make sure there are no traces or dust left on
+the transparent cover.
+3. Click Maintenance completed to restore the analyzer, and
+automatically update the maintenance log and maintenance
+status.
+Confirmation method
+Maintenance Duration
+TBD
+Statistics of Component Service Life
+The display and operation interfaces are provided, which can be displayed, queried, and cleared.
+They are invisible to users but visible to engineers.
+Record the start time of the count, and if it is cleared, use the clearing time as the next start time
+of the count.
+Click Clear, and a dialog box pops up prompting whether to confirm the clear. After confirmation,
+clear it.
+The data to be cleared needs to be backed up for subsequent queries.
+1. Device statistics interface
+Access Maintenance -> >Maintenance Instruction -> >Device Life Statistics, and select
+Device Life Statistics. The device life statistics interface pops up.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+8 Maintenance
+
+[Service manual page 718]
+718
+2. Interface use method and function description
+The service time of the component is reset after replacement, and the service life of the device
+is checked and recorded.
+Calculation method for device cumulative operation:
+1)The photometer records the accumulated power-on time of the PMT (counting the time
+between turning on the PMT power and turning off the PMT power) (unit: hour, with 1 decimal
+place reserved).
+2)Directly accumulate the run time of pumps and tubes (enumerated) (counting the time between
+opening and closing the pump) (unit: hour).
+3)The sample syringe, reagent syringe, and substrate syringe are recorded as one run for each
+dispense, and the magnetic separation dispense syringe is recorded as one run for each
+dispense (unit: times); TBD
+4)Each grab action of the gripper is recorded as 1 run (unit: times).
+3. Clear backup
+Click Clear, and a dialog box pops up prompting whether to confirm the clear. After
+confirmation, clear it. The clearing time will be taken as the start time of the next recording
+(YYYY-MM-DD, HH:MM:SS). The data before clearing will be automatically backed up. Backup
+directory:
+SAD_1_WorkDirectory\MaintenRecordLog\PartLife-SpanResetLog.txt;
+Content formats:
+User name, device name (on the display screen), record start time (consistent with the screen),
+cumulative run record (consistent with the screen), clear time (YYYY-MM-DD, HH:MM), Reset!
+8.6.5 Maintenance Reports and Records
+Checking the progress of user maintenance items
+1. Access Maintenance History, and screen according toMaintenance Item.
+2. Check the effect check and the execution of routine cleaning.
+3. Perform a manual cleaning and effect check if the routine cleaning is absent, and communicate
+with the user on the necessity of routine cleaning according to the requirements.
+Software requirement: Maintenance history can be screened according to Module, Maintenance
+Type. Maintenance Item. Maintenance Time. Multiple screening conditions can be set at the
+same time, and the results are displayed according to all screening conditions.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+8 Maintenance
+
+[Service manual page 719]
+719
+Figure8–4
+Item
+Checking execution of daily cleaning and effect check
+Object
+Checking execution of daily cleaning and effect check
+Maintenance Period/Timing
+Every six months
+Maintenance Causes
+Guarantee the normal daily maintenance and the stable
+instrument performance
+Maintenance Item
+Daily cleaning and effect check
+Materials Required
+N/A
+Precautions
+Wear gloves to prevent biohazards
+Analyzer Status
+Standby
+Procedure
+1. Access Maintenance History, and screen according
+toMaintenance Item.
+2. Check the effect check and the execution of routine cleaning.
+3. Perform a manual cleaning and effect check if the routine
+cleaning is absent, and communicate with the user on the
+necessity of routine cleaning according to the requirements.
+Confirmation method
+N/A
+Maintenance Duration
+5min
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+8 Maintenance
+
+[Service manual page 720]
+720
+Table 8–20 Generating the maintenance report
+Proce-
+dure
+Screen Prompt
+Software Action
+1
+Prompt: Please select maintenance
+report time period.
+After the selection, click OK to
+proceed to the next step.
+The maintenance time period can be
+selected on the screen.
+Click Exit to return to the previous
+screen.
+Click OK.
+Generate the maintenance report. The
+report format and content are presented
+according to the routine maintenance report
+template. The software needs to fill in the
+content that can be detected by the
+software, and the path for saving the
+maintenance report pops up.
+Enable the Export button.
+2
+N/A
+Click Export.
+The document is saved In the format of
+.CSV and can be edited.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+8 Maintenance

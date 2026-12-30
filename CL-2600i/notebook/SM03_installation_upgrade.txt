@@ -1,0 +1,2339 @@
+# CL-2600i Service Manual (BM40B International, Rev 2.0) — Ch.3 Installation & Ch.4 Upgrade
+(Page numbers below are page numbers in the CL-2600i service manual PDF)
+
+
+[Service manual page 428]
+428
+3 Installation
+3.1 Installation Specifications
+3.1.1 Installation Specifications
+To improve the service quality of CL-2600i at the client, perfect the on-site output standards of
+Mindray services, and make available tangible and standardized services. The CL-2600i series
+must be installed strictly in line with the following specifications:
+1. A corresponding survey work order must be developed before installation, to which the
+installation environment investigation report is uploaded.
+2. The uploaded files shall be named in the following format: XXX Hospital - Installation
+Environment Investigation Report.
+3. For the installation work order, the installation report and clinical handover list of customer
+service must be uploaded to the CL-2600i installation form.
+4. The uploaded files shall be named in the following formats: XXX Hospital-CL-2600i Installation
+Report, XXX Hospital-CL-2600i Clinical Handover List of Customer Service.
+5. The data of the installation report and the clinical handover list of customer service shall meet
+the installation requirements. Refer to the corresponding report for details.
+6. The installation time shall be less than 16 hours, which are actual working hours and are
+indicated in the CL-2600i installation work order of the FSM system.
+7.
+The installation hours are calculated based on the normal conditions. Any installation
+issues shall be additionally specified.
+8. The installation length of a minimum 8 hours is preferred in order to follow the whole installation
+process.
+9. For a newly installed instrument, the up-to-date remote program shall be installed, and the
+smooth remote connection shall be guaranteed. Please specify the errors (if any) in the CL-
+2600i work order.
+10.After installation is completed, the User Acceptance Certificate and the Warranty Card need to
+be scanned and uploaded to the Cl-2600i installation work order of the FSM system.
+11.The uploaded files shall be named in the following formats: XXX Hospital User Acceptance
+Certificate, XXX Hospital Warranty Card.
+12.From April 2020, the HQ will start checking the conformance to the above specifications in a
+random manner, and the implementation status will be reported in the monthly report of the
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+3 Installation
+
+[Service manual page 429]
+429
+new product CL-2600i. Any service work order that fails to follow the requirements will be
+handled as "poor operation". Refer to the table below for the specific checklist:
+Checklist of Installation Specifications
+Check Item
+Requirements
+Installation Environment Investigation Report
+Issue the investigation report and upload it to
+the survey work order of the FSM system
+before installation
+Installation Report
+Issue the installation report and upload it to the
+CL-2600i installation work order of the FSM
+System
+Clinical Handover List of Customer Service
+Provide the clinical handover list of customer
+service and upload it to the CL-2600i
+installation work order of the FSM System as
+an attachment
+Remote Installation
+Install the up-to-date remote program,
+guarantee the smooth remote connection, and
+specify any error and its causes.
+Installation Hours
+Complete the form in FSM, 8 hours ≤total
+installation hours ≤16 hours
+User Acceptance Certificate
+Scan and upload it to the CL-2600i installation
+work order of the FSM System
+Equipment warranty card
+Scan and upload it to the CL-2600i installation
+work order of the FSM System
+Instrument Installation Procedure
+Classification
+Major contents
+Remarks
+Environment check
+Receive the engineering work
+order, create the survey work
+order
+　
+Communicate with sales
+personnel and customers on
+the environment investigation
+time, confirm the instrument
+configurations
+　
+Conduct field environment
+investigation, and correct in
+time any items unsatisfying
+the installation requirements
+Issue an investigation report
+and upload the survey work
+order
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+3 Installation
+
+[Service manual page 430]
+430
+Classification
+Major contents
+Remarks
+Exchange by phone the
+information on delivery of
+goods (instruments and
+reagents), correction of
+unsatisfying installation
+environment according to
+environment investigation,
+preparation of UPS and LIS,
+etc. Confirm the trainees and
+confirm by phone that the
+arrived reagents have been
+refrigerated and stored
+Confirm all preparations are
+well made before official
+installation
+Prepare the commissioning
+fixtures
+　
+Download the latest operating
+software, remote software
+and maintenance manual on
+TIS
+　
+On-site installation is
+permitted provided that no
+abnormality is found
+　
+Installing
+Check the quantity of the
+goods and confirm that the
+installed reagents are stored
+in the refrigerator
+Report to the person in
+charge in case of any
+shortage
+Check the packing list
+Report to the person in
+charge in case of any
+shortage
+Unpack and transport the
+instrument to the installation
+site
+Reserve the packing boxes
+and screws for three months
+Remove packing materials
+and fixtures
+Please reserve the removed
+fittings
+Install the pump tubing
+　
+Opening Accessory Box
+　
+Connect the external tube
+　
+Install the hopper spring plate
+and hopper partition plate
+　
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+3 Installation
+
+[Service manual page 431]
+431
+Classification
+Major contents
+Remarks
+Install the washing solution
+base plate and connect the
+wash buffer tank
+　
+Instrument external cables
+(without rocker arm monitor in
+standard configuration)
+　
+Install the rocker arm monitor
+and instrument external
+cables (optional)
+　
+Install the operating software
+and remote software
+Record the reasons for
+abnormal remote installation
+Start the instrument for the
+first time and configure local
+atmospheric pressure
+　
+Conduct instrument position
+confirmation and
+commissioning, and confirm
+that the sample probe has
+been installed after
+commissioning
+　
+Sample barcode stability test
+and reagent barcode stability
+test
+　
+Fluidic Priming
+　
+Perform instrument setup,
+initialize maintenance
+records, and import chemistry
+parameters
+　
+Load consumables and
+sensitive item reagents
+　
+Perform the daily cleaning,
+performance verification, and
+repeatability test of sensitive
+items
+　
+Record data and fill in the
+installation report and clinical
+handover list
+　
+Support LIS connection
+　
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+3 Installation
+
+[Service manual page 432]
+432
+Classification
+Major contents
+Remarks
+Train the users on
+maintenance operations and
+troubleshooting for minor
+problems
+　
+Confirm that the instrument
+works normally, the remote
+connection is normal, the
+pipelines and cables are neat
+and beautiful, and conduct 5S
+on site
+　
+Sign for acceptance after
+confirming all above
+　
+After installation
+Upload the installation report,
+clinical handover list of
+customer service, user
+acceptance certificate, and
+warranty card to the
+installation work order
+Table 3–1 Estimated Installation Hours
+No.
+Description
+Time Required
+Step 1
+Confirm that the installation
+site, power supply, water inlet
+and waste discharge are
+qualified
+Confirm before installation
+Step 2
+Check the quantity of goods
+and check the packing list
+About 0.5 h
+Step 3
+Unpack and transport the
+instrument to the installation
+site
+About 0.75 h
+Step 4
+Remove packing materials
+and fixtures
+About 0.25 h
+Step 5
+Install the pump tubing
+About 0.25 h
+Step 6
+Connect the external tube
+About 0.25 h
+Step 7
+Install the hopper spring plate
+and hopper partition plate
+About 0.25 h
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+3 Installation
+
+[Service manual page 433]
+433
+Table 3–1
+Estimated Installation Hours(continued)
+No.
+Description
+Time Required
+Step 8
+Install the washing solution
+base plate and connect the
+wash buffer tank
+About 0.25 h
+Step 9
+Instrument external cable
+(standard)
+About 0.25 h
+Step 10
+Install the rocker arm monitor
+and instrument external
+cables (optional)
+About 0.75 h
+Step 11
+Install the operating software
+and remote software
+About 0.75 + 0.25 h
+Step 12
+Start the instrument for the
+first time and configure local
+atmospheric pressure
+About 0.25 h
+Step 13
+Conduct instrument position
+confirmation and
+commissioning, and confirm
+that the sample probe has
+been installed after
+commissioning
+About 1.25 h
+Step 14
+Sample barcode stability test
+and reagent barcode stability
+test
+About 0.5 h
+Step 15
+Fluidic Priming
+About 1.25 h
+Step 16
+Perform instrument setup,
+initialize maintenance
+records, and import chemistry
+parameters
+About 0.5 h
+Step 17
+Load consumables and
+sensitive item reagents
+About 0.5 h
+Step 18
+Perform routine cleaning, dark
+count diagnosis, DCF
+diagnosis, and repeatability
+test of sensitive items
+About 2.5 h
+Step 19
+Record data and fill in the
+installation report and clinical
+handover list
+About 1.0 h
+Step 20
+Support LIS connection
+About 0.5 h
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+3 Installation
+
+[Service manual page 434]
+434
+Table 3–1
+Estimated Installation Hours(continued)
+No.
+Description
+Time Required
+Step 21
+Train the users on
+maintenance operations and
+troubleshooting for minor
+problems
+About 1.5 h
+Step 22
+Confirm that the instrument
+works normally, the remote
+connection is normal, the
+pipelines and cables are neat
+and beautiful, and conduct 5S
+on site
+About 1.0 h
+Step 23
+Sign for acceptance after
+confirming all above
+About 0.25 h
+Total
+About 15.5 h
+3.2 Environment Check Before Installation
+3.2.1 Environment Check Before Installation
+To ensure successful installation, the following checks should be performed on the terminal:
+installation environment, unpacking space, installation space, power supply, waste drainage, and
+LIS connection. If the conditions are not satisfied, tell the customers and help them in making
+changes to meet the requirements. For detailed check content and operating instructions, see the
+latest release of the CL-2600i Series - Installation Environment Investigation Report.
+•
+Altitude of working place: -400 - 3,000m (atmospheric pressure: 108KPa~70KPa);
+•
+The system is for indoor use only.
+•
+The bearing platform (or ground) should be level (with a gradient less than 1/200).
+•
+The bearing platform (or ground) should be able to support at least 500 kg of weight.
+•
+The installation site should be well ventilated.
+•
+The installation site should be free of dust.
+•
+The installation side should not be in direct sun.
+•
+The installation site should be kept away from a heat or draft source.
+•
+The installation site should be free of corrosive gas and flammable gas.
+•
+The bearing platform (or ground) should be free of vibration.
+•
+Ambient temperature: 15°C-30°C, with fluctuation <2°C/h during operation. Provide air
+conditioning equipment if the room temperature does not meet the requirements.
+•
+Relative humidity: 35%-85%, without condensation.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+3 Installation
+
+[Service manual page 435]
+435
+3.2.2 Space and Accessibility Requirements for Unpacking
+Dimensions of whole unit after packing: 1,450 mm (length) × 1,060 mm (depth) × 1,460 mm
+(height)
+The space for unpacking the instrument should be over 2 m wide and over 4 m long.
+Figure3–1
+3.2.3 Space and Accessibility Requirements for Installation
+Dimensions of bare analyzer: 1,145 mm (length) × 873 mm (depth) × 1,230 mm (height).
+The installation space should be over 2.5 m × 1.5 m (analyzing unit + operating computer)
+Figure3–2
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+3 Installation
+
+[Service manual page 436]
+436
+3.2.4 Power Supply and Noise
+•
+Power supply: 220-240V ~ 50Hz, 220/230V ~ 60Hz; voltage fluctuation: ±10%. Line frequency
+fluctuation range: +/-1Hz, three-wire power cord with good grounding performance
+Make sure the power socket is grounded correctly. Incorrect grounding may lead to
+electric shock or equipment damage.
+Check if the power socket output voltage meets the specified requirements and has a
+proper fuse installed.
+•
+Rated power of the analyzer: 1650VA.
+•
+Configuration requirements of 220V model: Use an online UPS with a power ≥3000VA. The
+specification of the power socket connected to the analyzing unit is 220V*10A; N-G voltage: <
+5V.
+•
+Configuration requirements of 110V model: Use an online UPS with a power ≥3000VA. The
+specification of the power socket connected to the analyzing unit is 110V*15A; N-G voltage: <
+5V.
+•
+The installation site should be kept away from big noise and power supply interference.
+•
+Keep the system away from brush-type motors and electrical contact device that is frequently
+switched on and off.
+•
+Do not use such devices as mobile phones and radio transmitter near the system.
+3.2.5 Drainage Inspection
+The diameter of the discharge port shall not be less than 50 mm. The height of the discharge port
+shall not be greater than 100 mm. The length of the waste tube must not exceed 5 m. After
+connecting the drain tube with the discharge port, seal the discharge port if necessary, in order to
+the foam generated by the waste discharge from overflowing.
+If a waste container is used, the length of the corresponding tube should not exceed 2 m. When
+the waste container is used to discharge the waste, it should be emptied before and after each
+test to prevent the waste from overflowing. When replacing the waste container, take care not to
+spill the waste.
+Dispose of waste according to the local regulations.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+3 Installation
+
+[Service manual page 437]
+437
+3.2.6 Water Intake Check (with optional concentration module)
+Intake water quality requirements: conductivity ≤5μS/cm (25°C); total number of microorganisms
+≤1,000CFU/mL
+Water intake requirements: water temperature 10–30°C, water pressure 0.07–0.4MPa, flow ≥6L/
+h
+3.2.7 Computer and Monitor Check (outside China)
+Compatible with the following configuration requirements:
+Computer/Monitor
+Parameter
+Description
+PC
+CPU
+2.8GHz or compatible
+specifications
+Main board
+BIOS supports wakeup
+function
+Hard disk
+500GB or compatible
+specifications
+Memory
+8GB or compatible
+specifications
+Network card
+Gigabit network port
+Two network ports are
+required
+Integrated network port
+supports wakeup function
+(with optional rocker arm
+monitor)
+Other
+Built-in sound card
+HDMI interface (with optional
+rocker arm monitor)
+Operating system
+Windows 10 (64bit) or
+compatible versions
+Display
+Screen scale
+17-inch or above, 16:9
+Resolution
+1920*1080 or compatible
+specifications
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+3 Installation
+
+[Service manual page 438]
+438
+3.2.8 Configuration Check
+Configuration
+Quantity
+Remarks
+Main unit
+1
+/
+Accessory kit
+1
+/
+Waste container
+2
+Two waste containers in each
+packaging box
+Main unit of the PC
+1
+China only
+Non-touch display
+1
+China only
+Optional Modules
+Rocker arm assembly
+1
+Both the rocker arm and touch
+display are optional
+Touchscreen display
+1
+Printer
+1
+/
+Store the reagent pack in the 2-8°C refrigerator.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+3 Installation
+
+[Service manual page 439]
+439
+Figure3–3
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+3 Installation
+
+[Service manual page 440]
+440
+Figure3–4
+3.3 Installation Tools and Fixtures
+3.3.1 Installation Tools and Fixtures
+Hexagon wrenches (M3~M8), 13# box spanner, tape measure, spanner, cross screwdriver,
+flathead screwdriver and snap-off knife.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+3 Installation
+
+[Service manual page 441]
+441
+Figure3–5
+List of manual alignment fixtures
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+3 Installation
+
+[Service manual page 442]
+442
+Figure3–6
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+3 Installation
+
+[Service manual page 443]
+443
+Figure3–7
+List of automatic alignment fixtures
+Figure3–8
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+3 Installation
+
+[Service manual page 444]
+444
+Figure3–9
+3.4 Analyzer Unpacking and Transfer
+3.4.1 Analyzer Unpacking and Transfer
+1. Check the goods: Check the configuration and packing list before unpacking ( refer to the
+section on configuration checking).
+Figure3–10 SN and Packing List
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+3 Installation
+
+[Service manual page 445]
+445
+2. Unloading: Unload the chemiluminescence immunoanalyzer from the truck with a
+carriagelift over 1.5 m. (A short forklift may fail to lift the analyzer and hinder
+transportation.)
+There is a tilt warning label on the main unit package, which can change in color for
+tilting. When the center of the label turns red, it means the package has been seriously
+tilted and instrument damage may be caused. Contact the logistics company
+immediately to prevent unexpected results.
+Figure3–11 Tilt warning label in normal conditions
+3. Remove the wooden box of the analyzer: Use a flathead screwdriver to remove the
+buckles of the packaging box and lower the slope board. At least 3.0 m of space shall be
+reserved before the slope board.(slobe board 1.5 m + instrument length 1.45 m)
+After unpacking, remind the user to keep the packaging materials for 3 months for use
+in returning or replacing the instrument.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+3 Installation
+
+[Service manual page 446]
+446
+Figure3–12 Remove packaging box buckles
+Figure3–13 The two side plates of the packaging box are provided with anti-tipping
+pressure blocks; move the lower side panels left and right to take them off
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+3 Installation
+
+[Service manual page 447]
+447
+Figure3–14 Lower the slope board
+4. Remove the fixed sheet metal of the analyzer: There are four pieces of fixed sheet
+metal, two in front and two in back. Proceed as follows:
+•
+Screw down the four anchors to support the analyzer and then remove the retaining screws
+that have been horizontally installed.
+•
+Remove the retaining screws that have been vertically installed on the four mounting metal
+plates.
+Figure3–15 Screw down anchors before removing horizontal screws
+•
+Remove the retaining screws that have been horizontally fixed on the four mounting plates.
+•
+Remove the four mounting plates.
+5. Push out the analyzer: Restore the anchors and push out the analyzer from the bottom
+plate. Operate carefully to prevent scratches.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+3 Installation
+
+[Service manual page 448]
+448
+Since the instrument is heavy with great inertia, 2 or 3 people are recommended, and at
+least 1 person should slow down the instrument in front of the slope cover.
+Figure3–16 Lift anchors
+6. Transport the analyzer to the installation site: Push the analyzer to the designated
+position along the planned route. Two or three people are required to prevent scratches.
+3.5 Instrument Disassembly and Connection
+3.5.1 Removing Packing Materials
+1. Remove the instrument wrapping film and sponge.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+3 Installation
+
+[Service manual page 449]
+449
+Figure3–17
+2. Remove the workbench tape and sponge.
+Figure3–18
+3. Remove the lower table tape and sponge.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+3 Installation
+
+[Service manual page 450]
+450
+Figure3–19
+4. Remove the black tape from the photometer holes of the incubation module.
+Figure3–20
+5. Remove the waste discharge plugs.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+3 Installation
+
+[Service manual page 451]
+451
+Figure3–21
+3.5.2 Removing Fixing Components
+1. Remove the SDM fixing components.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+3 Installation
+
+[Service manual page 452]
+452
+Figure3–22
+2. Remove the gripper fixing components.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+3 Installation
+
+[Service manual page 453]
+453
+Figure3–23
+3. Remove the reagent carousel fixing components.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+3 Installation
+
+[Service manual page 454]
+454
+Figure3–24
+4. Verify that the five fixing components have been removed.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+3 Installation
+
+[Service manual page 455]
+455
+Figure3–25
+3.5.3 Installing Pump Tubing
+Install the pump tubing as follows:
+1. Remove the two rear covers of the analyzer to expose the magnetic separation peristaltic
+pump assembly.
+Figure3–26
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+3 Installation
+
+[Service manual page 456]
+456
+2. Apply two clamps at both ends of the pump tube into the clamping slots, and clamp them tightly
+without deviation. Install the tubes in order from bottom to top. Each time a pump tube is
+installed, rotate the roller of the peristaltic pump by hand at least 10 times to ensure that each
+pump tube is in its own channel. Avoid the occurrence of pump tubes misconnected or
+entangled with each other.
+3. After the pump tube is installed, fix the tube pressing block, tighten the knurled nut (inner) first,
+and then tighten the knurled nut (outer), do not simultaneously tighten the two nuts at the same
+time.
+Figure3–27
+1
+Each time a pump tube is installed, rotate the roller of the peristaltic pump by hand at
+least 10 times.
+2
+Clamp the two white clamps at two ends of each pump tube in the clamping slots
+without deviation.
+3
+Tighten the inner nut to its shoulder first, and then tighten the second screw. Do not
+tighten the two screws at the same time.
+4. Verify that the peristaltic pump tube is installed in place, if there is no problem, the peristaltic
+pump tube is installed properly.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+3 Installation
+
+[Service manual page 457]
+457
+1)Clamp the ten clamps at two ends of five pump tubes in the clamping slots without
+deviation.
+2)When fixing the tube pressing blocks, tighten the inner nut to its shoulder first and
+then tighten the second screw. Do not tighten the two screws at the same time.
+3)The connection direction of the tube must be correct, otherwise the magnetic
+separation washing may fail. Refer to other tubes not disassembled if it is impossible
+to confirm the direction.
+3.5.4 Opening Accessory Box
+1. Open the accessory box.
+Figure3–28
+2. Display of materials in the accessory box.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+3 Installation
+
+[Service manual page 458]
+458
+Figure3–29
+The materials in the accessory box will vary for instruments with different
+configurations.
+3.5.5 Connecting External Tube
+The CL-2600i/CL-2800i comes standard with two types of waste tubes, with specifications of
+ID9mm x OD15mm PVC respectively.
+Tube and ID: 1/8*1/4 TPU tube. The waste tube can be connected to the sewage disposal tube or
+waste container as required by the customer:
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+3 Installation
+
+[Service manual page 459]
+459
+Figure3–30
+1. Below is a schematic diagram of connecting the waste tube to the sewer.
+Figure3–31
+2. Below is a schematic diagram of connecting the waste tube to the waste container.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+3 Installation
+
+[Service manual page 460]
+460
+Figure3–32
+3. Requirements for connecting waste tubes:
+1)Insert the waste tube into the sewer, and make sure that the tube is between 2 m and 5 m long.
+2)Make sure that the waste outlet is no less than 50 mm wide and less than 100cm high.
+3)Ensure that the waste tube outlet is higher than the liquid level in the sewer in order to prevent
+bubbles overflow.
+4)Cover the waste outlet to eliminate noise and prevent bubbles overflow.
+5)To prevent leaks, fix all tubes and connectors properly with the fixing ties in the accessory kit.
+6)When installing the tubes, prevent them from being bent, twisted, or pressed, and keep them
+away from any sharp-edged objects or others that may scratch the tubes. Smooth the waste
+tubes and fix the two waste tubes together with cable ties to avoid the waste tubes being
+crushed when the waste tank is replaced.
+7)Ensure the electrical interfaces away and higher than the fluidic parts. Prevent fluidic
+connectors from facing electric components.
+8)Notes
+①Do not connect the waste tube of CL-2600i/CL-2800i with that of other instruments to drain the
+waste together; otherwise, the waste liquid will flow back to CL-2600i/CL-2800i and the
+vacuum pump of CL-2600i/CL-2800i will be burnt due to short circuit.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+3 Installation
+
+[Service manual page 461]
+461
+②In the case of direct discharge, make sure that the tubing in the waste port is smooth and free
+of blockage, especially the transparent thin tube for waste discharge. The liquid flow is caused
+by a peristaltic pump. If there is blockage or pressure backflushing in the tube, the waste may
+flow back into the magnetic separation carousel from the magnetic separation aspirate probe.
+Dispose of waste according to the local regulations.
+3.5.6 Installing Hopper Spring Plate
+1. Remove the plastic spring plate from the accessory box (usually affixed to the packaging box of
+the barcode reader) and remove the blue protective film on both sides of the spring plate.
+Figure3–33
+2. Install the spring plate on the spring plate bracket of the reaction cuvette loading mechanism.
+Do not tighten the screws.
+3. Rotate the pickup block of the reaction cuvette loading mechanism by hand so that the spring
+plate is suspended and does not contact the pickup block.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+3 Installation
+
+[Service manual page 462]
+462
+4. Put the 1.5mm clearance gauge between the pickup block and the plastic spring plate. Rely it
+on the pickup block and adjust the location of the spring plate to make the edge of the spring
+plate lightly stick to the clearance gauge.
+Figure3–34
+5. Tighten the screws and remove the clearance gauge.
+3.5.7 Installing Hopper Partition Plate
+1. Remove the hopper partition plate from the accessory box.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+3 Installation
+
+[Service manual page 463]
+463
+Figure3–35
+2. Install the hopper partition plate to the hopper. Note: Four positions in the drawing shall be
+snapped in.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+3 Installation
+
+[Service manual page 464]
+464
+Figure3–36
+3.5.8 Cleaning Washing Solution Base Plate
+1. Remove the wash buffer base plate from the accessory box.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+3 Installation
+
+[Service manual page 465]
+465
+Figure3–37
+2. Install the wash buffer base plate as shown below.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+3 Installation
+
+[Service manual page 466]
+466
+Figure3–38
+3.5.9 Connecting Wash Buffer Tank
+Connect the wash buffer tank cover to the wash buffer tank.
+Figure3–39
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+3 Installation
+
+[Service manual page 467]
+467
+3.5.10 Instrument External Cables (without rocker arm monitor in
+standard configuration)
+Connect the instrument external cables as shown in the figure below. If the optional rocker arm
+monitor is provided, refer to the sections "Optional Modules" and "Rocker Arm Monitor" for
+installation and connection.
+Figure3–40
+The network cable of the instrument needs to be connected to the LAN1 port of the
+computer, that is, the network port on the integrated main board (the network port needs
+to be equipped with the WOL function). If the cable is connected to other network ports,
+the timed power-on/power-off function will be disabled, and the computer will not be
+powered on.
+3.6 Installing Operating Software
+3.6.1 Installing Operating Software
+Refer to the "Software" section for details.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+3 Installation
+
+[Service manual page 468]
+468
+3.7 Installing Remote Software MR HCP
+3.7.1 Installing Remote Software MR HCP
+Refer to the remote installation guide.
+3.8 Initial Startup
+3.8.1 Check before Powering On
+Preparation for powering on
+Content confirmation
+Check the peristaltic pump tubing
+Ensure that the pump tubes are in their
+respective channels, the guide tube direction
+must be correct, and the retaining screws of
+the peristaltic pump have been tightened
+Check power supply and connection cables
+External power cord, network cable, and
+computer cable
+Check fluidic tubes
+The two waste ports of the fluidic inlet and
+outlet assembly are connected to the waste
+container through tubes. The wash buffer is
+loaded in the cabinet
+Check whether the fasteners and tape are
+cleaned
+Check and make sure that the corresponding
+cable ties, screw buckles and fasteners have
+been removed
+Check instrument parameter configuration
+Computer IP address, etc.
+Install the hopper partition plate
+Place the partition plate in the hopper.
+3.8.2 Starting Operating Software
+1. Start the power switch of the analyzer.
+2. Double-click the CL-2600i operating software icon to start the operating software and log in
+with the ServiceUser account.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+3 Installation
+
+[Service manual page 469]
+469
+Figure3–41
+3.9 Instrument Position Verification and
+Alignment
+3.9.1 Instrument Position Verification and Alignment
+The instrument is still in a stopped state due to incomplete infusion, but it does not affect the
+confirmation and debugging of key positions. The positions that need to be confirmed are shown
+in the table below. For specific steps and methods, please refer to the "Aligning" chapter.
+Installation position confirmation and aligning content list
+Table 3–2
+Aligin Unit
+Align content
+Dispersion Unit
+Dispersion Alignment
+Dodging Reset
+Dispersion Carousel Position
+offset
+Dispense Station Vertical
+Position
+Aspirate Station Vertical
+Position
+Dispersion Mixing Speed
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+3 Installation
+
+[Service manual page 470]
+470
+Table 3–2
+(continued)
+Aligin Unit
+Align content
+Optics and Discard Unit
+(Auto cuvette discarding module, Aspirating waste and
+shading light module)
+Auto Discarding Mechanism
+Clearance Adjustment
+(Close status: Waste
+Aspirating Position)
+Auto Discarding Mechanism
+Clearance Adjustment
+(Open status: Cuvette
+Discarding Position)
+Vertical Position of the Light
+Shield Alignment
+(Shading light status:Working
+Position(Vertical height of the
+light shield: 1mm))
+Cuvette Loader Unit
+Cuvette Arraying Disk
+Entrance Alignment
+Gripper Unit
+Choose either Auto Alignment
+or Manual Alignment
+Auto Alignment
+Alignment Reset
+Horizontal and Vertical Auto
+Calibration of All
+WorkingPositions
+Sub Auto Alignment use as
+needed
+Manual Alignment
+Gripper Alignment Dodging
+Reset
+Finger's Home Position
+Incubation Carousel
+Horizontal Position and
+HorizontalReversed
+Compensation Alignment
+Cuvette Arraying Disk
+Horizontal Position
+Waste Discarding Horizontal
+Position
+Diluting Position 1# and 2#
+Horizontal
+Mixing Horizontal Position
+Dispersion lO Port Horizontal
+Position
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+3 Installation
+
+[Service manual page 471]
+471
+Table 3–2
+(continued)
+Aligin Unit
+Align content
+Incubation Carousel Vertical
+Position
+Cuvette Arraying Disk Vertical
+Position
+Waste Discarding Vertical
+Position
+Diluting Vertical Position
+Mixing Vertical Position
+Dispersion l0 Port Vertical
+Position
+Probe Unit
+Choose either Auto Alignment
+or Manual Alignment
+Auto Alignment
+Alignment Reset
+Probe Auto Position
+Calibration
+Sub Auto Alignment use as
+needed
+Manual Alignment
+Probe Alignment Reset
+Dodging
+Probe Wash Well Horizontal
+Position
+Probe Horizontal Reversed
+Compensation
+Probe Diluting Horizontal
+Position 1# and 2#
+RalRb/Rc/Rd Reagent
+Aspirate Horizontal Position
+Probe Aspirating Horizontal
+Position
+Desk Panel Wash Buffer
+Horizontal/Vertical Position
+Vertical Wash Position (Use
+Pseudo Probe)
+Probe Diluting Vertical
+Position 1# and 2#
+Reagent Carousel Vertical
+Extreme Position
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+3 Installation
+
+[Service manual page 472]
+472
+1. Before and after aligning, please backup non operational parameters. Engineer
+Maintenance Software>Parameter>Parameter, select any unit and klick Search, and
+then, klick Save and save the parameters; The default save path is "D: \Mindray
+\CL2600i\WorkStation\EngineerSoft\STD3\ParamBackup", If saved to the default path,
+the entire ParamBackup folder needs to be packaged and saved as a backup.
+Figure3–42
+2. After aligning, confirm that the sampling probe has been installed and the tube
+connector has been tightened.
+3.10 Barcode Stability Test
+3.10.1 Sample Barcode Stability Test
+1. The default selection for sample barcode settings is Code128, If it is another code system, you
+need to check the corresponding code system in Operation Software>Setup>Smpl Bar
+Code.
+If the corresponding barcode system is not selected, the sample barcode cannot be
+recognized properly.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+3 Installation
+
+[Service manual page 473]
+473
+Figure3–43
+2. Follow the path Engineer Maintenance Software>Alignment>Alignment>SDM Unit>Bar
+Code Scanning and Sample Detection Stability Test and enter the testing interface.
+Figure3–44
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+3 Installation
+
+[Service manual page 474]
+474
+Figure3–45
+3. Fill a sample rack with test tubes with barcodes, place the rack in storage Lane 1, set storage
+lanes to 1~1, scanning 5 times, click Start, and confirm that the scanning result is the same as
+the actual barcode.
+3.10.2 Reagent Barcode Stability Test
+1. Follow the path Engineer Maintenance Software>Alignment>Alignment>Rgt
+Carousel>Reagent Bar Code Scanning Stability and enter the testing interface.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+3 Installation
+
+[Service manual page 475]
+475
+Figure3–46
+Figure3–47
+2. Place at least 5 reagent bottles with barcodes on the reagent tray, set the scanning time to 5,
+click Start, and confirm that the scanned barcodes are the same as the corresponding
+barcodes in the corresponding position.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+3 Installation
+
+[Service manual page 476]
+476
+3.11 Fluidic Priming
+3.11.1 Introduction to Fluidic Priming
+In order to convenient the installation fluidic prime and reduce priming time, It has merged the
+installation fluidic prime into one procedure.
+Prime procedure
+Prime content
+Engineer Installation Prime
+The procedure includes:
+1. Configure local atmospheric pressure
+2. Turn On Auto Aspiration of Wash Buffer
+3. Substrate tubes cleaning and priming
+4. Probe prime
+5. Dispersion prime
+6. Configure fluidic parameters
+During priming, the dispersion dispense
+needle (D1, D2, D3, D4) and substrate
+needle should be taken out and placed in
+different open containers in the same
+time.
+This process combines the above sub processes and requires the preparation of
+required materials in advance.
+3.11.2 Material Preparations
+Materials Preparation
+Materials
+Quantity
+Volume
+Remark
+Diluted acid solution
+2 bottles
+More than one-third
+Use in machine clean
+substrate bottle
+packaging
+Deionized water (pure
+water)
+2 bottles
+More than two-thirds
+Use the new clean
+substrate bottle in the
+accessory kit
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+3 Installation
+
+[Service manual page 477]
+477
+Materials
+Quantity
+Volume
+Remark
+Substrate
+2 bottles
+More than 200T
+Can directly use
+300T/500T
+specification
+substrates
+Wash buffer
+1 box
+/
+Can be loaded in
+advance
+1. Path: Engineer Software-Alignment-Alignment-Auto Prime and Drainage-Engineer
+Installation Prime
+2. Note1: In this process, When filling with acid, water, emptied and substrate , it will dual
+channel cross prime, so two corresponding bottles of materials need to be loaded
+simultaneously
+3. Note2:If there are no 2 bottles of substrate, the factory process also can be used to
+complete prime. This method is not recommended. Please prepare 2 bottles of substrate in
+advance
+3.11.3 Performing Installation Priming by Engineer
+1. Follow the path Engineer Maintenance Software>Alignment>Alignment>Auto Prime and
+Drainage>Engineer Installation Prime and enter prime interface.
+Figure3–48
+2. Follow the prime procedure prompts to complete the prime required for installation.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+3 Installation
+
+[Service manual page 478]
+478
+Steps
+Contents
+1
+1)Place the substrate spike in the open container 1 in the air to avoid probe
+tip contamination.
+2)Place the dispersion dispensing probes D1, D2, D3 and D4 in the open
+container.
+2
+Configure LocalAtmospheric Pressure (kPa).
+3
+Turn on the auto aspiration of wash buffer.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+3 Installation
+
+[Service manual page 479]
+479
+Steps
+Contents
+4
+Prime substrate tubes with acid wash solution.
+5
+Soak substrate tubes with acid wash solution.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+3 Installation
+
+[Service manual page 480]
+480
+Steps
+Contents
+6
+A lot of liguid will be filled in later, Please discard the acid solution in the
+waste tank of substrate spike.
+7
+Preparations before for priming substrate tubes with pure water. dispersion
+tubes and probe wash tubes with wash solution.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+3 Installation
+
+[Service manual page 481]
+481
+Steps
+Contents
+8
+This step will prime substrate tubes with pure water, and prime dispersion
+tubes and probe wash tubes with wash buffer at the same time.
+9
+Empty substrate tubes.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+3 Installation
+
+[Service manual page 482]
+482
+Steps
+Contents
+10.1
+Please scan the code to load 2 bottles substrate.
+10.2
+Prime substrate tubes with substrate.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+3 Installation
+
+[Service manual page 483]
+483
+Steps
+Contents
+11
+Please configure parameter of "ls Fluidic Prime Finished" as 1.
+12
+Restore tubes after fluidic prime.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+3 Installation
+
+[Service manual page 484]
+484
+Steps
+Contents
+Special attention:
+1)In the above steps, acidic washing solution, deionized water, substrate, or bottle removal
+must be loaded simultaneously with substrate 1 and substrate 2, and then poured. During
+the prime process, the software will automatically switch to the corresponding channel;
+Cannot load only one bottle.
+2)During the priming process, please promptly empty the waste liquid container of the
+substrate needle to avoid contamination of the substrate needle;
+3)Dispersion D1 tube needs to be wound down to avoid collision with gripper.
+3.12 System Setting and Parameter
+Configuration
+3.12.1 Loading Consumable Reagents
+Loading Deionized Water
+1. Take out the reagent bottle of deionized water in the accessory box, add the deionized water to
+the bottle shoulder, and then place the reagent bottle at the DI water level.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+3 Installation
+
+[Service manual page 485]
+485
+Figure3–49
+2. Operating software>Reagent>R list>Consumables , select DI water, click Load Cons.,
+enter an inventory of 100%, and then click Load.
+The actual inventory is refreshed during use.
+Figure3–50
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+3 Installation
+
+[Service manual page 486]
+486
+Loading Deter. C
+1. Take out the probe cleanser reagent bottle in the accessory box, dispense the cleanser, and
+then place the reagent bottle at the probe cleanser level.
+Figure3–51
+2. Operating software>Reagent>R list>Consumables, select Deter. C, click Load
+Consumables, enter an inventory of 100%, and then click Load.
+The actual inventory is refreshed during use.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+3 Installation
+
+[Service manual page 487]
+487
+Figure3–52
+Loading Reaction Cuvette
+Cuvettes have been loaded in the hopper, which can be identified by the software
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+3 Installation
+
+[Service manual page 488]
+488
+Figure3–53
+Loading Substrate
+Substrate bottles are loaded by puncturing from the bottom.
+Keep the substrate bottle at room temperature for more than 6 hours before use.
+Before the substrate bottles are loaded to the analyzer, the batch number and expiration date of
+the substrate bottles can be read through the handheld barcode reader.
+Before using the substrate bottles, remove the sealing film at the bottom. Loosen the cap after
+loading.
+Include 500Tand 300T packages
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+3 Installation
+
+[Service manual page 489]
+489
+Figure3–54
+Operating software>Reagent>R list>Consumables, check Substrate 1 or Substrate 2,klick
+Load Cons., scan the barcode of the substrate bottle with the handheld scanner, and then click
+Load.
+Figure3–55
+If the substrates are not scanned and loaded before priming, the installation fluidic
+system performs barcode scanning and loading after priming. As some substrates have
+been consumed, the remaining inventory of substrates that the software displays is
+inaccurate. After installation, the substrate bottles must be unloaded and discarded. The
+customers have to reload the new subtrates to do their test.
+Loading Wash Buffer
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+3 Installation
+
+[Service manual page 490]
+490
+Operating software>Reagent>R list>Consumables, select Wash Buffer, click Load Cons.,
+enter an inventory of 100%, and then click Load.
+Figure3–56
+Or take the wash buffer tank away, wait for 5s and load a new wash buffer. The software will
+automatically refresh the wash buffer inventory.
+Loading Waste Container
+When the waste container is pushed into the waste buffer container, the software will
+automatically identify it. If the waste container is replaced after use, press the waste container
+button indicator.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+3 Installation
+
+[Service manual page 491]
+491
+Figure3–57
+Confirming Consumable Status
+Before starting the test, view the consumables details on the Operating software>Reagent>R
+list>Consumables.
+Figure3–58
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+3 Installation
+
+[Service manual page 492]
+492
+The
+reagent
+and
+consumable
+status
+can
+be
+viewed
+on
+the
+Operating
+software>Reagent>Overview.
+Figure3–59
+3.12.2 Restoring Module
+Click M1 or SDM in the upper left corner to enter the System Status screen, select M1 and SDM,
+and click Restore Modules. (The system restores for about 5 minutes and incubates for about 20
+minutes, mainly waiting for the temperature to stabilize.)
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+3 Installation
+
+[Service manual page 493]
+493
+Figure3–60
+Figure3–61
+3.12.3 Instrument Settings Confirmation
+When
+operating
+software
+standby,
+standby
+status,
+click
+Operating
+software>Setup>System>Configuration.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+3 Installation
+
+[Service manual page 494]
+494
+Figure3–62
+3.12.4 Chemistry Parameter Import and Chemistry Setup
+1. Select Operating software>Setup>Tests>View&Set Test>Import. Click Open File, and
+select the relevant chemistry parameter to open, or Open Default.
+Figure3–63
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+3 Installation
+
+[Service manual page 495]
+495
+2. Select the chemistries to be imported or select Select All, and click OK. The corresponding
+chemistry will be imported into the instrument. Check the imported chemistries on the Tests
+screen.
+Figure3–64
+3.13 Basic Performance Confirmation
+3.13.1 Daily Clean
+1. Operating software>System>Maint>Daily>Auto. Select Daily Clean and click Execute.
+2. Test requirements: Successful execution.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+3 Installation
+
+[Service manual page 496]
+496
+Figure3–65
+3.13.2 Dark Count Diagnosis
+1. Go to Engineering Maintenance Software>Diagnostics>Diagnosis>Photometer
+Diagnosis>Dark Current Count Diagnosis.
+2. Parameter settings: Set the Number of Tests as 20 and click Start.
+3. Test requirements: Maximum < 350 CPS.
+Figure3–66
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+3 Installation
+
+[Service manual page 497]
+497
+3.13.3 DCF Diagnosis
+1. Engineer Maintenance Software>Diagnostics>Diagnosis>Photometer Diagnosis>DCF
+Diagnosis.
+2. Parameter settings: Set the Number of Tests as 20 and click Start.
+3. Test requirements: Relative extreme difference < 1.5%.
+Figure3–67
+3.13.4 System Check
+1. Go to Engineering Maintenance Software>Diagnostics> System Diagnosis.
+2. Check the chemistries: Background Test, Wash Buffer Detection, and Sampling Probe
+system Repeatability. Put a Hitachi micro-cuvette or centrifugal tube with 2 mL free enzyme
+D in the mouth of the deionized water reagent bottle. Note: The container cannot interfere with
+the horizontal movement of the sample probe. Click Execute, the instrument will execute
+automatically and give the result.
+3. Test requirement:
+Item
+Index
+Background test
+SD<100
+Wash buffer detection
+[-500,500]
+Sample probe system repeatability
+CV<1.5%
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+3 Installation
+
+[Service manual page 498]
+498
+Figure3–68
+4. Notes:
+System test solution 1: free enzyme D (0.002 μg/mL), system test solution 2: free enzyme A
+(20 μg/mL).
+If Sample Probe System Repeatability is selected, the DI water reagent bottle mouth needs
+to be placed in a Hitachi micro-cuvette or centrifugal tube with 2 mL free enzyme D.
+The container cannot interfere with the horizontal movement of the sample probe.
+If Wash Test is selected, the DC bottle mouth needs to be placed in a Hitachi micro-cuvette or
+centrifugal tube with 2 mL free enzyme D.
+The container cannot interfere with the horizontal movement of the sample probe.
+3.13.5 Repeatability Test
+Loading the reagents
+Load the reagents LH, Anti HCV, Anti TP, Anti TPO, Anti Tg onto the reagent carousel.
+Scanning Reagent Master Curve
+Go to Operating software>Reagent>Overview>Master Curve Scan, and scan the QR codes of
+the masted curve of the installed reagents one by one.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+3 Installation
+
+[Service manual page 499]
+499
+Figure3–69
+Scanning Calibration Card (skip this step if there is no calibration card)
+Go to Operating software>Cal>Cal Setup>Add Calibrator, and scan the calibration cards of
+the installed reagents one by one.
+Figure3–70
+Setting of Temporary Disposable Calibrators (for scenarios without calibration cards)
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+3 Installation
+
+[Service manual page 500]
+500
+Go to Operating software>Cal>Cal Setup>Request Setup, select Disposable Calibrators one
+by one for the installed chemistries.
+After the check box is checked, even if there is no scan calibration card, a calibration
+request can be made for the installed chemistries, and then the clinical repeatability test
+can be performed. After the check box is checked, remember to uncheck Disposable
+Calibrators to avoid affecting the use of the customer.
+Figure3–71
+Calibration Request
+Go to Operating software>Cal>Overview>Order Cal, select the installed chemistries one by
+one, and perform calibration request. When the reagent is under requested status, a sample
+test can be requested for each chemistry. The test results will show the RLU, but without a
+concentration value (no calibration was performed).
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+3 Installation
+
+[Service manual page 501]
+501
+Figure3–72
+Sample Preparation
+1. Sample container and dead volume
+For the assay with less than 500 μL consumable consumed, load the sample with 0.5 mL micro
+cuvette. For the assay with less than 2 mL consumable consumed, load the sample with 2 mL
+micro cuvette. If there are no above micro cuvettes, use EP tube and refer to Hitachi micro
+cuvette for its volume and dead volume. Insert the EP tube into the test tube and then put the
+test tube on the sample rack. Observe that the probe lowers below the liquid level to ensure the
+aspirating precision. Cut the cap of the EP tube in case it interferes with the inside of the
+analyzer.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+3 Installation
+
+[Service manual page 502]
+502
+Figure3–73
+The dead volume of the sample container is as follows:
+Sample Container
+Specifications
+Dead Volume
+Micro cuvette
+Φ14×25 mm, 0.5 mL
+(Beckman)
+50 μL
+Φ14×25 mm, 2 mL
+(Beckman)
+150 μL
+Φ12×37 mm, 2 mL (Hitachi)
+100 μL
+2. Sample aspiration volume and sample volume for clinical test
+The aspirating volume of the test item is as follows:
+Item Name
+Aspirating Volume (μL)
+LH
+20
+Anti-HCV
+45
+Anti-TP
+55
+Anti-TPO
+15
+Anti-Tg
+15
+The sample volume of QC repeatability test is as follows:
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+3 Installation
+
+[Service manual page 503]
+503
+Item Name
+Test Cycle
+BCI 0.5 mL
+micro-
+cuvette
+BCI 2 mL
+micro-
+cuvette
+Hitach 2 mL
+micro-
+cuvette
+LH
+Reproductive
+hormone
+composite
+fixed value
+control (high)
+15
+350
+450
+400
+Anti-HCV
+HCV antibody
+control (high)
+15
+N/A
+825
+775
+Anti-TP
+TP control
+(high)
+15
+N/A
+1175
+1075
+Anti-TPO
+Anti-TPO
+control (high)
+15
+500
+800
+550
+Anti-Tg
+15
+Same control is used for Anti-TPO and Anti-Tg.
+Sample Test and Confirmation Results
+1. Check the inventory of wash buffer, reaction cuvettes, substrate, solid waste tank and cleanser.
+2. Repeat the test for high value/positive QC of each chemistry for 15 times. To export the
+installation report using the service tool software, set the sample ID to JZJMD-* (for example,
+JZJMD-1).
+Sample ID
+Item Name
+QC sample
+Test Cycle
+JZJMD-1
+LH
+Reproductive
+hormone composite
+fixed value control
+(high)
+15
+JZJMD-2
+Anti-HCV
+HCV antibody control
+(high)
+15
+JZJMD-3
+Anti-TP
+TP control (high)
+15
+JZJMD-4
+Anti-TPO
+Anti-TPO control
+(high)
+15
+JZJMD-5
+Anti-Tg
+15
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+3 Installation
+
+[Service manual page 504]
+504
+Figure3–74
+3. On the Current screen, click the setting icon in the upper right part of the sample result list and
+select the Measured Value to display the luminous value. Perform precision statistics on the
+test results. CV requirement: ≤5%.
+Figure3–75
+4. Fill in the test results in the CL-2600i Series Clinical Handover List of Customer Service., send
+it to the clinical engineer for check, and then upload it to the FSM system.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+3 Installation
+
+[Service manual page 505]
+505
+3.14 List of Installation Reagents and
+Consumables
+3.14.1 List of Installation Reagents and Consumables
+FRU Code
+FRU
+Description
+Dosage/Set
+Unit
+Storage
+Conditions
+105-004552-00
+Wash buffer
+1X10L
+2
+Tank
+Indoor
+temperature
+105-015410-00
+Detergent C
+12×17mL(12
+bottle/box)
+1
+Box
+105-005664-00
+Anti-Tg kit (CLIA)
+2×50T-EN
+1
+Kit
+2-8℃
+temperature
+105-005665-00
+Anti-TPO kit
+(CLIA) 2×50T-
+EN
+1
+Kit
+105-005932-00
+Anti-thyroid Abs
+Control(H)3
+vials-EN
+1
+Box
+105-005671-00
+Anti-TP kit
+(CLIA) 2×50T-
+EN
+1
+Kit
+105-005934-00
+Anti-TP Positive
+Control 3 vials-
+EN
+1
+Box
+105-005672-00
+Anti-HCV kit
+(CLIA) 2×50T-
+EN
+1
+Kit
+105-005936-00
+Anti-HCV
+Positive Control
+3 vials-EN
+1
+Box
+105-004223-00
+LH(CLIA) kit-EN
+2×50T
+1
+Kit
+105-008891-00
+Rd Multi Control
+(H)-EN 3 bottles
+1
+Box
+105-009044-00
+Substrate
+4x75mL/box
+//Installation
+1
+Box
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+3 Installation
+
+[Service manual page 506]
+506
+FRU Code
+FRU
+Description
+Dosage/Set
+Unit
+Storage
+Conditions
+prime at least 2
+bottles
+105-009143-00
+System Wash
+Solution 20ml/
+Bottle
+1
+Bottle
+105-016463-00
+System
+Detection
+Solution A (0.002
+μg/mL, 3ml/
+Bottle)
+2
+Bottle
+Note: The P/N may be different. Please refer to the actual part number.For Example:
+105-009141-00 System Detection Solution-EN /BOX
+1) 105-016463-00 System Detection Solution A (0.002 μg/mL, 5*3ml)
+2)105-016465-00 System Detection Solution B (0.02 μg/mL, 1×5mL)
+3.15 Reference Table for Comparison of Altitude
+and Atmospheric P
+3.15.1 Reference Table for Comparison of Altitude and
+Atmospheric Pressure
+Altitude (m)
+Atmospheric Pressure (kPa)
+Atmospheric Pressure (psi)
+-400
+105.9
+15.4
+-300
+104.8
+15.2
+-200
+103.6
+15.0
+-100
+102.5
+14.9
+0
+101.3
+14.7
+100
+100.2
+14.5
+200
+99.1
+14.4
+300
+98.0
+14.2
+400
+96.9
+14.0
+500
+95.8
+13.9
+600
+94.7
+13.7
+700
+93.6
+13.6
+800
+92.6
+13.4
+900
+91.5
+13.3
+1000
+90.5
+13.1
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+3 Installation
+
+[Service manual page 507]
+507
+Altitude (m)
+Atmospheric Pressure (kPa)
+Atmospheric Pressure (psi)
+1100
+89.4
+13.0
+1200
+88.4
+12.8
+1300
+87.4
+12.7
+1400
+86.4
+12.5
+1500
+85.4
+12.4
+1600
+84.4
+12.2
+1700
+83.4
+12.1
+1800
+82.4
+12.0
+1900
+81.5
+11.8
+2000
+80.5
+11.7
+2100
+79.6
+11.5
+2200
+78.6
+11.4
+2300
+77.7
+11.3
+2400
+76.8
+11.1
+2500
+75.9
+11.0
+2600
+75.0
+10.9
+2700
+74.1
+10.7
+2800
+73.2
+10.6
+2900
+72.3
+10.5
+3000
+71.4
+10.4
+3100
+70.6
+10.2
+3200
+69.7
+10.1
+3300
+68.9
+10.0
+3400
+68.0
+9.9
+3500
+67.2
+9.7
+3600
+66.4
+9.6
+3700
+65.6
+9.5
+3800
+64.8
+9.4
+3900
+64.0
+9.3
+4000
+63.2
+9.2
+4100
+62.4
+9.0
+4200
+61.6
+8.9
+4300
+60.8
+8.8
+4400
+60.1
+8.7
+4500
+59.3
+8.6
+4600
+58.6
+8.5
+4700
+57.8
+8.4
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+3 Installation
+
+[Service manual page 508]
+508
+Altitude (m)
+Atmospheric Pressure (kPa)
+Atmospheric Pressure (psi)
+4800
+57.1
+8.3
+4900
+56.4
+8.2
+5000
+55.6
+8.1
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+3 Installation
+
+[Service manual page 509]
+509
+4 Upgrade
+4.1 Monitor with Rocker Arm
+4.1.1 Monitor with Rocker Arm
+Figure4–1
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+4 Upgrade
+
+[Service manual page 510]
+510
+4.2 Upgrading Material Pack
+4.2.1 Upgrading Material Pack
+FRU Code
+FRU Name
+Remarks
+115-099168-00
+BM40 monitor arm assembly
+(China)
+For Chinese regions
+115-100741-00
+BM40 monitor arm assembly
+(outside China)
+For Non-Chinese regions
+4.3 Installation Guide of Monitor with Bracket
+4.3.1 Installing Monitor Rocker Arm Support Column (This step
+can be skipped if an optional rocker arm monitor is provided)
+1. Remove the lower four front covers.
+Figure4–2
+2. Install the monitor arm support column.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+4 Upgrade
+
+[Service manual page 511]
+511
+Figure4–3
+1
+M8X25 inner hexagon combination screw
+2
+Monitor rocker arm support column
+3
+Notch on rocker arm cover
+4
+No notch on standard cover
+4.3.2 Changing Routing of Internal Network Cable of the
+Instrument
+1. Remove the two rear panels on the back of the instrument.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+4 Upgrade
+
+[Service manual page 512]
+512
+Figure4–4
+2. Change the internal network cable of the instrument to the optional rocker arm monitor version
+(MB network cable is the network cable that communicates with the main control board).
+Before modification
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+4 Upgrade
+
+[Service manual page 513]
+513
+Figure4–5
+After modification
+Figure4–6
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+4 Upgrade
+
+[Service manual page 514]
+514
+4.3.3 Installing Arm
+1. Install the base arm: As shown in the figure, take out the base arm from the packaging box,
+encase it in the display arm support column of the instrument, and insert the limit screws on the
+base arm into the grooves on the display arm support column; pass the cables through the hole
+on the rack and route to the main unit box at the left rear of the instrument; secure the base arm
+and the monitor arm support column together with the M5X12 hexagon countersunk head
+screws.
+Figure4–7
+1
+Base arm
+2
+Wires
+3
+Limit screws
+4
+M5X12 hexagon countersunk screws
+2. Install the cable hanger: As shown in the figure, use two M5X12 hexagon countersunk
+screws to fix the cable hanger to the base arm.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+4 Upgrade
+
+[Service manual page 515]
+515
+Figure4–8
+1
+M5X12 hexagon countersunk screws
+2
+Cable hanger
+3
+Towards shielding cover of the instrument
+3. Install the scanner bracket: As shown in the figure, fix the scanner bracket to the scanner
+bracket with two M3X12 cross-recessed pan head screws, and then fix the scanner bracket to
+the keyboard bracket with three M4X12 combination screws.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+4 Upgrade
+
+[Service manual page 516]
+516
+Figure4–9
+1
+Scanner bracket
+2
+M3X12 cross-recessed pan head screw
+3
+Scanner bracket
+4
+M4x12 combination screw
+5
+Keyboard bracket
+4. Install the keyboard bracket: As shown in the figure. Use eight M5X10 hexagon
+combination screws to fix the keyboard bracket on the base arm.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+4 Upgrade
+
+[Service manual page 517]
+517
+Figure4–10
+5. Install the wireless router (skip this step for non-Chinese regions): As shown in
+the figure, remove the four M3X8 hexagon socket combination screws and two M4X12 cross
+countersunk head screws on the bracket back cover, and push the mounting bracket
+backward. Install the wireless router with the SIM card on the USB_HUB board. Secure the
+bracket back cover with the removed screws.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+4 Upgrade
+
+[Service manual page 518]
+518
+Figure4–11
+1
+M3X8 hexagon socket combination screw
+2
+M4X12 cross countersunk head screw
+3
+USB_HUB board
+4
+Bracket back cover
+5
+Wireless router
+Manually remove the wireless router from the computer back cover, and then press the
+arm.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+4 Upgrade
+
+[Service manual page 519]
+519
+Figure4–12
+6. Install the touchscreen display, handheld scanner, and wireless keyboard and
+mouse: As shown in the figure, use four M4X12 cross-recessed combination screws to fix the
+display to the base arm of the display bracket assembly. Place the scanner on the scanner
+bracket, and fix the scanner cable on the wire rack with the crimping block and M3X12 hexagon
+socket combination screws. Place the wireless keyboard and mouse on the surface of the
+keyboard bracket. Reinstall the left rear panel assembly on the instrument.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+4 Upgrade
+
+[Service manual page 520]
+520
+Figure4–13
+1
+Display
+2
+M4X12 cross-recessed combination screw
+3
+M3X12 inner hexagon combination screw
+4
+Crimping block
+5
+Wireless keyboard and mouse
+6
+Scanner
+4.3.4 Monitor Wiring
+1. Complete the wiring to the display as shown below.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+4 Upgrade
+
+[Service manual page 521]
+521
+Figure4–14
+1
+Display power supply adapter cable
+2
+Display HDMI cable
+3
+Display touch cable
+4
+Handheld scanner USB cable
+5
+Wireless keyboard and mouse USB receiver
+4.3.5 Instrument Internal Cable (with optional rocker arm monitor)
+1. Below are the cables to be connected.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+4 Upgrade
+
+[Service manual page 522]
+522
+Figure4–15
+1
+Built-in three-plug power supply socket
+2
+Power supply cable "PC" of the WOL switch key LED of the instrument, an USB
+interface
+3
+"MB" network cable of the instrument (creamy white)
+4
+"LIS" network cable for connecting LIS (black)
+5
+Power supply cable of computer and rocker arm monitor
+6
+Rocker arm monitor power supply adapter cable
+7
+Rocker arm monitor HUB board USB cable
+8
+Rocker arm monitor HDMI cable
+9
+PC
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+4 Upgrade
+
+[Service manual page 523]
+523
+2. Effect after wiring.
+The MB network cable (creamy white) of the instrument needs to be connected to the
+LAN1 port of the computer, that is, the network port on the integrated main board (the
+network port needs to be equipped with the WOL function). If the cable is connected to
+other network ports, the WOL switch of the instrument will fail and the computer will not
+be powered on.
+Figure4–16
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+4 Upgrade
+
+[Service manual page 524]
+524
+4.3.6 Instrument External Cable (with optional rocker arm
+monitor)
+Connect the instrument external cables as shown in the figure below.
+Figure4–17
+4.4 Enabling Computer Network Wake-Up
+Switch
+4.4.1 WOL Settings
+Refer to the sections "Software" and "Scheduled Boot Function Related Settings" to set the WOL
+function of the integrated network card.
+4.4.2 WOL Verification
+1. Shut down by operating the software.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+4 Upgrade
+
+[Service manual page 525]
+525
+Figure4–18
+2. Press the computer wakeup button on the right panel of the instrument. If the key LED is lit and
+the computer is rebooted, the verification is successful.
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+4 Upgrade
+
+[Service manual page 526]
+526
+Figure4–19
+CL-2600i & CL-2800i Chemiluminescence Immunoassay Analyzer
+Service Manual
+4 Upgrade
